@@ -148,53 +148,6 @@ export function fit(g, text, max, size, weight = 700) {
   } while (g.measureText(text).width > max && size > 8);
   return size;
 }
-// The car's system map, plotted from the real station coordinates.
-export function systemMap(data) {
-  return canvas(900, 1100, (g, w, h) => {
-    g.fillStyle = '#cfe0ea';
-    g.fillRect(0, 0, w, h);
-    const P = (s) => [((s.lo + 74.26) / 0.52) * (w - 60) + 30, h - 60 - ((s.la - 40.505) / 0.41) * (h - 130)];
-    g.lineJoin = g.lineCap = 'round';
-    g.globalAlpha = 0.9;
-    g.strokeStyle = '#f3efdf';
-    g.lineWidth = 74;
-    for (const r of data.routes) {
-      g.beginPath();
-      r.p[0].s.forEach((id, i) => {
-        const [x, y] = P(data.stops[id]);
-        i ? g.lineTo(x, y) : g.moveTo(x, y);
-      });
-      g.stroke();
-    }
-    g.globalAlpha = 1;
-    g.lineWidth = 4.5;
-    data.routes.forEach((r, k) => {
-      g.strokeStyle = r.color;
-      g.beginPath();
-      const o = ((k % 4) - 1.5) * 1.8;
-      r.p[0].s.forEach((id, i) => {
-        const [x, y] = P(data.stops[id]);
-        i ? g.lineTo(x + o, y + o) : g.moveTo(x + o, y + o);
-      });
-      g.stroke();
-    });
-    for (const s of Object.values(data.stops)) {
-      const [x, y] = P(s);
-      g.fillStyle = '#111';
-      g.beginPath();
-      g.arc(x, y, 2.6, 0, 7);
-      g.fill();
-      g.fillStyle = '#333';
-      g.font = `5px ${FONT}`;
-      g.fillText(s.n, x + 4, y + 2);
-    }
-    g.fillStyle = '#12284b';
-    g.fillRect(0, 0, w, 58);
-    g.fillStyle = '#fff';
-    g.font = `700 32px ${FONT}`;
-    g.fillText('Subway Map', 26, 41);
-  });
-}
 const ADS = [
   ['#0c3b6f', '#ffd23d', 'Bad knees?', 'Dr. Feld has seen worse. Canal St.'],
   ['#7a1420', '#fff', 'INJURED ON THE TRAIN?', 'Call Moe. He also takes the train.'],

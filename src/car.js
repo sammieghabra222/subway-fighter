@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
-import { canvas, speckle, brushed, bullet, fit, systemMap, ad, FONT } from './textures.js';
+import { canvas, speckle, brushed, bullet, fit, ad, FONT } from './textures.js';
+import { hang, PIER } from './prints.js';
 
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
 export class Kit {
@@ -251,7 +252,8 @@ export function buildCar(spec, route, data) {
 
   // side walls with windows
   const sg = { 0: seatGeo(spec.seat, 0.44) };
-  const bays = [];
+  const bays = [],
+    wins = [];
   let zz = -L / 2;
   for (const d of [...doorZ, null]) {
     const e = d === null ? L / 2 : d - doorW / 2;
@@ -266,10 +268,15 @@ export function buildCar(spec, route, data) {
       kit.tbox(isNew ? M.wall : M.wall, x, 0.46, c, 0.06, 0.96, w);
       kit.box(M.wall, x, 1.86, c, 0.06, 0.26, w);
       kit.box(M.steel, s * (H - 0.002), 0.06, c, 0.012, 0.12, w);
-      const nW = w > 2 ? 2 : 1,
-        ww = Math.min(1.45, (w - 0.22) / nW - 0.1);
+      // between two doors the windows stop short of the doorways, to leave wall for the map and the posters
+      const pier = bi > 0 && bi < bays.length - 1 ? PIER + 0.03 : 0,
+        wa = a + pier,
+        wr = w - pier * 2,
+        nW = wr > 2 ? 2 : 1,
+        ww = Math.min(1.45, (wr - (pier ? 0.06 : 0.22)) / nW - 0.1);
       for (let i = 0; i < nW; i++) {
-        const wz = a + (w * (i + 0.5)) / nW;
+        const wz = wa + (wr * (i + 0.5)) / nW;
+        if (!(bi === 0 && s > 0)) wins.push([s, wz, ww]);
         kit.box(M.glass, x, 1.335, wz, 0.012, 0.8, ww);
         for (const t of [-1, 1]) {
           kit.box(M.rubber, s * (H + 0.002), 1.335, wz + (t * ww) / 2, 0.03, 0.82, 0.03);
@@ -279,7 +286,7 @@ export function buildCar(spec, route, data) {
       }
       let p = a;
       for (let i = 0; i < nW; i++) {
-        const wz = a + (w * (i + 0.5)) / nW,
+        const wz = wa + (wr * (i + 0.5)) / nW,
           l = wz - ww / 2;
         kit.box(M.wall, x, 1.335, (p + l) / 2, 0.06, 0.82, l - p);
         p = wz + ww / 2;
@@ -500,6 +507,7 @@ export function buildCar(spec, route, data) {
       kit.box(M.bar, 0.27, 1.02, z - s * 0.04, 0.03, 0.14, 0.05);
     }
   }
+  const prints = hang(kit, M, spec, spec.label.split(' ')[0], route, data, bays, doorZ, wins);
   const stat = kit.build();
   group.add(stat);
 
@@ -531,8 +539,10 @@ export function buildCar(spec, route, data) {
           group.add(l);
         }
       }
+  prints.doors(leaves);
+  group.add(...prints.extras);
   // signs that change while you ride
-  const live = signs(spec, route, data, group, bays, doorZ);
+  const live = signs(spec, route, data, group, bays, doorZ, prints.live);
   // neighbouring cars seen through the end windows
   for (const s of [-1, 1]) {
     const c = stat.clone();
@@ -555,10 +565,12 @@ export function buildCar(spec, route, data) {
     L,
     H,
     leaves,
+    maps: prints.maps,
     lampM,
     setDoors(side, k) {
       for (const o of leaves)
         if (o.userData.side === side) o.position.z = o.userData.z0 - o.userData.dir * k * (doorW / 2 - 0.03);
+      prints.doors(leaves);
     },
   };
 }
@@ -568,10 +580,10 @@ const adMats = Array.from({ length: 8 }, (_, i) => {
   return new THREE.MeshStandardMaterial({ map: t, roughness: 0.5, emissive: '#fff', emissiveMap: t, emissiveIntensity: 0.12 });
 });
 
-function signs(spec, route, data, group, bays, doorZ) {
+function signs(spec, route, data, group, bays, doorZ, screens) {
   const H = spec.half,
     L = spec.len,
-    list = [],
+    list = screens,
     glow = (t, i = 1) => new THREE.MeshBasicMaterial({ map: t, color: new THREE.Color(i, i, i) });
   const plane = (w, h, m, p, yaw, tilt = 0) => {
     const o = new THREE.Mesh(new THREE.PlaneGeometry(w, h).rotateX(tilt), m);
@@ -583,17 +595,7 @@ function signs(spec, route, data, group, bays, doorZ) {
   const state = { stops: [], i: 0, at: false, to: '' };
   const N = (i) => data.stops[state.stops[i]]?.n || '';
   if (spec.era === 'old') {
-    const map = new THREE.MeshStandardMaterial({ map: systemMap(data), roughness: 0.35 });
     for (const s of [-1, 1]) {
-      const [a, b] = bays[s > 0 ? 1 : bays.length - 2],
-        w = b - a;
-      plane(0.5, 0.61, map, [s * (H - 0.004), 1.35, a + w / 2], (-s * Math.PI) / 2);
-      const t = canvas(256, 128, (g, w, h) => {
-        g.fillStyle = '#0a0a0a';
-        g.fillRect(0, 0, w, h);
-        bullet(g, 64, 64, 46, route);
-        g.fillStyle = '#fff';
-      });
       const roll = canvas(640, 128, () => {});
       list.push([
         roll,
@@ -735,7 +737,7 @@ function signs(spec, route, data, group, bays, doorZ) {
       Object.assign(state, s);
       for (const [t, d] of list) {
         const c = t.image;
-        d(t.userData.g, c.width, c.height);
+        d(t.userData.g, c.width, c.height, state);
         t.needsUpdate = true;
       }
     },

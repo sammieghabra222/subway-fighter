@@ -13,6 +13,7 @@ import { Director } from './director.js';
 import { Sound } from './audio.js';
 import { json } from './assets.js';
 import { Crowd } from './crowd.js';
+import { loadPrints, Reader } from './prints.js';
 import { loadLods } from './lod.js';
 import { Clock, TIMES, loadRidership } from './ridership.js';
 
@@ -36,6 +37,7 @@ let scene,
   sel = null,
   when = 'now',
   sens = 1,
+  reader = null, // the map, held up to your face
   fx = !Q.has('nofx');
 let pr = Math.min(devicePixelRatio, 1.75),
   slow = 0;
@@ -280,9 +282,11 @@ function signs() {
   car.live.set({ stops: ride.pat.s, i: ride.i, at, to: ride.pat.to });
   $('hk').textContent = at ? 'This is' : 'Next stop';
   $('hn').textContent = data.stops[ride.pat.s[ride.i]].n;
+  reader?.mark(ride);
 }
 function teardown() {
   if (!G) return;
+  reader?.close();
   sound?.hush();
   G.dir.over = true;
   G.dir.people.forEach((p) => {
@@ -487,6 +491,11 @@ function tick(dt) {
             ? 'E: swing around the pole'
             : 'E: swing from the bar'
           : '';
+  // a map within reach. Being hit, or walking off, takes your nose out of it
+  g.map = !g.over && !near ? reader?.near(car, cam, P.forward()) : null;
+  if (g.map && !P.act) $('hint').textContent = ['M: look at the map', $('hint').textContent].filter(Boolean).join('  ·  ');
+  if (reader?.on && (g.over || P.hp < g.mapHp || (g.keys.KeyW || g.keys.KeyA || g.keys.KeyS || g.keys.KeyD))) reader.close();
+  g.mapHp = P.hp;
   if (P.hp <= 0 && !g.over) finish(false);
 }
 function finish(win) {
@@ -534,22 +543,32 @@ const lock = () => {
 let wasLocked = false;
 document.addEventListener('pointerlockchange', () => {
   const on = document.pointerLockElement === canvas;
-  if (!on && wasLocked && G && !G.paused && !G.over) panel('Paused', `Next stop: ${data.stops[G.ride.pat.s[G.ride.i]].n}`, true);
+  // the browser takes Esc for itself and lets go of the mouse: with the map up, that puts the map down instead of pausing
+  if (!on && wasLocked && reader?.on) reader.close();
+  else if (!on && wasLocked && G && !G.paused && !G.over) panel('Paused', `Next stop: ${data.stops[G.ride.pat.s[G.ride.i]].n}`, true);
   wasLocked = on;
 });
 addEventListener('mousemove', (e) => {
   if (!G || G.paused) return;
+  if (reader?.on) return reader.pan(clamp(e.movementX, -160, 160), clamp(e.movementY, -160, 160));
   const k = 0.0021 * sens;
   G.player.look(clamp(e.movementX, -160, 160) * k, clamp(e.movementY, -160, 160) * k);
 });
 addEventListener('mousedown', (e) => {
   if (!G || G.paused || G.over || e.target.closest('#over,#menu')) return;
-  if (document.pointerLockElement !== canvas) lock();
+  if (reader?.on) return reader.close();
+  if (document.pointerLockElement !== canvas) {
+    lock();
+    if (reader?.shut > 0) return void (reader.shut = 0); // the click that takes the mouse back after the map is not a punch
+  }
   e.button === 2 ? G.player.kickOut() : G.player.punch();
 });
+addEventListener('wheel', (e) => reader?.on && reader.zoom(e.deltaY), { passive: true });
 addEventListener('contextmenu', (e) => e.preventDefault());
 addEventListener('keydown', (e) => {
   if (!G) return;
+  if (e.code === 'Escape' && reader?.on) return reader.close();
+  if (e.code === 'Escape' && performance.now() - (reader?.shut || 0) < 250) return; // the same key press, already dealt with
   if (e.code === 'Escape' && document.pointerLockElement !== canvas && !G.over)
     return G.paused ? resume() : panel('Paused', '', true);
   if (G.paused || G.over || e.repeat) return;
@@ -557,6 +576,15 @@ addEventListener('keydown', (e) => {
   if (['Space', 'Tab'].includes(e.code)) e.preventDefault();
   const P = G.player,
     k = G.keys;
+  if (e.code === 'KeyM') {
+    if (reader?.on) reader.close();
+    else if (G.map) {
+      reader.ride = G.ride;
+      reader.open(G.route, G.ride.pat, bul(G.route));
+    }
+    return;
+  }
+  if (reader?.on) reader.close();
   if (e.code === 'KeyF') P.kickOut();
   if (e.code === 'KeyE') P.grab();
   if (e.code === 'Space') P.jump();
@@ -734,7 +762,8 @@ function frame(now) {
   await loadPeople((p) => {
     $('go').textContent = `Loading ${Math.round(p * 100)}%`;
   });
-  await Promise.all([loadLods(), loadRidership()]);
+  await Promise.all([loadLods(), loadRidership(), loadPrints()]);
+  reader = new Reader($('map'), data);
   ready = true;
   go();
   requestAnimationFrame(frame);
