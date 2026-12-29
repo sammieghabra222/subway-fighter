@@ -1,0 +1,127 @@
+import * as THREE from 'three';
+import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js';
+import { GTAOPass } from 'three/examples/jsm/postprocessing/GTAOPass.js';
+import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
+import { CARS, FLEET, OUTDOOR, isBridge } from './fleet.js';
+import { buildCar } from './car.js';
+import { World } from './world.js';
+import { loadPeople, clamp } from './people.js';
+import { Player } from './player.js';
+import { Director } from './director.js';
+import { Sound } from './audio.js';
+import { json } from './assets.js';
+
+const $ = i => document.getElementById(i), Q = new URLSearchParams(location.search), R = (a, b = 0) => b + Math.random() * (a - b);
+const canvas = $('view'), rr = new THREE.WebGLRenderer({ canvas, antialias: false, powerPreference: 'high-performance' });
+rr.shadowMap.enabled = true; rr.shadowMap.type = THREE.PCFShadowMap; rr.toneMapping = THREE.ACESFilmicToneMapping; rr.toneMappingExposure = .86;
+const cam = new THREE.PerspectiveCamera(74, 1, .04, 900); let scene, composer, ao, G = null, data, sound, ready = false, sel = null, sens = 1, fx = !Q.has('nofx');
+let pr = Math.min(devicePixelRatio, 1.75), slow = 0;
+function size() { rr.setPixelRatio(pr); rr.setSize(innerWidth, innerHeight, false); cam.aspect = innerWidth / innerHeight; cam.updateProjectionMatrix(); composer?.setPixelRatio(pr); composer?.setSize(innerWidth, innerHeight); }
+addEventListener('resize', size);
+function pipeline() {
+  composer?.dispose(); const rt = new THREE.WebGLRenderTarget(4, 4, { type: THREE.HalfFloatType, samples: 4 }); composer = new EffectComposer(rr, rt); composer.addPass(new RenderPass(scene, cam)); ao = new GTAOPass(scene, cam, 4, 4); ao.blendIntensity = .95; ao.updateGtaoMaterial({ radius: .32, distanceExponent: 1.4, thickness: .6, scale: 1.15, samples: 12 }); ao.enabled = fx; composer.addPass(ao); composer.addPass(new UnrealBloomPass(new THREE.Vector2(4, 4), .2, .5, 1.05)); composer.addPass(new OutputPass()); size();
+}
+
+// ---- the ride: positions and motion along the line
+const A = .95, B = 1.05, VM = 15.5;
+class Ride {
+  constructor(route, pat, i) {
+    this.route = route; this.pat = pat; this.i = i; const S = pat.s; this.P = [0]; this.T = [];
+    for (let k = 0; k < S.length - 1; k++) { const T = clamp(20 + pat.t[k] * .15, 30, 56), v = Math.min(VM, T / (1 / A + 1 / B) * .92), D = v * (T - v / (2 * A) - v / (2 * B)); this.T.push([T, v]); this.P.push(this.P[k] + D); }
+    this.out = S.map(s => OUTDOOR.has(s)); this.s = this.P[i]; this.v = 0; this.a = 0; this.phase = 'dwell'; this.t = 0;
+  }
+  type(x) { const { P, out, pat } = this; if (x <= P[0]) return out[0] ? 'open' : 'tunnel'; let k = P.findIndex(p => p > x) - 1; if (k < 0) k = P.length - 2; const u = (x - P[k]) / (P[k + 1] - P[k]); if (isBridge(pat.s[k], pat.s[k + 1]) || (pat.s[k] === 'M16' && pat.s[k + 1] === 'M18') || (pat.s[k] === 'M18' && pat.s[k + 1] === 'M16')) { if (u > .24 && u < .76) return 'bridge'; } if (x >= P.at(-1)) return out.at(-1) ? 'open' : 'tunnel'; return (u < .5 ? out[k] : out[k + 1]) ? 'open' : 'tunnel'; }
+  move(dt) { const [T, v] = this.T[this.i - 1], t = this.t, ta = v / A, tb = v / B, p0 = this.P[this.i - 1]; if (t < ta) { this.v = A * t; this.a = A; this.s = p0 + A * t * t / 2; } else if (t < T - tb) { this.v = v; this.a = 0; this.s = p0 + v * ta / 2 + v * (t - ta); } else { const r = Math.max(0, T - t); this.v = B * r; this.a = r > 0 ? -B : 0; this.s = this.P[this.i] - B * r * r / 2; } return t >= T; }
+  get left() { return this.T[this.i - 1][0] - this.t; }
+}
+const hash = s => [...s].reduce((a, c) => (a * 33 + c.charCodeAt(0)) >>> 0, 5);
+
+function start(route, force = {}) {
+  teardown(); const type = force.car || FLEET[route.id][Math.random() * FLEET[route.id].length | 0], spec = CARS[type], pats = route.p, pat = pats[force.dir ?? (Math.random() * pats.length | 0)], n = pat.s.length;
+  const i = force.stop ?? Math.floor(Math.random() * Math.max(1, n - Math.min(8, Math.ceil(n / 2))));
+  scene = new THREE.Scene(); const fog = scene.fog = new THREE.Fog('#0a0a0b', 30, 150); scene.background = new THREE.Color('#050506');
+  const car = buildCar(spec, route, data), world = new World(scene, car.H), ride = new Ride(route, pat, i); scene.add(car.group); world.setTrack(x => ride.type(x));
+  const hemi = new THREE.HemisphereLight('#ffffff', '#c9c2b4', .62), key = new THREE.DirectionalLight('#fffaf0', 1.15); key.position.set(.7, 6, 1.1); key.castShadow = true; key.shadow.mapSize.set(2048, 2048); Object.assign(key.shadow.camera, { left: -13, right: 13, top: 13, bottom: -13, near: .5, far: 12 }); key.shadow.radius = 5; key.shadow.bias = -.0006; key.shadow.normalBias = .02;
+  const f1 = new THREE.DirectionalLight('#ffffff', .42), f2 = f1.clone(), sun = new THREE.DirectionalLight('#fff0d2', 0); f1.position.set(4, 3, 2); f2.position.set(-4, 3, -2); sun.position.set(-9, 6, 5);
+  scene.add(hemi, key, f1, f2, sun); if (spec.era === 'old') { key.color.set('#ffefd2'); hemi.color.set('#fff3dd'); }
+  // the ceiling lights the floor, not the roof, so let shadows come from the seats, poles and people only
+  car.group.traverse(o => { if (o.isMesh && [car.M.ceil, car.M.wall, car.M.end, car.M.floor, car.M.glass, car.M.dark].includes(o.material)) o.castShadow = false; });
+  const player = new Player(cam, scene, car, sound || mute), dir = new Director(scene, car, sound || mute, { hit: d => { G.stop = .035 + d * .0012; }, ko: () => { $('ko').textContent = dir.ko; }, msg: say });
+  G = { route, spec, car, world, ride, player, dir, hemi, key, f1, f2, sun, fog, keys: {}, t: 0, door: 0, doorT: 0, stops: 0, side: 1, sway: { x: 0, z: 0, p: 0 }, jolt: 0, paused: false, stop: 0, lights: 1 };
+  player.onHit = () => { }; sound?.setCar(spec); placeStation(i); world.update(ride.s);
+  const c = route.id === 'GS' ? 6 : 9; for (let k = 0; k < (force.crowd ?? c); k++) dir.spawn(true); player.p.set(0, 0, car.doorZ[1] ?? 0); player.yaw = Math.PI * (Math.random() < .5 ? 0 : 1);
+  G.door = 1; car.setDoors(G.side, 1); signs(); pipeline();
+  // reflections come from a snapshot of this car's own interior
+  const pm = new THREE.PMREMGenerator(rr), ct = new THREE.WebGLCubeRenderTarget(256, { type: THREE.HalfFloatType }), cc = new THREE.CubeCamera(.1, 200, ct); cc.position.set(0, 1.35, .7); player.body.rig.visible = false; dir.people.forEach(p => p.root.visible = false); scene.add(cc); cc.update(rr, scene); cc.update(rr, scene); G.env = pm.fromCubemap(ct.texture).texture; scene.environment = G.env; scene.environmentIntensity = .6; scene.remove(cc); player.body.rig.visible = true; dir.people.forEach(p => p.root.visible = true); ct.dispose(); pm.dispose();
+  const to = pat.to.split('-')[0]; $('hb').innerHTML = ''; $('hb').append(bul(route)); $('ht').textContent = `${route.name.replace('X', '')} to ${to} · ${spec.label}`; $('ko').textContent = 0; $('sc').textContent = 0;
+  G.ride.t = -3.5; if (sound && !force.quiet) sound.doors(true);
+}
+function placeStation(k) { const { ride, world, car } = G, id = ride.pat.s[k], st = data.stops[id], side = hash(id + (ride.pat.dir)) % 3 === 0 ? -1 : 1; world.setStation({ id, name: st.n, routes: st.x.map(x => byId[x]).filter(r => r && !/X$/.test(r.id)), side, open: ride.out[k], pos: ride.P[k] }); G.stSide = side; G.stK = k; if (ride.phase === 'dwell') G.side = side; }
+function signs() { const { car, ride } = G; const at = ride.phase === 'dwell'; car.live.set({ stops: ride.pat.s, i: ride.i, at, to: ride.pat.to }); $('hk').textContent = at ? 'This is' : 'Next stop'; $('hn').textContent = data.stops[ride.pat.s[ride.i]].n; }
+function teardown() { if (!G) return; sound?.hush(); G.dir.over = true; G.dir.people.forEach(p => { p.dispose(scene); }); scene.traverse(o => { if (o.isMesh && !o.isSkinnedMesh) o.geometry.dispose(); }); G.player.body.rig.traverse(o => { if (o.isSkinnedMesh) o.visible = true; }); const o = G.player.body; [...o.arms, ...o.legs].forEach(m => m.removeFromParent()); G.env?.dispose(); G = null; }
+let byId = {};
+const mute = new Proxy({}, { get: (_, k) => k === 'c' ? null : () => { } }); // stands in when the browser gives us no audio
+const cap = (t, s) => { $('cap').textContent = t; clearTimeout(cap.t); cap.t = setTimeout(() => $('cap').textContent = '', s * 1000 + 400); };
+function say(t) { const m = $('msg'); m.textContent = t; m.style.opacity = 1; clearTimeout(say.t); say.t = setTimeout(() => m.style.opacity = 0, 1500); }
+
+function tick(dt) {
+  const g = G, { ride: r, car, world: w, player: P, dir: D } = g, S = r.pat.s, nm = k => data.stops[S[k]].n, old = g.spec.era === 'old', last = S.length - 1; g.t += dt; r.t += dt;
+  if (r.phase === 'dwell') {
+    r.v = 0; r.a = 0; const hold = r.i === last ? Infinity : 8.5; if (!g.told && r.t > .4) { g.told = true; if (r.i === last) { sound?.announce([old ? 'm:clast' : 'm:last'], cap); } else sound?.announce(old ? ['m:cnext', 'c:' + nm(r.i + 1), 250, 'chime', 'm:cdoors'] : [`b:${g.route.id}:${r.pat.to}`, 200, 'n:' + nm(r.i + 1), 250, 'chime', 'm:doors'], cap); }
+    if (r.i === last && r.t > 5 && !g.done) { g.done = true; finish(true); }
+    if (r.t > hold && g.doorT !== -1) { g.doorT = -1; sound?.doors(false); }
+    if (r.t > hold + 2.2) { r.phase = 'run'; r.i++; r.t = 0; g.told = g.arr = g.moved = false; signs(); if (D.stage === 0) D.next = Math.min(D.next, 7); }
+  } else {
+    const end = r.move(dt); if (!g.moved && r.s > r.P[r.i - 1] + 118) { g.moved = true; placeStation(r.i); }
+    if (!g.arr && r.left < 13.5) { g.arr = true; sound?.announce(old ? ['m:cthis', 'c:' + nm(r.i)] : ['f:' + nm(r.i)], cap); }
+    if (end) { r.phase = 'dwell'; r.t = 0; r.v = 0; g.side = g.stSide; g.doorT = 1; g.told = false; g.stops++; D.stage = g.stops; P.hp = Math.min(100, P.hp + 14); $('sc').textContent = g.stops; signs(); sound?.brake(); setTimeout(() => { if (G === g) { sound?.doors(true); D.station(g.side, 2 + (Math.random() * 3 | 0)); } }, 500); }
+  }
+  if (g.doorT) { const k = g.doorT > 0 ? (r.t > .8 ? 1 : 0) : 0; g.door += clamp(k - g.door, -dt * .85, dt * .95); car.setDoors(g.side, g.door * g.door * (3 - 2 * g.door)); }
+  if (car.lampM) { const c = car.lampM.color; r.phase === 'dwell' ? (g.doorT < 0 ? c.setRGB(1.8, .12, .1) : c.setRGB(.15, 1.7, .3)) : c.setRGB(.8, .85, 1); }
+  w.update(r.s);
+  // body of the train: sway, rail joints, lurches
+  const v = r.v / 16, T = g.t; if (sound?.c && sound.ride(dt, r.v, r.a, w.out, r.phase === 'dwell' ? 1 : .25)) g.jolt = .5 + v; g.jolt *= Math.exp(-9 * dt); g.ax = (g.ax || 0) + (r.a - (g.ax || 0)) * dt * 2.4;
+  g.sway.x = (Math.sin(T * 1.9) * .6 + Math.sin(T * 3.3 + 1) * .4 + Math.sin(T * 7.1) * .12) * .017 * v; g.sway.z = -g.ax * .16; g.sway.p = Math.sin(T * 31) * .0035 * g.jolt; w.root.rotation.z = -g.sway.x * 1.1; w.root.position.y = Math.sin(T * 27) * .006 * g.jolt;
+  // light: old cars flicker, daylight pours in above ground
+  g.lights += (1 - g.lights) * Math.min(1, dt * 14); if (old && r.v > 4 && Math.random() < dt * .09) g.lights = .25; car.M.flick.color.set('#fff6e2').multiplyScalar(2.2 * (Math.sin(T * 47) * Math.sin(T * 3.1) > .55 ? .35 : 1)); car.M.light.color.set(old ? '#fff6e2' : '#ffffff').multiplyScalar(2.2 * g.lights);
+  g.o = (g.o || 0) + (w.out - (g.o || 0)) * Math.min(1, dt * 2.2); const o = g.o, li = g.lights; g.hemi.intensity = (1.15 + o * .7) * li; g.key.intensity = 1.35 * li; g.f1.intensity = g.f2.intensity = .6 * li; g.sun.intensity = o * 2.3; g.fog.color.setRGB(.012 + o * .5, .012 + o * .56, .014 + o * .6); g.fog.near = 25 + o * 60; g.fog.far = 130 + o * 470; rr.toneMappingExposure = .96 - o * .2;
+  // people
+  P.block = !!g.keys.KeyQ; P.update(dt, g.over ? {} : g.keys, -g.ax, g.sway, (A, o) => D.strike(P, A, o)); D.update(dt, P, g.sway, r.phase === 'dwell', cam);
+  if (sound?.c) sound.listener(cam.position, P.forward()); if (P.hp < 30 && T - (g.hb || 0) > .95) { g.hb = T; sound?.heart(); }
+  $('hp').style.transform = `scaleX(${clamp(P.hp / 100)})`; $('st').style.transform = `scaleX(${clamp(P.st / 100)})`; $('hurt').style.opacity = clamp((P.hp < 30 ? .4 : 0) + P.shake * .85);
+  const gt = !P.act && P.grabTarget(); $('hint').textContent = gt && D.hot.length ? (gt.kind === 'pole' ? 'E: swing around the pole' : 'E: swing from the bar') : '';
+  if (P.hp <= 0 && !g.over) finish(false);
+}
+function finish(win) { const g = G, at = data.stops[g.ride.pat.s[g.ride.i]].n; g.over = true; g.dir.over = true; setTimeout(() => { if (G !== g) return; panel(win ? `You made it to ${at}` : `Knocked out before ${at}`, `${g.dir.ko} put down over ${g.stops} ${g.stops === 1 ? 'stop' : 'stops'} on the ${g.route.name}.`, false); }, win ? 2600 : 900); }
+function panel(h, p, resume) { const o = $('over'); o.querySelector('h2').textContent = h; o.querySelector('p').textContent = p; o.querySelector('[data-a=resume]').hidden = !resume; o.hidden = false; G.paused = true; document.exitPointerLock?.(); sound?.quiet(); if (resume) sound?.c?.suspend(); }
+function resume() { $('over').hidden = true; G.paused = false; sound?.c?.resume(); lock(); }
+
+// ---- input. Pointer lock where the browser allows it, plain mouse movement where it doesn't
+const lock = () => { try { const p = canvas.requestPointerLock({ unadjustedMovement: true }); p?.catch?.(() => canvas.requestPointerLock()?.catch?.(() => { })); } catch { } };
+let wasLocked = false; document.addEventListener('pointerlockchange', () => { const on = document.pointerLockElement === canvas; if (!on && wasLocked && G && !G.paused && !G.over) panel('Paused', `Next stop: ${data.stops[G.ride.pat.s[G.ride.i]].n}`, true); wasLocked = on; });
+addEventListener('mousemove', e => { if (!G || G.paused) return; const k = .0021 * sens; G.player.look(clamp(e.movementX, -160, 160) * k, clamp(e.movementY, -160, 160) * k); });
+addEventListener('mousedown', e => { if (!G || G.paused || G.over || e.target.closest('#over,#menu')) return; if (document.pointerLockElement !== canvas) lock(); e.button === 2 ? G.player.kickOut() : G.player.punch(); });
+addEventListener('contextmenu', e => e.preventDefault());
+addEventListener('keydown', e => { if (!G) return; if (e.code === 'Escape' && document.pointerLockElement !== canvas && !G.over) return G.paused ? resume() : panel('Paused', '', true); if (G.paused || G.over || e.repeat) return; G.keys[e.code] = 1; if (['Space', 'Tab'].includes(e.code)) e.preventDefault(); const P = G.player, k = G.keys; if (e.code === 'KeyF') P.kickOut(); if (e.code === 'KeyE' || e.code === 'Space') P.grab(); if (e.code.startsWith('Shift')) P.dash((k.KeyD ? 1 : 0) - (k.KeyA ? 1 : 0), (k.KeyS ? 1 : 0) - (k.KeyW ? 1 : 0)); });
+addEventListener('keyup', e => { if (G) delete G.keys[e.code]; }); addEventListener('blur', () => { if (G) G.keys = {}; });
+$('sens').oninput = e => sens = +e.target.value; $('fx').onchange = e => { fx = e.target.checked; if (ao) ao.enabled = fx; };
+$('over').onclick = e => { const a = e.target.dataset.a; if (!a) return; if (a === 'resume') return resume(); sound?.c?.resume(); $('over').hidden = true; if (a === 'again') { const r = G.route; start(r); lock(); } else { teardown(); sound?.quiet(); $('hud').hidden = true; $('menu').hidden = false; } };
+
+function bul(r) { const s = document.createElement('span'), ex = /X$/.test(r.id), n = r.name.replace('X', ''); s.className = 'bullet' + (ex ? ' ex' : '') + (n.length > 1 ? ' long' : ''); s.style.background = r.color; s.style.color = r.text; s.innerHTML = `<span>${n}</span>`; return s; }
+function menu() {
+  const L = $('lines'), order = ['1', '2', '3', '4', '5', '6', '6X', '7', '7X', 'A', 'C', 'E', 'B', 'D', 'F', 'FX', 'M', 'G', 'J', 'Z', 'L', 'N', 'Q', 'R', 'W', 'GS', 'FS', 'H', 'SI'];
+  for (const id of order) { const r = byId[id]; if (!r) continue; const b = document.createElement('button'), ex = /X$/.test(id), nm = { GS: '42 St Shuttle', FS: 'Franklin Av Shuttle', H: 'Rockaway Park Shuttle', SI: 'Staten Island Railway' }[id] || `${r.name.replace('X', '')} ${ex ? 'express' : 'train'}`; b.title = nm; b.setAttribute('aria-label', nm); b.append(bul(r)); b.onclick = () => { sel = r; L.classList.add('on'); L.querySelectorAll('button').forEach(x => x.classList.toggle('sel', x === b)); const far = d => r.p.filter(p => p.dir === d).sort((a, b) => b.s.length - a.s.length)[0], e = [far('0'), far('1')]; $('info').innerHTML = `<b></b><span></span>`; $('info').firstChild.textContent = `${nm}: ${e.map(x => x?.to.split('-')[0]).join(' to ')}`; $('info').lastChild.textContent = `${Math.max(...r.p.map(p => p.s.length))} stops. Cars: ${FLEET[id].map(c => CARS[c].label).join(', ')}`; go(); }; L.append(b); }
+}
+function go() { const b = $('go'); b.disabled = !(ready && sel); b.textContent = !ready ? b.textContent : sel ? 'Get on the train' : 'Pick a line'; }
+$('go').onclick = async () => { const b = $('go'); b.disabled = true; b.textContent = 'Doors opening'; if (!sound) { const s = new Sound(); try { await s.init(); sound = s; } catch (e) { console.error(e); } } sound?.c?.resume(); await new Promise(r => setTimeout(r, 30)); $('menu').hidden = true; $('hud').hidden = false; lock(); start(sel); go(); };
+
+let lt = 0; function frame(now) {
+  requestAnimationFrame(frame); let dt = Math.min(.05, (now - lt) / 1000); const raw = now - lt; lt = now; if (!G || Q.has('manual')) return; if (!G.paused) { if (G.stop > 0) { G.stop -= dt; dt *= .12; } tick(dt); if (raw > 26 && raw < 200) slow++; else slow = Math.max(0, slow - .5); if (slow > 90 && pr > .85) { pr = Math.max(.85, pr * .8); slow = 0; size(); } } composer.render(dt);
+}
+(async () => {
+  data = await json('lines.json'); byId = Object.fromEntries(data.routes.map(r => [r.id, r])); menu();
+  await loadPeople(p => { $('go').textContent = `Loading ${Math.round(p * 100)}%`; }); ready = true; go(); requestAnimationFrame(frame);
+  globalThis.GAME = { start: (id, f) => { $('menu').hidden = true; $('hud').hidden = false; start(byId[id], f); }, step: (n = 1, dt = 1 / 30) => { for (let i = 0; i < n; i++) tick(dt); }, draw: () => composer.render(.016), get g() { return G; }, cam, rr, V: THREE.Vector3 };
+})().catch(e => { console.error(e); $('go').textContent = 'Could not load. Refresh to try again.'; });
