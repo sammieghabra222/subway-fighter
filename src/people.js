@@ -39,7 +39,7 @@ export const turn = (a, b, k) => {
 };
 
 export async function loadPeople(progress) {
-  const packs = await Promise.all(['anims', 'riders'].map(async (n) => [await json(n + '.json'), await bytes(n + '.bin')]));
+  const packs = await Promise.all(['anims', 'riders', 'parties'].map(async (n) => [await json(n + '.json'), await bytes(n + '.bin')]));
   const key = (b) => b.replace(/ /g, '_');
   for (const [c, aj, ab] of packs.flatMap(([j, b]) => j.clips.map((c) => [c, j, b]))) {
     const times = Float32Array.from({ length: c.N + 1 }, (_, i) => i / c.fps),

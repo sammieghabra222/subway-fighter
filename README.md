@@ -14,6 +14,7 @@ A first-person fighting game set on the New York City subway. Pick a line, get o
 - `src/crowd.js`: how many people are aboard, where they stand and sit, boarding and leaving, platform crowds. `src/lod.js`: cheaper bodies and clothing colors. `src/ridership.js`: train loads by station and hour, and the New York clock
 - `src/director.js`: passengers and attackers. Stages are muttering, erratic, fixated, approach, fight
 - `src/manic.js`: the riders who rant at the world: their routines, moods, voices, belongings (`src/manic-props.js`) and how bystanders react. `src/rants.json` holds everything they say
+- `src/parties.js`: people who ride together, visitors, their talk and how they react as a group; what they wear and hold is in `src/party-props.js`. `src/talk.json` holds every line with its translation (voices: `tools/assets/talk_say.py`)
 - `src/player.js`: movement, punches, kicks, pole and bar swings
 - `src/audio.js`: recorded and synthesised train sounds, and the announcement speakers
 - `tools/assets/`: scripts that produced `public/assets` (they expect source files under `/tmp`)

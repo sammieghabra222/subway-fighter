@@ -7,6 +7,7 @@ import { flow, squeeze, entries } from './ridership.js';
 import { dress, outfit, setLevel, bake, uTime } from './lod.js';
 import { PLAT } from './world.js';
 import { Solo, onShift, platformPhones, outfitted, soloPose, soloPre, workwear } from './solo.js';
+import { Parties } from './parties.js';
 
 // extra passengers, office clothes mostly, so a rush-hour car has more faces in it
 CAST.push(
@@ -38,6 +39,7 @@ export class Crowd {
     this.cars = car.doorZ;
     this.makeSpots();
     this.solo = new Solo(this);
+    this.parties = new Parties(this);
   }
   // -- numbers
   plan(i) {
@@ -62,8 +64,9 @@ export class Crowd {
   fill(P) {
     this.pp = P;
     this.mad();
-    const n = this.plan(this.ride.i).want;
+    let n = this.plan(this.ride.i).want;
     if (!n && this.dir.manic.due(true)) this.dir.spawn(true, { manic: true }); // alone at 2 am, except for one
+    n -= this.parties.fill(n);
     for (let k = 0; k < n; k++) this.dir.spawn(true);
   }
 
@@ -128,6 +131,7 @@ export class Crowd {
     ).c;
   }
   assign(p) {
+    if (this.parties.claim(p)) return;
     const { car, dir } = this,
       people = dir.people,
       n = people.length,
@@ -193,8 +197,8 @@ export class Crowd {
       last = k === ride.pat.s.length - 1,
       est = last ? 0 : here ? Math.max(0, this.pl.want - here * (1 - this.pl.off)) : this.pl.on;
     // for our car: in two knots either side of each door. For the rest of the train: spread along the platform
-    const n = Math.round(est),
-      busy = this.force.crowd !== undefined ? this.force.crowd / 4 : est,
+    let n = Math.round(est);
+    const busy = this.force.crowd !== undefined ? this.force.crowd / 4 : est,
       ent = entries(ride.pat.s[k], this.clock.h, this.clock.weekend), // a busy station has people milling about for other trains too
       rest = Math.min(72, some(busy * 2.2 + (62 * ent) / (ent + 5000)));
     const at = (x, z, near) => {
@@ -203,6 +207,7 @@ export class Crowd {
       this.wait.push({ x, z, near });
       return true;
     };
+    n -= this.parties.queue(n, k, at);
     for (let i = 0; i < n; i++)
       for (let t = 0; t < 12; t++) {
         const d = pick(car.doorZ);
@@ -221,7 +226,8 @@ export class Crowd {
     this.wait.forEach((w, i) => {
       // whichever character is furthest from their nearest double
       let bs = -1;
-      kinds.forEach((c, j) => {
+      if (w.cast) w.kind = 0; // already somebody's friend
+      else kinds.forEach((c, j) => {
         const s = (sets.get(c[0])?.l || []).reduce((m, o) => Math.min(m, Math.hypot(o.x - w.x, o.z - w.z)), 40) + R(1);
         if (s > bs) {
           bs = s;
@@ -236,7 +242,7 @@ export class Crowd {
       const l = sets.get(key).l;
       w.look = workwear(key) || outfit(l.length);
       l.push(w);
-      w.yaw = (-side * Math.PI) / 2 + (w.near !== undefined ? R(0.7, -0.7) : R(1.9, -1.9));
+      w.yaw = w.to ? Math.atan2(side * (w.to[0] - w.x), w.to[1] - w.z) : (-side * Math.PI) / 2 + (w.near !== undefined ? R(0.7, -0.7) : R(1.9, -1.9));
       w.k = R(1.04, 0.95);
     });
     const M = new THREE.Matrix4(),
@@ -287,13 +293,13 @@ export class Crowd {
       last = ride.i === ride.pat.s.length - 1,
       calm = dir.people.filter((p) => p.state === 'calm' && !p.leaving && !p.boarding),
       pl = this.plat?.k === ride.i ? this.pl : (this.pl = this.plan(ride.i)),
-      off = last ? calm.length : Math.min(calm.length, some(calm.length * pl.off)),
+      going = this.parties.off(calm, last ? calm.length : Math.min(calm.length, some(calm.length * pl.off))),
+      off = going.length,
       stay = dir.people.filter((p) => !p.leaving).length - off,
       on = last ? 0 : Math.max(0, pl.want - stay);
-    calm.sort(() => Math.random() - 0.5);
     const out = {};
-    calm.slice(0, off).forEach((p) => {
-      const d = car.doorZ.reduce((a, b) => (Math.abs(b - p.pos.z) < Math.abs(a - p.pos.z) ? b : a));
+    going.forEach((p) => {
+      const d = p.party?.g.door ?? car.doorZ.reduce((a, b) => (Math.abs(b - p.pos.z) < Math.abs(a - p.pos.z) ? b : a));
       p.exit = d;
       (out[d] ||= []).push(p);
     });
@@ -305,11 +311,12 @@ export class Crowd {
       doorT[d] = l.length ? 1.6 + l.length * 0.42 : 1.1;
       clear = Math.max(clear, doorT[d]);
     }
-    const waiting = (this.wait || []).filter((w) => !w.gone && w.near !== undefined),
+    const waiting = (this.wait || []).filter((w) => !w.gone && w.near !== undefined && !w.member),
       per = {};
     let end = clear;
+    const queue = this.parties.boarding(this.wait || [], on);
     for (let i = 0; i < on; i++) {
-      const w = waiting.shift(),
+      const w = queue.shift() || waiting.shift(),
         d = w ? w.near : pick(car.doorZ);
       per[d] = (per[d] || 0) + 1;
       const t = doorT[d] + per[d] * 0.6 + R(0.25);
@@ -326,9 +333,9 @@ export class Crowd {
   board(w, side, d, manic = false) {
     const { dir, car } = this,
       H = car.H;
-    if (this.shut || dir.over) return;
+    if (this.shut || dir.over) return this.parties.miss(w);
     this.next = { cast: w ? w.cast : this.cast(), door: d };
-    const p = dir.spawn(false, { manic });
+    const p = dir.spawn(false, { manic, party: w?.member });
     this.next = null;
     if (!p) return;
     if (w) {
@@ -376,7 +383,7 @@ export class Crowd {
     p.slide = null;
     const lane = (Math.sign(p.pos.x) || 1) * 0.3,
       o = R(0.26, -0.26),
-      far = pick([-1, 1]) * R(17, 9),
+      far = (p.party?.g.far ?? pick([-1, 1])) * R(17, 9),
       pw = this.plat?.pw || 4.2,
       pts = Math.abs(z - d) > 0.7 ? [{ x: lane, z }, { x: lane, z: d + Math.sign(z - d) * 0.35 }] : [];
     pts.push({ x: side * (H - 0.35), z: d + o }, { x: side * (H + 0.6), z: d + o });
@@ -699,7 +706,7 @@ Person.prototype.update = function (dt, sway, eye) {
     this.holdW = clamp(held + clamp(w - held, -dt * 3.5, dt * 2.2));
     if (h) {
       this.arm[h.s] = this.holdW;
-      this.arm[h.s === 'L' ? 'R' : 'L'] = 0;
+      this.arm[h.s === 'L' ? 'R' : 'L'] = this.party?.arm || 0;
       const t = this.armT[h.s],
         dx = this.pos.x - h.x,
         dz = this.pos.z - h.z,
