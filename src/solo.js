@@ -228,7 +228,7 @@ export function giveCarry(p, crowd, n = chooseBag(p, crowd)) {
 // called once for everybody, by Crowd.dress
 export function outfitted(p, crowd) {
   env = { h: crowd.clock.h, we: crowd.clock.weekend };
-  if (p.manic) {
+  if (p.manic || p.visit) {
     p.solo = p.carry = null;
     return;
   }
@@ -240,6 +240,7 @@ export function outfitted(p, crowd) {
       s.s = 'R';
     }
   }
+  if (p.party?.gear) p.carry = null; // tourists have their own things: see party-props.js
   if (p.carry === undefined) giveCarry(p, crowd);
 }
 // uniforms for people whose job shows. Scrubs come in white, so they are dyed
