@@ -331,6 +331,7 @@ const left = V(),
   ONE = V(1, 1, 1),
   UP = V(0, 1, 0),
   AZ = V(0, 0, 1);
+const AXES = { left, fwd };
 let night = 0;
 
 // undo last frame's bow where the clip has not moved that bone since, or it would add up
@@ -379,7 +380,13 @@ const A = V(),
   qb = Q(),
   dv = V(),
   ds = V();
-function reach(p, s, T, w, hq = null, c = -1, th = 0) {
+export function frame(p) {
+  // the body's own left and forward. reach() works from these
+  left.set(Math.cos(p.yaw), 0, -Math.sin(p.yaw));
+  fwd.set(Math.sin(p.yaw), 0, Math.cos(p.yaw));
+  return AXES;
+}
+export function reach(p, s, T, w, hq = null, c = -1, th = 0, elbow = null) {
   const up = p.b[s + 'arm'],
     fo = p.b[s + 'fore'],
     ha = p.b[s + 'hand'];
@@ -396,6 +403,7 @@ function reach(p, s, T, w, hq = null, c = -1, th = 0) {
   // elbows down, out and a little back
   v4.copy(left).multiplyScalar(s === 'L' ? 0.55 : -0.55).addScaledVector(fwd, -0.25);
   v4.y -= 0.85;
+  if (elbow) v4.copy(elbow);
   v4.addScaledVector(D, -v4.dot(D)).normalize();
   El.copy(A).addScaledVector(D, x).addScaledVector(v4, h);
   d1.setFromUnitVectors(dv.copy(Bv).sub(A).normalize(), ds.copy(El).sub(A).normalize());
@@ -445,7 +453,8 @@ export function soloPose(p, dt, h) {
 function act(p, s, dt, h, calm, B) {
   const K = KINDS[s.kind],
     walking = p.path.length > 0,
-    wanted = p.asked || p.dir?.visitors?.eyes.get(p)?.at, // giving directions, or paying somebody
+    calmed = 1 - (p.fear?.up || 0), // everything they were doing stops when they take fright: see fear.js
+    wanted = p.asked || p.fear?.busy || p.dir?.visitors?.eyes.get(p)?.at, // giving directions, or paying somebody
     want = calm && !wanted && !p.fallTo && K.shape && (!!K.stay || (walking || p.slide || p.leaving || p.exit !== undefined ? s.walker : true)) ? 2 : 0;
   // the hand that is free. If that changes, put the thing away first and take it out again with the other
   const side = h ? (h.s === 'L' ? 'R' : 'L') : s.now || s.s;
@@ -484,7 +493,7 @@ function act(p, s, dt, h, calm, B) {
     if (s.kind === 'music') {
       // keeping time
       keep(p, s);
-      worldTurn(B.head, aq.setFromAxisAngle(left, 0.05 + 0.045 * Math.sin(s.t * 5.6) * clamp(Math.sin(s.t * 0.23) * 3)));
+      worldTurn(B.head, aq.setFromAxisAngle(left, calmed * 0.05 + calmed * 0.045 * Math.sin(s.t * 5.6) * clamp(Math.sin(s.t * 0.23) * 3)));
       finish(p, s, h);
     }
     return;
@@ -509,9 +518,10 @@ function act(p, s, dt, h, calm, B) {
       dy = eye.y - hip.y - O[1] - lapUp;
     bow = clamp(Math.atan2(dy, O[0]) * (0.6 + s.slump * 1.1), 0, 0.92) * g + 0.12 * use * (1 - film);
   }
-  bow *= 1 - film;
+  bow *= (1 - film) * calmed;
+  tilt *= calmed;
   // all three turn about the same axis, so each can be worked out from where its parent was and the skeleton updated once
-  if (p.sit) nod(B.spine, (s.slump + (s.kind === 'doze' ? 0.12 * s.nod : 0)) * (s.kind === 'doze' ? 1 : use));
+  if (p.sit) nod(B.spine, calmed * (s.slump + (s.kind === 'doze' ? 0.12 * s.nod : 0)) * (s.kind === 'doze' ? 1 : use));
   nod(B.neck, bow * 0.48);
   nod(B.head, bow * 0.52);
   (p.sit ? B.spine : B.neck).updateWorldMatrix(false, true);
@@ -765,7 +775,7 @@ export class Solo {
     }
     if (t && s.saw !== t) {
       s.saw = t;
-      s.film = Math.random() < 0.3 && n < 4 ? -R(2.6, 0.5) : 0; // it takes them a moment
+      s.film = (p.fear?.films ?? Math.random() < 0.3) && n < 4 ? -R(2.6, 0.5) : 0; // it takes them a moment
       s.rec = s.film < 0;
     }
     if (!t || d < 1.7 || p.path.length) {
@@ -811,7 +821,8 @@ export class Solo {
     const st = p.state,
       calm = st === 'calm' || st === 'beaten',
       sit = p.sit && !p.slide,
-      go = calm && (p.path.length > 0 || p.leaving || p.boarding || !!p.slide),
+      fled = st === 'calm' && p.fear?.run && !p.leaving, // gone off down the car in a fright, with whatever was already in hand
+      go = calm && (p.path.length > 0 || p.leaving || p.boarding || !!p.slide || fled),
       pack = c.n.startsWith('pack'),
       wall = !go && p.spot?.door !== undefined, // leaning back on the panel by the door
       far = c.at === 'floor' && Math.hypot(c.F.x - p.pos.x, c.F.z - p.pos.z) > 1.15;
@@ -819,6 +830,7 @@ export class Solo {
     if (p.fallTo) at = 'floor';
     else if (!calm && c.at) at = c.at === 'lap' ? 'floor' : c.at;
     else if (go && far && !p.leaving) at = 'floor';
+    else if (fled && c.n !== 'stroller' && c.at) at = c.at === 'lap' ? (pack ? 'front' : 'side') : ['front', 'back', 'side', 'arm'].includes(c.at) ? c.at : 'floor';
     else if (pack) at = sit ? (c.lap ? 'lap' : 'floor') : wall ? (c.front ? 'front' : 'floor') : c.front && this.crowd.dir.people.length > 34 ? 'front' : 'back';
     else if (c.n === 'tote') at = sit ? (c.lap ? 'lap' : 'floor') : 'side';
     else if (c.n === 'gym') at = go ? 'side' : sit ? 'floor' : 'side';
