@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import { Person, curl, CAST, clamp, ease } from './people.js';
+import { land, react, reel, guardDrop, FOE_KIT, foePose, foeLanded } from './moves.js';
 const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z),
   R = (a, b) => b + Math.random() * (a - b),
   pick = (a) => a[(Math.random() * a.length) | 0];
@@ -418,7 +419,7 @@ export class Director {
   }
   fight(p, dt, d, P, eye, slot) {
     p.look = eye;
-    p.cd -= dt;
+    p.cd -= dt * (p.winded > 0 ? 0.65 : 1);
     p.face(P.p.x, P.p.z, 1 - Math.exp(-9 * dt));
     const rank = slot.indexOf(p),
       A = p.atk,
@@ -437,7 +438,7 @@ export class Director {
         .copy(base)
         .addScaledVector(f, 0.36)
         .addScaledVector(r, s === 'L' ? 0.15 : -0.15);
-      p.armT[s].y = 1.38 + Math.sin(p.phase + this.t * 5 + (s === 'L' ? 0 : 1.6)) * 0.025;
+      p.armT[s].y = 1.38 - guardDrop(p) + Math.sin(p.phase + this.t * 5 + (s === 'L' ? 0 : 1.6)) * 0.025;
     };
     guard('L', 0.92);
     guard('R', 0.92);
@@ -456,7 +457,7 @@ export class Director {
         p.legT.copy(base).addScaledVector(f, x < 0 ? 0.3 : 0.3 + 0.68 * x);
         p.legT.y = x < 0 ? 0.1 + 0.42 * -x : 0.52 + 0.5 * x;
         p.lean = -0.22 * Math.abs(x);
-      } else {
+      } else if (!foePose(A, p, x, base, f, r, tgt)) {
         const set = (q) => {
           const back = V()
             .copy(base)
@@ -481,7 +482,10 @@ export class Director {
             p.recoil = 0.5;
             this.audio.thud(0.9, p.pos);
             this.hooks.msg?.('Parried');
-          } else if (o === 'hit') this.audio.thud(1);
+          } else if (o === 'hit') {
+            this.audio.thud(1);
+            foeLanded(A, p, P);
+          }
         }
       }
       if (A.t > w + h + A.rec) {
@@ -505,16 +509,17 @@ export class Director {
           hook: { wind: 0.62, rec: 0.5, dmg: 11, reach: 1.38 },
           shove: { wind: 0.46, rec: 0.45, dmg: 5, reach: 1.3 },
           kick: { wind: 0.56, rec: 0.5, dmg: 9, reach: 1.6 },
+          ...FOE_KIT,
         };
       const kind = pick(
         {
-          boxer: ['jab', 'jab', 'hook'],
-          wild: ['hook', 'hook', 'shove'],
-          kicker: ['kick', 'jab', 'kick'],
+          boxer: ['jab', 'jab', 'hook', 'upper'],
+          wild: ['hook', 'hook', 'shove', 'upper'],
+          kicker: ['kick', 'jab', 'round'],
           shover: ['shove', 'hook', 'jab'],
         }[p.style],
       );
-      p.atk = { kind, t: 0, side: Math.random() < 0.5 ? 'L' : 'R', ...K[kind], wind: K[kind].wind * sl };
+      p.atk = { kind, t: 0, side: Math.random() < 0.5 ? 'L' : 'R', ...K[kind], wind: K[kind].wind * sl * (p.winded > 0 ? 1.3 : 1) };
       if (Math.random() < 0.3) this.bark(p, 'at', 1.1);
     }
   }
@@ -581,20 +586,22 @@ export class Director {
       this.go(p, 'fight');
       p.cd = 0.5;
     }
+    if (o.move) o = land(this, P, p, o);
     p.hp -= o.dmg;
     p.twitch = 0;
     const d = V(p.pos.x - P.p.x, 0, p.pos.z - P.p.z).normalize();
     p.knock = (p.knock || V()).copy(d).multiplyScalar(o.knock);
     p.recoil = Math.min(0.7, 0.22 + o.dmg * 0.015);
     p.recoilS = R(0.5, -0.5);
+    if (o.move) react(p, o, d, P);
     if (o.dmg > 16 || Math.random() < 0.35) {
       p.atk = null;
       p.leanS = 0;
       p.cd = Math.max(p.cd || 0, 0.45);
     }
-    this.audio.thud(0.7 + o.dmg / 40, p.pos);
+    this.audio.thud(0.7 + o.dmg / 40, p.pos, o.zone);
     if (Math.random() < 0.6) this.bark(p, 'hu', 0.9);
-    this.hooks.hit?.(o.dmg);
+    this.hooks.hit?.(o.dmg, o.fin);
     if (p.hp <= 0) {
       p.state = 'down';
       p.atk = null;
@@ -643,4 +650,5 @@ Person.prototype.update = function (dt, sway, eye) {
     this.dir?.clampP(this);
   }
   base.call(this, dt, sway, eye);
+  reel(this, dt);
 };

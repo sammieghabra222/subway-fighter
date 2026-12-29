@@ -172,14 +172,16 @@ function start(route, force = {}) {
   });
   const player = new Player(cam, scene, car, sound || mute),
     dir = new Director(scene, car, sound || mute, {
-      hit: (d) => {
-        G.stop = 0.035 + d * 0.0012;
+      hit: (d, fin) => {
+        G.stop = 0.035 + d * 0.0012 + (fin ? 0.07 : 0);
       },
       ko: () => {
         $('ko').textContent = dir.ko;
       },
       msg: say,
+      combo,
     });
+  player.people = dir.people;
   G = {
     route,
     spec,
@@ -300,6 +302,18 @@ function say(t) {
   m.style.opacity = 1;
   clearTimeout(say.t);
   say.t = setTimeout(() => (m.style.opacity = 0), 1500);
+}
+
+function combo(name, n) {
+  // hits in a row, with the name of the combination when one lands
+  const m = $('combo');
+  if (n < 2) return;
+  if (name) m.firstChild.textContent = name;
+  else if (n === 2 || m.style.opacity === '0') m.firstChild.textContent = '';
+  m.lastChild.textContent = `${n} hits`;
+  m.style.opacity = 1;
+  clearTimeout(combo.t);
+  combo.t = setTimeout(() => (m.style.opacity = 0), 1250);
 }
 
 function tick(dt) {
