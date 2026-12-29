@@ -167,7 +167,7 @@ export class Person {
     this.name = name;
     this.voice = voice;
     this.id = uid++;
-    this.fem = name.startsWith('female');
+    this.fem = /(^|_)female/.test(name);
     this.root = new THREE.Group();
     this.inner = new THREE.Group();
     this.root.add(this.inner);
