@@ -62,6 +62,20 @@ export class World {
       for (let i = 0; i < 5; i++) el.box(M.green, x + Math.sign(x) * 0.45, -0.3, -SEG / 2 + i * 2.4, 0.05, 1, 0.05);
     }
     // buildings along the street
+    // lit windows for after dark, on the same grid as the facades below
+    const lamps = (lit) =>
+      canvas(128, 256, (g, w, h) => {
+        g.fillStyle = '#000';
+        g.fillRect(0, 0, w, h);
+        for (let r = 0; r < 8; r++)
+          for (let c = 0; c < 4; c++) {
+            if (Math.random() > lit) continue;
+            g.fillStyle = ['#ffcf87', '#ffdfae', '#ffc06a', '#dfe6ff', '#8fb0ff'][(Math.random() * 4.3) | 0];
+            g.globalAlpha = rnd(1, 0.45);
+            g.fillRect(8 + c * 31, 8 + r * 31.5, 18, 20);
+            g.globalAlpha = 1;
+          }
+      });
     const facade = (b, lit) =>
       canvas(
         256,
@@ -85,14 +99,28 @@ export class World {
         },
         { repeat: [1, 1] },
       );
-    this.fac = ['#8b4b38', '#a4715a', '#7c6a5c', '#b9a58a', '#6a3b32'].map((c) => S({ map: facade(c, 0.12), roughness: 0.9 }));
-    const roof = S({ color: '#4a4642', roughness: 1 });
+    this.fac = ['#8b4b38', '#a4715a', '#7c6a5c', '#b9a58a', '#6a3b32'].map((c) =>
+      S({ map: facade(c, 0.12), roughness: 0.9, emissive: '#fff', emissiveMap: lamps(0.42), emissiveIntensity: 0 }),
+    );
+    const roof = (this.M.roof = S({ color: '#4a4642', roughness: 1 }));
+    // street lamps at the height of the elevated tracks
+    const sl = new Kit();
+    this.M.street = new THREE.MeshBasicMaterial({ color: '#000' });
+    for (const [x, z] of [
+      [-X - 4.6, -2],
+      [X + 7.4, 3.5],
+    ]) {
+      sl.box(M.beam, x, -5.2, z, 0.1, 9, 0.1);
+      sl.box(M.beam, x - Math.sign(x) * 0.6, -0.75, z, 1.2, 0.07, 0.07);
+      sl.box(this.M.street, x - Math.sign(x) * 1.15, -0.82, z, 0.55, 0.08, 0.2);
+    }
     this.segs = Array.from({ length: NSEG }, (_, i) => {
       const g = new THREE.Group(),
         t = tun.build(false),
         b = bed.build(false),
         e = el.build(false),
         city = new THREE.Group();
+      city.add(sl.build(false));
       g.add(t, b, e, city);
       this.root.add(g);
       for (const s of [-1, 1]) {
@@ -117,17 +145,28 @@ export class World {
       new THREE.ShaderMaterial({
         side: THREE.BackSide,
         depthWrite: false,
-        uniforms: { d: { value: 1 } },
+        uniforms: { d: { value: 1 }, u: { value: 0 }, sd: { value: new THREE.Vector3(0, 0, 1) } },
         vertexShader: 'varying vec3 p;void main(){p=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
         fragmentShader:
-          'varying vec3 p;uniform float d;void main(){float h=normalize(p).y;vec3 c=mix(vec3(.78,.84,.88),vec3(.27,.47,.72),smoothstep(0.,.5,h));gl_FragColor=vec4(c*1.15*d,1.);\n#include <tonemapping_fragment>\n#include <colorspace_fragment>\n}',
+          'varying vec3 p;uniform float d;uniform float u;uniform vec3 sd;void main(){vec3 n=normalize(p);float h=n.y;vec3 c=mix(vec3(.78,.84,.88),vec3(.27,.47,.72),smoothstep(0.,.5,h))*1.15*d;float a=.5+.5*dot(normalize(n.xz),sd.xz);c+=u*(vec3(1.,.38,.12)*exp(-max(h,0.)*7.)*(.25+.75*a*a)+vec3(.2,.13,.25)*exp(-max(h,0.)*3.))*.8;c+=(1.-d)*(vec3(.05,.034,.026)*exp(-max(h,0.)*5.)+vec3(.006,.008,.016));gl_FragColor=vec4(c,1.);\n#include <tonemapping_fragment>\n#include <colorspace_fragment>\n}',
       }),
     );
     this.sky.visible = false;
     this.root.add(this.sky);
     this.far = new THREE.Group();
     const fk = new Kit(),
-      fm = S({ color: '#8ea0b0', roughness: 1 });
+      fm = (this.M.far = S({ color: '#8ea0b0', roughness: 1, emissive: '#fff', emissiveIntensity: 0 }));
+    fm.emissiveMap = canvas(128, 256, (g, w, h) => {
+      g.fillStyle = '#000';
+      g.fillRect(0, 0, w, h);
+      for (let y = 3; y < h; y += 5)
+        for (let x = 3; x < w; x += 6) {
+          if (Math.random() > 0.32) continue;
+          g.fillStyle = Math.random() < 0.75 ? '#ffd79a' : '#cfe0ff';
+          g.globalAlpha = rnd(0.9, 0.2);
+          g.fillRect(x, y, 2.4, 2);
+        }
+    });
     for (let i = 0; i < 90; i++) {
       const s = i % 2 ? 1 : -1,
         z = rnd(400, -400),
@@ -137,8 +176,9 @@ export class World {
     this.far.add(fk.build(false));
     const water = new THREE.Mesh(
       new THREE.PlaneGeometry(1200, 1200).rotateX(-Math.PI / 2),
-      S({ color: '#40606b', roughness: 0.22, metalness: 0.3 }),
+      (this.M.water = S({ color: '#40606b', roughness: 0.22, metalness: 0.3 })),
     );
+    this.day0 = {};
     water.position.y = -26;
     this.far.add(water);
     this.root.add(this.far);
@@ -146,6 +186,40 @@ export class World {
     this.X = X;
     this.type = () => 'tunnel';
     this.station = null;
+  }
+  // the hour of the day outside: sun = {el, az}, z = +1 when +z is north. Returns the haze colour.
+  setSky(sun, z) {
+    const day = Math.min(1, Math.max(0, (sun.el + 0.1) / 0.3)),
+      low = Math.exp(-(((sun.el - 0.03) / 0.13) ** 2)),
+      haze = (this.haze ||= new THREE.Color());
+    if (Math.abs(sun.el - (this.el ?? 9)) < 0.002) return haze;
+    this.el = sun.el;
+    const M = this.M,
+      u = this.sky.material.uniforms,
+      night = 1 - day;
+    u.d.value = day;
+    u.u.value = low;
+    u.sd.value.set(Math.sin(sun.az) * z, 0, -Math.cos(sun.az) * z);
+    haze.setRGB(0.028 + day * 0.484 + low * 0.12, 0.022 + day * 0.55 + low * 0.03, 0.022 + day * 0.592);
+    // the car's lights are scene lights, so after dark the street has to be dimmed by hand
+    for (const m of this.fac) {
+      m.color.setScalar(0.05 + 0.95 * day);
+      m.emissiveIntensity = 1.05 * Math.min(1, night * 1.4);
+    }
+    for (const [k, lo] of [
+      ['roof', 0.04],
+      ['green', 0.22],
+      ['far', 0.03],
+      ['water', 0.08],
+    ]) {
+      const c = (this.day0[k] ||= M[k].color.clone());
+      M[k].color.copy(c).multiplyScalar(lo + (1 - lo) * day);
+    }
+    if (this.station?.open)
+      for (const m of this.station.g.dim) m.color.copy((m.userData.day ||= m.color.clone())).multiplyScalar(0.34 + 0.66 * day);
+    M.far.emissiveIntensity = 3 * Math.min(1, night * 1.4);
+    M.street.color.set('#ffb765').multiplyScalar(0.05 + 3.4 * Math.max(0, night * 1.6 - 0.6));
+    return haze;
   }
   // type(s): what surrounds the track at distance s
   setTrack(type) {
@@ -160,6 +234,7 @@ export class World {
       });
     }
     this.station = info ? { ...info, g: this.buildStation(info) } : null;
+    this.el = 9; // light the new platform for the time of day
     if (info) this.root.add(this.station.g);
   }
 
@@ -301,6 +376,7 @@ export class World {
       if (!open) k.add(new THREE.PlaneGeometry(1.9, 0.95), m[(h + (z | 0) + 99) % 8], [wx - s * 0.13, 1.35, z + 0.4], [0, ry, 0]);
     }
     g.add(k.build(false));
+    g.dim = [M.plat, M.col, M.ceil];
     return g;
   }
 }

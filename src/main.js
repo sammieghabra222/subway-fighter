@@ -12,6 +12,9 @@ import { Player } from './player.js';
 import { Director } from './director.js';
 import { Sound } from './audio.js';
 import { json } from './assets.js';
+import { Crowd } from './crowd.js';
+import { loadLods } from './lod.js';
+import { Clock, TIMES, loadRidership } from './ridership.js';
 
 const $ = (i) => document.getElementById(i),
   Q = new URLSearchParams(location.search),
@@ -31,6 +34,7 @@ let scene,
   sound,
   ready = false,
   sel = null,
+  when = 'now',
   sens = 1,
   fx = !Q.has('nofx');
 let pr = Math.min(devicePixelRatio, 1.75),
@@ -170,6 +174,7 @@ function start(route, force = {}) {
     if (o.isMesh && [car.M.ceil, car.M.wall, car.M.end, car.M.floor, car.M.glass, car.M.dark].includes(o.material))
       o.castShadow = false;
   });
+  const clock = new Clock(force.time ?? when);
   const player = new Player(cam, scene, car, sound || mute),
     dir = new Director(scene, car, sound || mute, {
       hit: (d, fin) => {
@@ -184,7 +189,10 @@ function start(route, force = {}) {
       rant: (t, s) => performance.now() > (cap.busy || 0) && (cap(t, s), (cap.busy = 0)),
     });
   player.people = dir.people;
+  const crowd = new Crowd(dir, car, ride, route, clock, data.stops, force);
   G = {
+    clock,
+    crowd,
     route,
     spec,
     car,
@@ -214,9 +222,8 @@ function start(route, force = {}) {
   sound?.setCar(spec);
   placeStation(i);
   world.update(ride.s);
-  const c = route.id === 'GS' ? 6 : 9;
-  for (let k = 0; k < (force.crowd ?? c); k++) dir.spawn(true);
   player.p.set(0, 0, car.doorZ[1] ?? 0);
+  crowd.fill(player);
   player.yaw = Math.PI * (Math.random() < 0.5 ? 0 : 1);
   G.door = 1;
   car.setDoors(G.side, 1);
@@ -262,6 +269,7 @@ function placeStation(k) {
     open: ride.out[k],
     pos: ride.P[k],
   });
+  G.crowd.station(k, world.station, side, ride.out[k]);
   G.stSide = side;
   G.stK = k;
   if (ride.phase === 'dwell') G.side = side;
@@ -331,7 +339,7 @@ function tick(dt) {
   if (r.phase === 'dwell') {
     r.v = 0;
     r.a = 0;
-    const hold = r.i === last ? Infinity : 8.5;
+    const hold = r.i === last ? Infinity : 8.5 + g.crowd.extra;
     if (!g.told && r.t > 0.4) {
       g.told = true;
       if (r.i === last) {
@@ -388,10 +396,11 @@ function tick(dt) {
       $('sc').textContent = g.stops;
       signs();
       sound?.brake();
+      g.crowd.arrive(g.side);
       setTimeout(() => {
         if (G === g) {
           sound?.doors(true);
-          D.station(g.side, 2 + ((Math.random() * 3) | 0));
+          D.station(g.side, 0);
         }
       }, 500);
     }
@@ -406,6 +415,11 @@ function tick(dt) {
     r.phase === 'dwell' ? (g.doorT < 0 ? c.setRGB(1.8, 0.12, 0.1) : c.setRGB(0.15, 1.7, 0.3)) : c.setRGB(0.8, 0.85, 1);
   }
   w.update(r.s);
+  // the clock keeps the timetable's pace, so an hour's ride takes an hour of the day
+  const leg = r.phase === 'dwell' ? r.pat.t[Math.min(r.i, last - 1)] : r.pat.t[r.i - 1];
+  g.clock.tick((dt * (leg || 90)) / 3600 / 52);
+  if (g.clock.label !== g.clk) $('hc').textContent = g.clk = g.clock.label;
+  g.crowd.tick(dt, g);
   // body of the train: sway, rail joints, lurches
   const v = r.v / 16,
     T = g.t;
@@ -425,18 +439,28 @@ function tick(dt) {
   g.o = (g.o || 0) + (w.out - (g.o || 0)) * Math.min(1, dt * 2.2);
   const o = g.o,
     li = g.lights;
-  g.hemi.intensity = (1.15 + o * 0.7) * li;
+  // o = how far out of the tunnel we are, day = how much daylight there is out there
+  const sun = g.clock.sun,
+    day = o * clamp((sun.el + 0.1) / 0.3),
+    low = o * Math.exp(-(((sun.el - 0.03) / 0.13) ** 2)),
+    zd = r.pat.dir === '0' ? 1 : -1,
+    sky = w.setSky(sun, zd);
+  g.hemi.intensity = (1.15 + day * 0.7) * li;
   g.key.intensity = 1.35 * li;
   g.f1.intensity = g.f2.intensity = 0.6 * li;
-  g.sun.intensity = o * 2.3;
-  g.fog.color.setRGB(0.012 + o * 0.5, 0.012 + o * 0.56, 0.014 + o * 0.6);
+  car.M.glass.color.set('#8fa3a8').multiplyScalar(1 - 0.75 * (o - day)); // no milky glass against a dark street
+  g.sun.intensity = day * 2.3;
+  g.sun.position.set(Math.sin(sun.az) * zd * 10, 2 + Math.max(0, sun.el) * 9, -Math.cos(sun.az) * zd * 10);
+  g.sun.color.setRGB(1, 0.94 - low * 0.32, 0.82 - low * 0.5);
+  g.fog.color.setRGB(0.012, 0.012, 0.014).lerp(sky, o);
   g.fog.near = 25 + o * 60;
   g.fog.far = 130 + o * 470;
-  rr.toneMappingExposure = 0.96 - o * 0.2;
+  rr.toneMappingExposure = 0.96 - day * 0.2;
   // people
   P.block = !!g.keys.KeyQ && !P.seat;
   P.update(dt, g.over ? {} : g.keys, -g.ax, g.sway, (A, o) => D.strike(P, A, o));
   D.update(dt, P, g.sway, r.phase === 'dwell', cam);
+  g.crowd.detail(g);
   if (sound?.c) sound.listener(cam.position, P.forward());
   if (P.hp < 30 && T - (g.hb || 0) > 0.95) {
     g.hb = T;
@@ -637,6 +661,17 @@ function menu() {
     L.append(b);
   }
 }
+function times() {
+  const T = $('when');
+  for (const [k, n] of Object.entries(TIMES)) {
+    const l = document.createElement('label'),
+      i = document.createElement('input');
+    Object.assign(i, { type: 'radio', name: 'when', value: k, checked: k === when });
+    i.onchange = () => (when = k);
+    l.append(i, n);
+    T.append(l);
+  }
+}
 function go() {
   const b = $('go');
   b.disabled = !(ready && sel);
@@ -683,6 +718,10 @@ function frame(now) {
       pr = Math.max(0.85, pr * 0.8);
       slow = 0;
       size();
+    } else if (slow > 90 && Crowd.max > 24) {
+      Crowd.max = Math.round(Crowd.max * 0.75); // sharpness is already as low as it goes, so thin the crowd from here on
+      G.crowd.cap = Math.min(G.crowd.cap, Crowd.max);
+      slow = 0;
     }
   }
   composer.render(dt);
@@ -691,9 +730,11 @@ function frame(now) {
   data = await json('lines.json');
   byId = Object.fromEntries(data.routes.map((r) => [r.id, r]));
   menu();
+  times();
   await loadPeople((p) => {
     $('go').textContent = `Loading ${Math.round(p * 100)}%`;
   });
+  await Promise.all([loadLods(), loadRidership()]);
   ready = true;
   go();
   requestAnimationFrame(frame);

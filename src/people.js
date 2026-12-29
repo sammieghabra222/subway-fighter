@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+import { clone } from 'three/examples/jsm/utils/SkeletonUtils.js';
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
 import { bytes, json } from './assets.js';
 
@@ -24,7 +25,7 @@ export const CAST = [
 ];
 // Riders with a lot to say. They are kept out of CAST so nobody ordinary is ever dressed as one; src/manic.js runs them.
 export const RIDERS = ['prophet', 'maestro', 'dispatcher', 'king', 'manager', 'birdlady'];
-const models = {},
+export const models = {},
   clips = {},
   meta = {};
 const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z),
@@ -140,8 +141,12 @@ export function curl(bones, k) {
 
 export function makeModel(name) {
   const src = models[name],
-    o = src,
-    bones = {}; // each cast member appears once at a time, so the loaded model is used directly
+    o = clone(src),
+    bones = {}; // a copy with its own bones; geometry, textures and materials stay shared
+  let sk = null;
+  o.traverse((x) => {
+    if (x.isSkinnedMesh) x.bind((sk ||= x.skeleton), x.bindMatrix); // one skeleton for all the parts
+  });
   o.traverse((x) => {
     if (x.isBone || /^Bip01/.test(x.name)) bones[x.name] = x;
     if (x.isMesh) {
@@ -319,6 +324,7 @@ export class Person {
     scene.remove(this.root);
     this.mixer.stopAllAction();
     this.inner.remove(this.model);
+    this.model.traverse((x) => x.isSkinnedMesh && x.skeleton.dispose());
     this.gone = true;
   }
 }

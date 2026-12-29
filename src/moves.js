@@ -220,9 +220,9 @@ export function land(D, P, p, o) {
       }),
   );
   // the same combination twice running is expected, so it pays once every few seconds on the same person
-  p.seen ||= {};
-  if (f && !(D.t - p.seen[f.name] < 6)) {
-    p.seen[f.name] = D.t;
+  p.comboAt ||= {};
+  if (f && !(D.t - p.comboAt[f.name] < 6)) {
+    p.comboAt[f.name] = D.t;
     o.dmg += f.bonus;
     o.knock *= 1.5;
     o.fin = f.name;

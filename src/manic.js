@@ -411,10 +411,14 @@ export class Manic {
         p.look = null;
         const f = D.seatFront(q);
         p.walk([{ x: p.pos.x * 0.45, z: p.pos.z }, { x: 0.22 * q.side, z: f.z }, f], 1.35, 'm_walk_fast_01', () => D.sitDown(p));
-      } else {
+      } else if (D.people.length < 16) {
+        // in a packed car there is nowhere to go, and crowd.js leans people away instead
         const z = clamp(p.pos.z + s * R(4, 2.4), -L, L);
         if (Math.abs(z - p.pos.z) > 0.6)
-          p.walk([{ x: p.pos.x * 0.8, z }], 1.4, 'm_walk_fast_01', () => p.play('m_idle_nervous_02'));
+          p.walk([{ x: p.pos.x * 0.8, z }], 1.4, 'm_walk_fast_01', () => {
+            D.crowd?.settle(p);
+            p.play('m_idle_nervous_02');
+          });
       }
     } else if (!p.sit && p.cur !== 'm_idle_nervous_02' && d < 5) p.play('m_idle_nervous_02');
   }
