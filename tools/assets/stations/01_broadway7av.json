@@ -9,52 +9,52 @@
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#26323a",
+   "where": "center",
+   "spacing": "normal",
+   "between": false
+  },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8f8d86"
+  },
   "canopy": {
-   "cover": "end",
-   "color": null,
-   "posts": null,
-   "style": null
+   "cover": "full",
+   "color": "#b09a70",
+   "posts": "#26323a",
+   "style": "peaked"
   },
   "windscreen": {
-   "kind": null,
-   "color": "#e8dfbf",
-   "height": null
+   "kind": "metal_panel",
+   "color": "#d8cfae",
+   "height": "full"
   },
   "surroundings": [
    "city",
-   "yard",
-   "park"
+   "park",
+   "yard"
   ],
   "art": [],
   "features": [
    "closed_platform"
   ],
-  "note": "Elevated terminal: one island platform between the two tracks, disused side platforms outside them; green-and-cream boxy windscreens with green lines. Renovated 2015-16. Unused middle track ends short of the platform.",
+  "note": "Elevated terminal: island platform in use between the tracks, disused side platforms outside. Wood-roofed canopy (tan underside) on dark steel posts, cream metal windscreen with open south end.",
   "sources": [
-   "https://subwaynut.com/irt/242n1/index.php"
+   "https://subwaynut.com/irt/242n1/index.php",
+   "https://en.wikipedia.org/wiki/Van_Cortlandt_Park\u2013242nd_Street_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "tablet",
-   "wall",
-   "art",
-   "canopy.color",
-   "canopy.posts",
-   "canopy.style",
-   "windscreen.kind",
-   "windscreen.height"
+   "platform_width"
   ]
  },
  "103": {
   "section": "W P d x u P W",
   "express": [],
   "structure": "elevated",
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": null,
   "band": null,
   "tablet": null,
@@ -62,35 +62,40 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8f8d86"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#8a3a30",
+   "posts": "#3f6a4a",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "corrugated",
+   "color": "#d8cfae",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
   "art": [],
   "features": [],
-  "note": "238 St: own station page not read (fetch budget ran out). Layout assumed from the 225 St page calling it a regular three-track Broadway elevated station with side platforms; look unverified.",
+  "note": "Three-track el, side platforms: beige windscreens and red canopy with green roof at the centre, black waist-high fences and pale gooseneck lamps at the ends.",
   "sources": [
-   "https://subwaynut.com/irt/225n1/index.php"
+   "https://subwaynut.com/irt/225n1/index.php",
+   "https://en.wikipedia.org/wiki/238th_Street_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "tablet",
-   "wall",
-   "art",
-   "section",
-   "structure"
+   "canopy.style"
   ]
  },
  "104": {
   "section": "W P d x u P W",
   "express": [],
   "structure": "elevated",
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": null,
   "band": null,
   "tablet": null,
@@ -98,35 +103,48 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
+  "floor": {
+   "kind": "concrete",
+   "color": "#8f8d86"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#8a3a30",
+   "posts": "#3f6a4a",
+   "style": null
+  },
+  "windscreen": {
+   "kind": null,
+   "color": "#d8cfae",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "highrise"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "desc": "Magic Realism in Kingsbridge: stained glass panels of neighbourhood scenes (Felipe Galindo, 2007)",
+    "colors": []
+   }
+  ],
   "features": [],
-  "note": "231 St: own station page not read (fetch budget ran out). Layout assumed from the 225 St page calling it a regular three-track Broadway elevated station with side platforms; look unverified.",
+  "note": "Beige windscreens with red canopies and green frames at the centre; green waist-high steel fences and lampposts at the ends. Stained-glass panels in the windscreens.",
   "sources": [
-   "https://subwaynut.com/irt/225n1/index.php"
+   "https://subwaynut.com/irt/225n1/index.php",
+   "https://en.wikipedia.org/wiki/231st_Street_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "tablet",
-   "wall",
-   "art",
-   "section",
-   "structure"
+   "canopy.style",
+   "windscreen.kind"
   ]
  },
  "106": {
   "section": "W P d x u P W",
   "express": [],
   "structure": "elevated",
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": null,
   "band": null,
   "tablet": null,
@@ -134,41 +152,43 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8f8d86"
+  },
   "canopy": {
-   "cover": "end",
-   "color": null,
-   "posts": null,
+   "cover": "center",
+   "color": "#8a3a30",
+   "posts": "#3f6a4a",
    "style": null
   },
-  "windscreen": null,
+  "windscreen": {
+   "kind": null,
+   "color": "#d8cfae",
+   "height": "full"
+  },
   "surroundings": [
-   "city"
+   "city",
+   "highrise",
+   "trees"
   ],
   "art": [],
   "features": [],
-  "note": "Three-track el with side platforms at the north end of the Broadway Bridge; canopies toward the south end, red station houses.",
+  "note": "South half has beige windscreens and red canopies with green frames; north half only black waist-high fences and lampposts. Brick towers and wooded hills around.",
   "sources": [
-   "https://subwaynut.com/irt/225n1/index.php"
+   "https://subwaynut.com/irt/225n1/index.php",
+   "https://en.wikipedia.org/wiki/Marble_Hill\u2013225th_Street_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "windscreen",
-   "tablet",
-   "wall",
-   "art",
-   "canopy.color",
-   "canopy.posts",
-   "canopy.style"
+   "canopy.style",
+   "windscreen.kind"
   ]
  },
  "107": {
   "section": "W P d x u P W",
   "express": [],
   "structure": "elevated",
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": null,
   "band": null,
   "tablet": null,
@@ -176,35 +196,44 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8f8d86"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#3a2a2a",
+   "posts": null,
+   "style": null
+  },
+  "windscreen": {
+   "kind": null,
+   "color": "#d8cfae",
+   "height": "full"
+  },
   "surroundings": [
    "city",
+   "trees",
    "yard"
   ],
   "art": [],
   "features": [],
-  "note": "Side-platform el beside the north end of the 207 St Yard; ornate platform signs.",
+  "note": "Beige windscreens with dark canopies in the centre, black waist-high fences and lampposts at the ends; beside the 207 St Yard.",
   "sources": [
-   "https://subwaynut.com/irt/215n1/index.php"
+   "https://subwaynut.com/irt/215n1/index.php",
+   "https://en.wikipedia.org/wiki/215th_Street_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "canopy",
-   "windscreen",
-   "tablet",
-   "wall",
-   "art"
+   "canopy.style",
+   "windscreen.kind",
+   "canopy.posts"
   ]
  },
  "108": {
   "section": "W P d x u P W",
   "express": [],
   "structure": "elevated",
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": null,
   "band": null,
   "tablet": null,
@@ -212,12 +241,20 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8f8d86"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#5a2a26",
+   "posts": "#2a2a2a",
+   "style": null
+  },
   "windscreen": {
    "kind": "corrugated",
-   "color": null,
-   "height": null
+   "color": "#d8cfae",
+   "height": "full"
   },
   "surroundings": [
    "city",
@@ -227,77 +264,80 @@
   "features": [
    "curved"
   ],
-  "note": "Three-track el with side platforms; corrugated windscreens renewed 2010, low old IRT fences at platform ends; 207 St Yard behind the uptown south end.",
+  "note": "Curved three-track el: beige corrugated windscreens, dark red-brown canopy, black waist-high fences and lampposts.",
   "sources": [
-   "https://subwaynut.com/irt/207n1/index.php"
+   "https://subwaynut.com/irt/207n1/index.php",
+   "https://en.wikipedia.org/wiki/207th_Street_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "canopy",
-   "tablet",
-   "wall",
-   "art",
-   "windscreen.color",
-   "windscreen.height"
+   "canopy.style"
   ]
  },
  "109": {
   "section": "W P d u P W",
   "express": [],
-  "structure": "elevated",
-  "platform_width": null,
-  "wall": null,
+  "structure": "embankment",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "concrete",
+   "color": "#9a9890",
+   "rough": true
+  },
   "band": null,
   "tablet": {
    "style": "mosaic",
-   "bg": null,
-   "border": null,
-   "fg": null,
-   "text": "DYCKMAN STREET"
+   "bg": "#2f5a7a",
+   "border": "#4f7a5a",
+   "fg": "#ffffff",
+   "text": "DYCKMAN ST",
+   "font": "serif"
   },
   "caption": null,
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": {
-   "kind": "iron_fence",
-   "color": null,
-   "height": "waist"
+  "floor": {
+   "kind": "concrete",
+   "color": "#8f8d86"
   },
-  "surroundings": null,
+  "canopy": {
+   "cover": "center",
+   "color": "#8a2f28",
+   "posts": "#3f6a4a",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "corrugated",
+   "color": "#d8cfae",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "trees",
+   "cut_walls"
+  ],
   "art": [],
   "features": [],
-  "note": "The only two-track elevated IRT station: two Dyckman Street mosaics at the south end, ornamental railings without windscreens, new cast-iron lamps.",
+  "note": "Two-track embankment station by the Fort George tunnel portal: red canopies with green frames and beige windscreens in the centre, waist-high cast-iron railings and lampposts elsewhere; blue-and-green DYCKMAN ST mosaic on the retaining wall.",
   "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/Dyckman_Street_station_(IRT_Broadway\u2013Seventh_Avenue_Line)"
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "canopy",
-   "surroundings",
-   "wall",
-   "art",
-   "tablet.bg",
-   "tablet.border",
-   "tablet.fg",
-   "windscreen.color"
-  ]
+  "unverified": []
  },
  "110": {
-  "section": "W P d u P W",
+  "section": "W P d c u P W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
-  "wall": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
-   "color": null,
-   "border": null,
+   "color": "#8a7a4a",
+   "border": "#5f7a5a",
    "rows": null,
    "style": "mosaic"
   },
@@ -306,13 +346,24 @@
    "bg": null,
    "border": null,
    "fg": null,
-   "text": "191st STREET"
+   "text": "191st STREET",
+   "font": "serif"
   },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "tiled",
+   "color": "#e9e7df",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true,
+   "letter": "191"
+  },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8a8880"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -320,22 +371,14 @@
   "features": [
    "deep_tube"
   ],
-  "note": "Deepest station (about 180 ft). Original mosaic name tablets near platform ends, plus newer tablets and a mosaic border added about 2003.",
+  "note": "Very deep station: white tiled square columns with black '191' and ochre mosaic caps, black steel columns between the tracks, original and 2003 mosaic tablets.",
   "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/191st_Street_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "wall",
-   "ceiling",
-   "caption",
-   "plaque",
-   "art",
-   "band.color",
-   "band.border",
    "band.rows",
+   "ceiling",
    "tablet.bg",
    "tablet.border",
    "tablet.fg"
@@ -345,24 +388,50 @@
   "section": "W P d u P W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
-  "wall": null,
-  "band": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "brick",
+   "color": "#c9a87c",
+   "rough": false
+  },
+  "band": {
+   "color": "#b07a68",
+   "border": "#5f7a5a",
+   "rows": null,
+   "style": "mosaic"
+  },
   "tablet": {
    "style": "mosaic",
-   "bg": null,
-   "border": null,
-   "fg": null,
-   "text": "181st STREET-GEORGE WASHINGTON BRIDGE"
+   "bg": "#1c2240",
+   "border": "#8a4a3a",
+   "fg": "#ffffff",
+   "text": "181st STREET GEORGE WASHINGTON BRIDGE",
+   "font": "serif"
   },
   "caption": null,
-  "plaque": null,
-  "columns": null,
+  "plaque": {
+   "desc": "multicoloured terracotta medallions and rosettes on the vault",
+   "text": null,
+   "colors": [
+    "#4f7a8a",
+    "#c9a060"
+   ]
+  },
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null,
+   "between": false
+  },
   "ceiling": {
    "kind": "vault",
-   "color": null
+   "color": "#d8d8d4"
   },
-  "floor": null,
+  "floor": {
+   "kind": "tile",
+   "color": "#8d8b86"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -371,56 +440,65 @@
    "deep_tube",
    "high_ceiling"
   ],
-  "note": "Deep station with a large arch over both tracks; north extensions have low ceilings and heavy columns. Several styles of mosaic '181st Street-George Washington Bridge' tablets.",
+  "note": "Huge pale barrel vault over both tracks with terracotta medallions; rust brick wainscot, marble course, multicolour mosaic frieze and tan brick; footbridge across. Platform extensions have low ceilings and white tiled columns marked '181'.",
   "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/181st_Street_station_(IRT_Broadway\u2013Seventh_Avenue_Line)"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "wall",
-   "band",
-   "caption",
-   "plaque",
-   "art",
-   "tablet.bg",
-   "tablet.border",
-   "tablet.fg",
-   "ceiling.color"
-  ]
+   "band.rows",
+   "plaque.text"
+  ],
+  "bench": "wood"
  },
  "112": {
   "section": "W P d u P W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": {
    "tile": "brick",
-   "color": "#b59a76",
+   "color": "#c9a87c",
    "rough": false
   },
   "band": {
-   "color": "#6e4a35",
-   "border": null,
+   "color": "#c9968a",
+   "border": "#4f6a5a",
    "rows": null,
-   "style": null
+   "style": "mosaic"
   },
   "tablet": {
    "style": "mosaic",
-   "bg": null,
-   "border": null,
-   "fg": null,
-   "text": "168th STREET"
+   "bg": "#1f3a2a",
+   "border": "#d8c7a0",
+   "fg": "#ffffff",
+   "text": "168TH STREET",
+   "font": "serif"
   },
   "caption": null,
-  "plaque": null,
-  "columns": null,
+  "plaque": {
+   "desc": "terracotta rosette medallions",
+   "text": null,
+   "colors": [
+    "#b0705a",
+    "#4f6a4a"
+   ]
+  },
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null,
+   "between": false
+  },
   "ceiling": {
    "kind": "vault",
-   "color": null
+   "color": "#d8d8d4"
   },
-  "floor": null,
+  "floor": {
+   "kind": "tile",
+   "color": "#a89e94"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -429,206 +507,220 @@
    "deep_tube",
    "high_ceiling"
   ],
-  "note": "Deep two-track round vault, very high ceiling; brick with unglazed brown below and tan above, IRT mosaics, two footbridges across the arch.",
+  "note": "Round vault, very high; rust brick wainscot, marble course, pink-and-green Greek-key mosaic frieze, tan brick above, dark green '168TH STREET' tablets.",
   "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/168th_Street_station_(New_York_City_Subway)"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "caption",
-   "plaque",
-   "art",
-   "band.border",
    "band.rows",
-   "band.style",
-   "tablet.bg",
-   "tablet.border",
-   "tablet.fg",
-   "ceiling.color"
-  ]
+   "plaque.text"
+  ],
+  "bench": "wood"
  },
  "113": {
-  "section": "W P d u P W",
+  "section": "W P d c u P W",
   "express": [],
   "structure": "underground",
-  "platform_width": "narrow",
-  "wall": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
-   "color": "#7a5232",
-   "border": "#4f7a4a",
+   "color": "#c2a57c",
+   "border": "#4f7a5a",
    "rows": null,
    "style": "mosaic"
   },
   "tablet": {
    "style": "mosaic",
-   "bg": null,
-   "border": "#4f7a4a",
-   "fg": null,
-   "text": "157th STREET"
+   "bg": "#6f7568",
+   "border": "#9a8a5a",
+   "fg": "#ffffff",
+   "text": "157TH ST",
+   "font": "serif"
   },
   "caption": null,
   "plaque": {
-   "desc": "station number 157 between two cornucopias",
-   "text": null,
-   "colors": []
+   "desc": "'157' mosaic in the trim and buff terracotta plaques",
+   "text": "157",
+   "colors": [
+    "#c2a57c",
+    "#4f7a5a"
+   ]
   },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "tiled",
+   "color": "#e9e7df",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true,
+   "letter": "157"
+  },
+  "ceiling": {
+   "kind": "jackarch",
+   "color": "#c9c7bd"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#5f5d58"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Narrow side platforms with brown-and-green mosaics, cornucopia '157' cartouches and 1930s-style tile in the extensions; low ceiling at one end.",
+  "note": "White tile over a tan wainscot, buff bands and green cornice; white tiled columns with black '157'; low flat ceiling.",
   "sources": [
    "https://nycsubway.org/wiki/IRT_West_Side_Line",
-   "https://subwaynut.com/irt/157n1/index.php"
+   "https://subwaynut.com/irt/157n1/index.php",
+   "https://en.wikipedia.org/wiki/157th_Street_station"
   ],
   "unverified": [
-   "columns",
-   "floor",
-   "wall",
-   "ceiling",
-   "caption",
-   "art",
-   "band.rows",
-   "tablet.bg",
-   "tablet.fg",
-   "plaque.text"
+   "band.rows"
   ]
  },
  "114": {
-  "section": "W P d x u P W",
+  "section": "W P d c x c u P W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": {
-   "tile": null,
+   "tile": "white_3x6",
    "color": "#e9e7df",
    "rough": false
   },
   "band": {
-   "color": "#3f5f9a",
-   "border": "#8a8f94",
+   "color": "#6f7f9a",
+   "border": "#9a9a94",
    "rows": null,
    "style": "mosaic"
   },
   "tablet": {
    "style": "mosaic",
-   "bg": null,
-   "border": "#3f5f9a",
-   "fg": null,
-   "text": "145th STREET"
+   "bg": "#2a2a30",
+   "border": "#6f7f9a",
+   "fg": "#ffffff",
+   "text": "145TH ST",
+   "font": "serif"
   },
   "caption": null,
   "plaque": {
-   "desc": "'145' cartouche",
-   "text": null,
+   "desc": "'145' on blue-grey in a buff terracotta cartouche",
+   "text": "145",
    "colors": [
-    "#3f5f9a",
-    "#8a8f94"
+    "#6f7f9a",
+    "#c2b48a"
    ]
   },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "tiled",
+   "color": "#e9e7df",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true,
+   "letter": "145"
+  },
+  "ceiling": {
+   "kind": "jackarch",
+   "color": "#c9c7bd"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#5f5d58"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Three tracks with offset side platforms; original name mosaics and '145' cartouches in blue and grey, plain white tile on extensions.",
+  "note": "White tiled columns with '145', blue-grey mosaic trim and tablets, tan wainscot, dark concrete floor.",
   "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/145th_Street_station_(IRT_Broadway\u2013Seventh_Avenue_Line)"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "ceiling",
-   "caption",
-   "art",
-   "wall.tile",
-   "band.rows",
-   "tablet.bg",
-   "tablet.fg",
-   "plaque.text"
+   "band.rows"
   ]
  },
  "115": {
-  "section": "W P d x u P W",
+  "section": "W P d c x c u P W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": {
-   "tile": null,
+   "tile": "white_square",
    "color": "#e9e7df",
    "rough": false
   },
   "band": {
-   "color": "#d8c79a",
-   "border": null,
+   "color": "#e9e7df",
+   "border": "#c2a57c",
    "rows": null,
-   "style": null
+   "style": "solid"
   },
   "tablet": {
-   "style": "tile_letters",
-   "bg": "#3f5f9a",
-   "border": "#b8bcc0",
-   "fg": null,
-   "text": "137th STREET"
+   "style": "ceramic",
+   "bg": "#6f5a62",
+   "border": "#4f3f46",
+   "fg": "#d8d8d8",
+   "text": "137TH STREET CITY COLLEGE",
+   "font": "serif"
   },
   "caption": null,
   "plaque": {
-   "desc": "green terracotta plaque",
+   "desc": "round crest above the name tablet; green terracotta plaques",
    "text": null,
    "colors": [
     "#4f7a4a"
    ]
   },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "round",
+   "color": "#d8d2bc",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "jackarch",
+   "color": "#c9c7bd"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#b0a894"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [
    {
     "where": "platform_wall",
-    "desc": "Fossils: bronze relief tiles of starfish and other life forms (Steve Wood, 1988)",
+    "desc": "Fossils: small bronze relief tiles of starfish and other life forms (Steve Wood, 1988)",
     "colors": [
      "#8c6a3f"
     ]
    }
   ],
   "features": [],
-  "note": "Mostly plain 1970s tile with silver-and-blue tablets, buff terracotta cornice and green plaques; bronze Fossils reliefs on both walls.",
+  "note": "Mostly plain small white square tile; mauve-grey '137th Street City College' tablets; round cream columns with maroon caps; tan tile floor.",
   "sources": [
    "https://en.wikipedia.org/wiki/137th_Street%E2%80%93City_College_station",
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/137th_Street\u2013City_College_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "ceiling",
-   "caption",
-   "wall.tile",
-   "band.border",
-   "band.rows",
-   "band.style",
-   "tablet.fg",
-   "plaque.text"
-  ]
+   "band.border"
+  ],
+  "bench": "wood"
  },
  "116": {
   "section": "W P d x u P W",
   "express": [],
   "structure": "elevated",
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": null,
   "band": null,
   "tablet": null,
@@ -636,194 +728,282 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": {
-   "kind": "iron_fence",
-   "color": null,
-   "height": "waist"
+  "floor": {
+   "kind": "concrete",
+   "color": "#8f8d86"
   },
-  "surroundings": null,
+  "canopy": {
+   "cover": "center",
+   "color": "#8a2f28",
+   "posts": "#3f6a4a",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#d8cfae",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "highrise"
+  ],
   "art": [],
   "features": [],
-  "note": "Steel viaduct high above the street: side platforms with ornate railings and no windscreens.",
+  "note": "High steel viaduct by the arch over 125 St: beige windscreens with windows and green frames under red gabled canopies; green waist-high ironwork fences at both ends.",
   "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/125th_Street_station_(IRT_Broadway\u2013Seventh_Avenue_Line)"
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "canopy",
-   "surroundings",
-   "tablet",
-   "wall",
-   "art",
-   "windscreen.color"
-  ]
+  "unverified": []
  },
  "117": {
-  "section": "W P d x u P W",
+  "section": "W P d c x c u P W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
-  "wall": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
-   "color": null,
-   "border": null,
+   "color": "#2f5fa0",
+   "border": "#4f7a5a",
    "rows": null,
    "style": "mosaic"
   },
-  "tablet": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#6f8088",
+   "border": "#2f5fa0",
+   "fg": "#ffffff",
+   "text": "COLUMBIA UNIVERSITY",
+   "font": "serif"
+  },
   "caption": null,
   "plaque": {
-   "desc": "mosaic picture of Columbia University",
+   "desc": "Columbia University seal medallion above the wall panels",
    "text": null,
-   "colors": []
+   "colors": [
+    "#c9a040",
+    "#3f5a4a"
+   ]
   },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "tiled",
+   "color": "#e9e7df",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true,
+   "letter": "116"
+  },
+  "ceiling": {
+   "kind": "jackarch",
+   "color": "#c9c7bd"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#9a988f"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
-  "art": [],
+  "art": [
+   {
+    "where": "platform_wall",
+    "desc": "Railrider's Throne, a sculptural seat (Michelle Greene, 1991)",
+    "colors": [],
+    "dir": "d"
+   }
+  ],
   "features": [],
-  "note": "Three-track local with side platforms; mosaic border includes a picture of Columbia.",
+  "note": "White glass tile panels framed by blue pilasters over a buff-brick wainscot; blue-green faience cornice; tiled columns with '116'.",
   "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/116th_Street\u2013Columbia_University_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "wall",
-   "tablet",
-   "ceiling",
-   "caption",
-   "art",
-   "band.color",
-   "band.border",
    "band.rows",
-   "plaque.text"
+   "tablet.bg"
   ]
  },
  "118": {
-  "section": "W P d x u P W",
+  "section": "W P d c x c u P W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
-  "wall": null,
-  "band": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#4f6a4a",
+   "border": "#c2a57c",
+   "rows": null,
+   "style": "mosaic"
+  },
   "tablet": {
    "style": "mosaic",
-   "bg": null,
-   "border": null,
-   "fg": null,
-   "text": "110th STREET"
+   "bg": "#2f4f3a",
+   "border": "#d8c7a0",
+   "fg": "#ffffff",
+   "text": "CATHEDRAL PARKWAY",
+   "font": "serif"
   },
   "caption": null,
   "plaque": {
-   "desc": "'110' cartouche",
-   "text": null,
-   "colors": []
+   "desc": "gold oval '110' on green mosaic",
+   "text": "110",
+   "colors": [
+    "#c9a040",
+    "#3f6a4a"
+   ]
   },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "tiled",
+   "color": "#e9e7df",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true,
+   "letter": "110"
+  },
+  "ceiling": {
+   "kind": "jackarch",
+   "color": "#c9c7bd"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#9a988f"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Large original mosaic name tablets and '110' cartouches along the tops of the walls.",
+  "note": "White tile panels with salmon and buff pilasters over ochre Roman brick, green mosaic cornice with '110' ovals; white tiled columns with '110'.",
   "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/Cathedral_Parkway\u2013110th_Street_station_(IRT_Broadway\u2013Seventh_Avenue_Line)"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "wall",
-   "band",
-   "ceiling",
-   "caption",
-   "art",
-   "tablet.bg",
-   "tablet.border",
-   "tablet.fg",
-   "plaque.text"
+   "band.rows"
   ]
  },
  "119": {
-  "section": "W P d x u P W",
+  "section": "W P d c x c u P W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
-  "wall": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
-   "color": "#c2a57c",
-   "border": "#6e4a35",
-   "rows": null,
-   "style": null
+   "color": "#7f948a",
+   "border": "#8a4a3a",
+   "rows": 1,
+   "style": "mosaic"
   },
   "tablet": {
    "style": "mosaic",
-   "bg": null,
-   "border": null,
-   "fg": null,
-   "text": "103rd STREET"
+   "bg": "#3f5a44",
+   "border": "#8a4a3a",
+   "fg": "#ffffff",
+   "text": "103rd STREET",
+   "font": "serif"
   },
   "caption": null,
   "plaque": {
-   "desc": "'103' faience plaque",
-   "text": null,
-   "colors": []
+   "desc": "'103' in white on green mosaic with red-brown squares",
+   "text": "103",
+   "colors": [
+    "#4a5f44",
+    "#8a4a3a"
+   ]
   },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "tiled",
+   "color": "#e9e7df",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true,
+   "letter": "103"
+  },
+  "ceiling": {
+   "kind": "jackarch",
+   "color": "#c9c7bd"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#a8a69e"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "Original name tablets and '103' faience plaques, with 1990s tile in three tones of beige and brown.",
-  "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
+  "features": [
+   "curved"
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "wall",
-   "ceiling",
-   "caption",
-   "art",
-   "band.rows",
-   "band.style",
-   "tablet.bg",
-   "tablet.border",
-   "tablet.fg",
-   "plaque.text"
-  ]
+  "note": "Curved platforms; white tile over ochre wainscot, grey-green mosaic frames with green '103' panels; tiled columns with '103'; grey tile floor.",
+  "sources": [
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/103rd_Street_station_(IRT_Broadway\u2013Seventh_Avenue_Line)"
+  ],
+  "unverified": []
  },
  "120": {
-  "section": "W X d P D U P u X W",
+  "section": "W X d P D c U P u X W",
   "express": [
    "2",
    "3"
   ],
   "structure": "underground",
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#c9968a",
+   "border": "#8a3a30",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#8a3a30",
+   "border": "#c9968a",
+   "fg": "#ffffff",
+   "text": "96th STREET",
+   "font": "serif"
+  },
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "'96' cartouche",
+   "text": "96",
+   "colors": [
+    "#c9b080",
+    "#8a3a30"
+   ]
+  },
+  "columns": {
+   "kind": "castiron",
+   "color": "#7a3328",
+   "where": "both",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": "#c9c7bd"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#c9c6bc"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -831,515 +1011,774 @@
   "features": [
    "closed_platform"
   ],
-  "note": "Express stop with two island platforms; the old side platforms remain disused outside the local tracks.",
+  "note": "Two island platforms with dark red columns (round cast iron and square) along both edges, pale tiled floor, unused side platforms behind the local tracks; red tablets and pink bands.",
   "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/96th_Street_station_(IRT_Broadway\u2013Seventh_Avenue_Line)"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "wall",
-   "band",
-   "tablet",
-   "ceiling",
-   "caption",
-   "plaque",
-   "art"
-  ]
+   "band.rows",
+   "tablet.fg"
+  ],
+  "bench": "wood"
  },
  "121": {
-  "section": "W P d D U u P W",
+  "section": "W P d c D c U c u P W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
-  "wall": null,
-  "band": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e6d8ae",
+   "rough": false
+  },
+  "band": {
+   "color": "#c9877a",
+   "border": null,
+   "rows": null,
+   "style": "solid"
+  },
   "tablet": null,
-  "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "caption": {
+   "text": "86th ST",
+   "style": "other"
+  },
+  "plaque": {
+   "desc": "purple '86' with yellow and blue tile in the original section",
+   "text": "86",
+   "colors": [
+    "#6a3f7a",
+    "#d8b040",
+    "#3f6fa8"
+   ]
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f4a6b",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "jackarch",
+   "color": "#c9c7bd"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#8a8880"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [
    {
     "where": "platform_wall",
-    "desc": "Westside Views: mosaic pictures and poetry",
-    "colors": []
+    "desc": "Westside Views: framed mosaic scenes (Nitza Tufino, 1989)",
+    "colors": [
+     "#3f6fa8",
+     "#c98f70",
+     "#4f7a4a"
+    ]
    }
   ],
   "features": [],
-  "note": "Platform walls carry mosaic 'photograph paintings' and poetry (Westside Views).",
+  "note": "Extensions: cream tile with a pink trim line and black '86th ST', slate-blue I-beam columns, framed mosaic pictures; original section with coloured faience.",
   "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/86th_Street_station_(IRT_Broadway\u2013Seventh_Avenue_Line)"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "wall",
-   "band",
    "tablet",
-   "ceiling",
-   "caption",
-   "plaque"
+   "band.rows"
   ]
  },
  "122": {
-  "section": "W P d D U u P W",
+  "section": "W P d c D c U c u P W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
-  "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e6d8ae",
+   "rough": false
+  },
+  "band": {
+   "color": "#b9786a",
+   "border": null,
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": null,
+   "border": null,
+   "fg": null,
+   "text": "79th STREET",
+   "font": "serif"
+  },
+  "caption": {
+   "text": "79TH ST",
+   "style": "other"
+  },
+  "plaque": {
+   "desc": "'79' white on green with buff and salmon foliage",
+   "text": "79",
+   "colors": [
+    "#3f6a4a",
+    "#e6d8ae",
+    "#c9877a"
+   ]
+  },
+  "columns": {
+   "kind": "castiron",
+   "color": "#7a2a28",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "jackarch",
+   "color": "#c9c7bd"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#55524c"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Local stop with an ornate ceiling edged by a raised tile border.",
+  "note": "Dark red round cast-iron columns, cream tile with salmon trim line and black '79TH ST'; buff and salmon pilasters in the original section; dim platform.",
   "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/79th_Street_station_(IRT_Broadway\u2013Seventh_Avenue_Line)"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "wall",
-   "band",
-   "tablet",
-   "ceiling",
-   "caption",
-   "plaque",
-   "art"
+   "tablet.bg",
+   "tablet.border",
+   "tablet.fg",
+   "band.rows"
   ]
  },
  "123": {
-  "section": "W d P D U P u W",
+  "section": "W d P D c U P u W",
   "express": [
    "2",
    "3"
   ],
   "structure": "underground",
-  "platform_width": "narrow",
-  "wall": null,
-  "band": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#3f5f9a",
+   "border": "#c2a57c",
+   "rows": null,
+   "style": "mosaic"
+  },
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
-  "note": "Express stop with two notably narrow island platforms.",
-  "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
-  ],
-  "unverified": [
-   "columns",
-   "floor",
-   "wall",
-   "band",
-   "tablet",
-   "ceiling",
-   "caption",
-   "plaque",
-   "art"
-  ]
- },
- "124": {
-  "section": "W P d D U u P W",
-  "express": [],
-  "structure": "underground",
-  "platform_width": null,
-  "wall": {
-   "tile": "brick",
-   "color": "#c2a57c",
-   "rough": false
+  "columns": {
+   "kind": "castiron",
+   "color": "#7a2e28",
+   "where": "both",
+   "spacing": "normal",
+   "between": true
   },
-  "band": null,
-  "tablet": null,
-  "caption": null,
-  "plaque": {
-   "desc": "faience Lincoln Center plaque",
-   "text": "LC",
-   "colors": []
+  "ceiling": {
+   "kind": "jackarch",
+   "color": "#b0a478"
   },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "tile",
+   "color": "#bab6ac"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [
    {
-    "where": "platform_wall",
-    "desc": "Nancy Spero artwork",
-    "colors": []
+    "where": "track_wall",
+    "desc": "mosaic tapestry panels in blue, buff and cream every 50 feet",
+    "colors": [
+     "#3f5f9a",
+     "#c2a57c",
+     "#e6dcc0"
+    ]
    }
   ],
-  "features": [],
-  "note": "White opalescent mosaic panels framed in tan Norman brick, 'LC' faience plaques, restored ornate ceiling with rosettes.",
+  "features": [
+   "control_house",
+   "curved"
+  ],
+  "note": "Dark red cast-iron columns with black \"72 Street\" wraps on a narrow-ended curved island, grey-white tile floor with darker stripe, small white tile track walls.",
   "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/72nd_Street_station_(IRT_Broadway\u2013Seventh_Avenue_Line)",
+   "https://commons.wikimedia.org/wiki/File:72st_IRT_nb_plat_jeh.JPG",
+   "https://commons.wikimedia.org/wiki/File:1_train_at_72nd_Street_.jpg",
+   "https://commons.wikimedia.org/wiki/File:72nd_Street_IRT_9260.JPG"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "band",
+   "band.rows",
    "tablet",
-   "ceiling",
    "caption"
   ]
  },
- "125": {
-  "section": "W P d D U u P W",
+ "124": {
+  "section": "W P d c D c U c u P W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
-  "wall": null,
-  "band": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#dcd6c4",
+   "rough": false
+  },
+  "band": {
+   "color": "#a86f4a",
+   "border": "#c2a57c",
+   "rows": null,
+   "style": "mosaic"
+  },
   "tablet": {
-   "style": "mosaic",
-   "bg": null,
-   "border": null,
+   "style": "ceramic",
+   "bg": "#c89a3a",
+   "border": "#2f4f8a",
    "fg": null,
-   "text": "59th STREET"
+   "text": "66th STREET",
+   "font": "serif"
   },
   "caption": null,
   "plaque": {
-   "desc": "one of Columbus's sailing ships",
-   "text": null,
-   "colors": []
+   "desc": "blue faience plaque with '66' over 'LC' in a yellow frame",
+   "text": "66 LC",
+   "colors": [
+    "#2f4f8a",
+    "#c89a3a"
+   ]
   },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
-  "note": "Mosaic name tablets and plaques of Columbus's ships; restored 2010-11 with some reproduction tablets.",
-  "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
-  ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "wall",
-   "band",
-   "ceiling",
-   "caption",
-   "art",
-   "tablet.bg",
-   "tablet.border",
-   "tablet.fg",
-   "plaque.text"
-  ]
- },
- "126": {
-  "section": "W P d D U u P W",
-  "express": [],
-  "structure": "underground",
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
-  "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#3f6a48",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "jackarch",
+   "color": "#c9c7bd"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#5f5a54"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [
    {
     "where": "platform_wall",
-    "desc": "Alice: The Way Out artwork",
-    "colors": []
+    "desc": "Artemis, Acrobats, Divas and Dancers: 22 mosaic figure panels (Nancy Spero, 2001)",
+    "colors": [
+     "#c9a040",
+     "#a83f4a",
+     "#3f6fa8"
+    ]
    }
   ],
   "features": [],
-  "note": "Original tile mostly removed in the 1980s-90s; Alice: The Way Out artwork.",
+  "note": "Cream small-tile walls with mosaic dancing figures, brown wainscot, blue '66' plaques, green I-beam columns.",
   "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/66th_Street\u2013Lincoln_Center_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "wall",
-   "band",
-   "tablet",
-   "ceiling",
-   "caption",
-   "plaque"
-  ]
- },
- "127": {
-  "section": "W d P D U P u W",
-  "express": [
-   "2",
-   "3"
-  ],
-  "structure": "underground",
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": {
-   "style": "mosaic",
-   "bg": null,
-   "border": null,
-   "fg": null,
-   "text": "TIMES SQUARE"
-  },
-  "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
-  "note": "Busy express stop with two island platforms and restored 'Times Square' mosaics.",
-  "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
-  ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "wall",
-   "band",
-   "ceiling",
-   "caption",
-   "plaque",
-   "art",
-   "tablet.bg",
-   "tablet.border",
-   "tablet.fg"
-  ]
- },
- "128": {
-  "section": "W P d D P U u P W",
-  "express": [
-   "2",
-   "3"
-  ],
-  "structure": "underground",
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
-  "caption": null,
-  "plaque": {
-   "desc": "'P' tablet",
-   "text": "P",
-   "colors": []
-  },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
-  "note": "Express tracks share a centre island platform, with local side platforms; 'P' tablets.",
-  "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
-  ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "wall",
-   "band",
-   "tablet",
-   "ceiling",
-   "caption",
-   "art"
-  ]
- },
- "129": {
-  "section": "W P d D U u P W",
-  "express": [],
-  "structure": "underground",
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": {
-   "style": "mosaic",
-   "bg": null,
-   "border": null,
-   "fg": null,
-   "text": "28th STREET"
-  },
-  "caption": null,
-  "plaque": {
-   "desc": "'28' mosaic",
-   "text": null,
-   "colors": []
-  },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
-  "note": "Original frieze, name tablets and '28' mosaics.",
-  "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
-  ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "wall",
-   "band",
-   "ceiling",
-   "caption",
-   "art",
-   "tablet.bg",
-   "tablet.border",
    "tablet.fg",
-   "plaque.text"
+   "band.rows"
   ]
  },
- "130": {
-  "section": "W P d D U u P W",
+ "125": {
+  "section": "W P d c D c U c u P W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": {
    "tile": "white_3x6",
    "color": "#e9e7df",
    "rough": false
   },
-  "band": null,
-  "tablet": {
-   "style": "mosaic",
-   "bg": null,
-   "border": null,
-   "fg": null,
-   "text": "23rd STREET"
+  "band": {
+   "color": "#4f7a62",
+   "border": "#a83f34",
+   "rows": null,
+   "style": "solid"
   },
-  "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
-  "note": "Original frieze and '23rd STREET' tablets; extensions in plain white subway tile.",
-  "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
-  ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "band",
-   "ceiling",
-   "caption",
-   "plaque",
-   "art",
-   "tablet.bg",
-   "tablet.border",
-   "tablet.fg"
-  ]
- },
- "131": {
-  "section": "W P d D U u P W",
-  "express": [],
-  "structure": "underground",
-  "platform_width": null,
-  "wall": null,
-  "band": null,
   "tablet": {
    "style": "mosaic",
-   "bg": null,
-   "border": null,
-   "fg": null,
-   "text": "18th STREET"
+   "bg": "#2f6a4a",
+   "border": "#c2a57c",
+   "fg": "#ffffff",
+   "text": "COLUMBUS CIRCLE",
+   "font": "serif"
   },
   "caption": null,
   "plaque": {
-   "desc": "small '18' tablet",
+   "desc": "square tiles of Columbus's ship Santa Maria beside green and red pilasters",
    "text": null,
-   "colors": []
+   "colors": [
+    "#3f6fa8",
+    "#a83f34",
+    "#4f7a62"
+   ]
   },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "castiron",
+   "color": "#2f4a3a",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "jackarch",
+   "color": "#b8b4a4"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#bcbab4"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Frieze with small '18' tablets and '18th STREET' name tablets.",
+  "note": "Side platform: dark green cast-iron columns at the edge, dark steel columns between tracks, COLUMBUS CIRCLE mosaic tablet with white letters on dark green, light grey tile floor.",
   "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/59th_Street\u2013Columbus_Circle_station",
+   "https://commons.wikimedia.org/wiki/File:2026-11-18_10_58_06_View_along_a_platform_of_the_59th_Street_-_Columbus_Circle_stop_on_the_IRT_Broadway_-_Seventh_Avenue_Line_in_Manhattan,_New_York_City,_New_York.jpg",
+   "https://commons.wikimedia.org/wiki/File:2026-11-18_10_57_06_The_tile_sign_next_to_the_platform_of_the_59th_Street_-_Columbus_Circle_stop_on_the_IRT_Broadway_-_Seventh_Avenue_Line_in_Manhattan,_New_York_City,_New_York.jpg"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "wall",
-   "band",
-   "ceiling",
-   "caption",
-   "art",
-   "tablet.bg",
-   "tablet.border",
-   "tablet.fg",
-   "plaque.text"
+   "band.rows"
   ]
  },
- "132": {
-  "section": "W d P D U P u W",
+ "126": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#3f5f9a",
+   "border": "#4f7a5a",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "ceramic",
+   "bg": "#b08a30",
+   "border": null,
+   "fg": "#1a1a1a",
+   "text": "50th ST",
+   "font": "serif"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f4f4c",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#b8ac8c"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#8a7a62"
+  },
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "platform_wall",
+    "desc": "Alice, The Way Out: mosaics of Alice in Wonderland characters (Liliana Porter, 1994)",
+    "colors": [
+     "#3f6fa8",
+     "#a83f34",
+     "#4f8a5a"
+    ]
+   }
+  ],
+  "features": [],
+  "note": "Dark teal I-beam columns, white tile walls with printed-letter mosaics and Alice in Wonderland panels, brownish tile floor, wood benches.",
+  "sources": [
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/50th_Street_station_(IRT_Broadway\u2013Seventh_Avenue_Line)"
+  ],
+  "unverified": [
+   "tablet.bg",
+   "tablet.fg",
+   "band.rows"
+  ],
+  "bench": "wood"
+ },
+ "127": {
+  "section": "W d P D c U P u W",
   "express": [
    "2",
    "3"
   ],
   "structure": "underground",
-  "platform_width": null,
-  "wall": null,
-  "band": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#a89c6e",
+   "border": "#5a7a60",
+   "rows": null,
+   "style": "mosaic"
+  },
   "tablet": null,
   "caption": null,
   "plaque": {
-   "desc": "'14' tablet",
-   "text": null,
+   "desc": "stylized 'T' plaque in the frieze every third panel",
+   "text": "T",
    "colors": []
   },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#6f7f62",
+   "where": "both",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#8e8a7e"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#7c7c7a"
+  },
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Sage-green steel columns with black \"Times Square\" signs, grey tile floor, white tile walls framed by black steel with red-white striped base, pale mosaic trim.",
+  "sources": [
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/Times_Square\u201342nd_Street_station",
+   "https://commons.wikimedia.org/wiki/File:MTA_New_York_City_Subway_uptown_1_train_at_Times_Square-42nd_Street_station.jpeg",
+   "https://commons.wikimedia.org/wiki/File:Times_Sq_123_southbound_vc.jpg",
+   "https://commons.wikimedia.org/wiki/File:Times_Square_IRT_Broadway_9267.JPG"
+  ],
+  "unverified": [
+   "band.rows",
+   "tablet"
+  ]
+ },
+ "128": {
+  "section": "W P d c D P U c u P W",
+  "express": [
+   "2",
+   "3"
+  ],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#a8802c",
+   "border": "#7a8a92",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": {
+   "desc": "white letter P in a mosaic panel with diamonds (Pennsylvania)",
+   "text": "P",
+   "colors": [
+    "#a8802c",
+    "#e8e4d4",
+    "#7a8a92"
+   ]
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2e3836",
+   "where": "both",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#b0a898"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#a89880"
+  },
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Local side platforms and express island; dark slate I-beam columns, glossy white tile walls with framed panels, grey-and-tan patterned tile floor.",
+  "sources": [
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/34th_Street\u2013Penn_Station_(IRT_Broadway\u2013Seventh_Avenue_Line)",
+   "https://commons.wikimedia.org/wiki/File:34_St_%E2%80%93_Penn_Station_Platform_20240521.jpg",
+   "https://commons.wikimedia.org/wiki/File:34penn_south.jpg"
+  ],
+  "unverified": [
+   "tablet",
+   "art"
+  ]
+ },
+ "129": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#8a7a5a",
+   "border": "#c2a57c",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#8a7458",
+   "border": "#c2a57c",
+   "fg": "#ffffff",
+   "text": "28th STREET",
+   "font": "serif"
+  },
+  "caption": null,
+  "plaque": {
+   "desc": "'28' mosaic",
+   "text": "28",
+   "colors": [
+    "#8a7458",
+    "#c2a57c"
+   ]
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#4f6670",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "jackarch",
+   "color": "#c9c7bd"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#5f5a54"
+  },
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Slate blue riveted I-beam columns, white tile with buff mosaic frieze and brown-buff '28th STREET' tablets, dark floor.",
+  "sources": [
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/28th_Street_station_(IRT_Broadway\u2013Seventh_Avenue_Line)"
+  ],
+  "unverified": [
+   "band.rows"
+  ]
+ },
+ "130": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#8a5a44",
+   "border": "#8a8a4a",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#7a5a40",
+   "border": "#c2a57c",
+   "fg": "#ffffff",
+   "text": "23rd STREET",
+   "font": "serif"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#7a2624",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": "#4a4844"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#55524e"
+  },
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Maroon I-beam columns, white tile, brown-red trim with yellow and olive; brown '23rd STREET' tablets.",
+  "sources": [
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/23rd_Street_station_(IRT_Broadway\u2013Seventh_Avenue_Line)"
+  ],
+  "unverified": [
+   "band.rows"
+  ]
+ },
+ "131": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#8a7f5f",
+   "border": "#c2a57c",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#5f544c",
+   "border": "#9a9a88",
+   "fg": "#ffffff",
+   "text": "18th STREET",
+   "font": "serif"
+  },
+  "caption": null,
+  "plaque": {
+   "desc": "small '18' tablet in the frieze",
+   "text": "18",
+   "colors": [
+    "#8a7f5f"
+   ]
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#d8cfb0",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "jackarch",
+   "color": "#c9c7bd"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#7a7266"
+  },
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Beige I-beam columns, white tile with dark brown wainscot, olive-buff frieze and dark '18th STREET' tablets, ribbed white ceiling.",
+  "sources": [
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/18th_Street_station_(IRT_Broadway\u2013Seventh_Avenue_Line)"
+  ],
+  "unverified": [
+   "band.rows"
+  ]
+ },
+ "132": {
+  "section": "W d P D c U P u W",
+  "express": [
+   "2",
+   "3"
+  ],
+  "structure": "underground",
+  "platform_width": "wide",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#3f5a9a",
+   "border": "#8a8a58",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": {
+   "desc": "'14' tablet set in a blue-and-olive mosaic frieze",
+   "text": "14",
+   "colors": [
+    "#3f5a9a",
+    "#8a8a58"
+   ]
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#24488a",
+   "where": "both",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#8a7a58"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#5f5a52"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -1347,36 +1786,41 @@
   "features": [
    "high_ceiling"
   ],
-  "note": "Express stop with two island platforms, high ceilings with old incandescent fixtures, frieze with '14' tablets.",
+  "note": "Two island platforms with blue I-beam columns along both edges; original mosaic trim line with '14' tablets on the track walls.",
   "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/14th_Street/Sixth_Avenue_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "wall",
-   "band",
+   "band.rows",
    "tablet",
-   "ceiling",
-   "caption",
-   "art",
-   "plaque.text"
-  ]
+   "caption"
+  ],
+  "bench": "wood"
  },
  "133": {
-  "section": "W P d D U u P W",
+  "section": "W P d c D c U c u P W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
-  "wall": null,
-  "band": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#8a7a50",
+   "border": "#3f6a5a",
+   "rows": null,
+   "style": "mosaic"
+  },
   "tablet": {
    "style": "mosaic",
-   "bg": null,
-   "border": null,
-   "fg": null,
-   "text": "CHRISTOPHER ST. SHERIDAN SQ."
+   "bg": "#3f4a52",
+   "border": "#8a7a50",
+   "fg": "#d8c890",
+   "text": "CHRISTOPHER ST. SHERIDAN SQ.",
+   "font": "serif"
   },
   "caption": null,
   "plaque": {
@@ -1384,56 +1828,69 @@
    "text": null,
    "colors": []
   },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f6a40",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": "#c9c7bd"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#8a867e"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [
    {
     "where": "platform_wall",
-    "desc": "The Greenwich Village Murals",
-    "colors": []
+    "desc": "Greenwich Village Murals: twelve framed mosaic panels (Lee Brozgol with PS 41 students, 1994)",
+    "colors": [
+     "#3f6fa8",
+     "#c9a040",
+     "#a85040"
+    ]
    }
   ],
   "features": [],
-  "note": "Two-line 'Christopher St. / Sheridan Sq.' tablets, plaques of the old State Penitentiary, Greenwich Village Murals.",
+  "note": "Green I-beam columns, white tile with salmon wainscot, two-line 'CHRISTOPHER ST. SHERIDAN SQ.' tablets, wood benches.",
   "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/Christopher_Street\u2013Stonewall_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "wall",
-   "band",
-   "ceiling",
-   "caption",
-   "tablet.bg",
-   "tablet.border",
-   "tablet.fg",
-   "plaque.text"
-  ]
+   "band.rows"
+  ],
+  "bench": "wood"
  },
  "134": {
-  "section": "W P d D U u P W",
+  "section": "W P d c D c U c u P W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
-  "wall": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
-   "color": "#3f6fa8",
-   "border": "#4f8a5a",
+   "color": "#b8953f",
+   "border": "#3f6fa8",
    "rows": null,
-   "style": null
+   "style": "mosaic"
   },
   "tablet": {
    "style": "mosaic",
-   "bg": null,
-   "border": null,
-   "fg": null,
-   "text": "HOUSTON ST."
+   "bg": "#2a3a6a",
+   "border": "#c9a040",
+   "fg": "#d8b450",
+   "text": "HOUSTON ST.",
+   "font": "serif"
   },
   "caption": null,
   "plaque": {
@@ -1443,94 +1900,58 @@
     "#9fc4de"
    ]
   },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#c49a30",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#c9c7bd"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#8a867e"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [
    {
     "where": "platform_wall",
-    "desc": "Platform Diving artwork",
-    "colors": []
+    "desc": "Platform Diving (Deborah Brown, 1994)",
+    "colors": [
+     "#3f8aa8",
+     "#4f8a5a"
+    ]
    }
   ],
   "features": [],
-  "note": "Blue and green trim, light blue 'H' tablets and 'HOUSTON ST.' name tablets; Platform Diving artwork.",
+  "note": "Yellow I-beam columns, gold mosaic trim with blue and green borders, dark blue 'HOUSTON ST.' tablets with gold letters, wood benches.",
   "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/Houston_Street_station_(IRT_Broadway\u2013Seventh_Avenue_Line)"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "wall",
-   "ceiling",
-   "caption",
-   "band.rows",
-   "band.style",
-   "tablet.bg",
-   "tablet.border",
-   "tablet.fg"
-  ]
+   "band.rows"
+  ],
+  "bench": "wood"
  },
  "135": {
-  "section": "W P d D U u P W",
+  "section": "W P d c D c U c u P W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": {
-   "style": "mosaic",
-   "bg": null,
-   "border": null,
-   "fg": null,
-   "text": "CANAL ST."
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#e9e7df",
+   "rough": false
   },
-  "caption": null,
-  "plaque": {
-   "desc": "St. John's Chapel",
-   "text": null,
-   "colors": []
-  },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
-  "note": "Offset side platforms; name tablets, 'C' tablets and St. John's Chapel plaques; renovated 1992.",
-  "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
-  ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "wall",
-   "band",
-   "ceiling",
-   "caption",
-   "art",
-   "tablet.bg",
-   "tablet.border",
-   "tablet.fg",
-   "plaque.text"
-  ]
- },
- "136": {
-  "section": "W P d D U u P W",
-  "express": [],
-  "structure": "underground",
-  "platform_width": null,
-  "wall": null,
   "band": {
-   "color": "#7a5a40",
-   "border": "#d8c7a0",
+   "color": "#9a8a6a",
+   "border": "#c2a57c",
    "rows": null,
    "style": "mosaic"
   },
@@ -1539,213 +1960,352 @@
    "bg": null,
    "border": null,
    "fg": null,
-   "text": "FRANKLIN ST."
+   "text": "CANAL ST.",
+   "font": "serif"
   },
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "St. John's Chapel plaque and 'C' tablets",
+   "text": "C",
+   "colors": []
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#d8d0b4",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#d8d4c4"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#aaa498"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Brown-and-beige frieze with 'FRANKLIN ST.' tablets; wall tile replaced in the 1990s.",
+  "note": "Beige riveted I-beam columns, white tile with a taupe wainscot, St. John's Chapel plaques, pale tile floor, ribbed ceiling.",
   "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/Canal_Street_station_(IRT_Broadway\u2013Seventh_Avenue_Line)"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "wall",
-   "ceiling",
-   "caption",
-   "plaque",
-   "art",
    "band.rows",
    "tablet.bg",
    "tablet.border",
    "tablet.fg"
   ]
  },
- "137": {
-  "section": "W d P D U P u W",
-  "express": [
-   "2",
-   "3"
-  ],
+ "136": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
   "structure": "underground",
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#7a5a40",
+   "border": "#c9a060",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#56646c",
+   "border": "#c9a060",
+   "fg": "#e6dcc0",
+   "text": "FRANKLIN ST",
+   "font": "serif"
+  },
   "caption": null,
   "plaque": {
-   "desc": "Kings College building",
-   "text": null,
-   "colors": []
+   "desc": "small 'F' mosaics",
+   "text": "F",
+   "colors": [
+    "#c9a060"
+   ]
   },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#9a6a28",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": "#c2b89c"
+  },
+  "floor": {
+   "kind": "terrazzo",
+   "color": "#a89070"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Express stop with two island platforms, Dual Contracts frieze with Kings College plaques.",
+  "note": "Ochre-brown I-beam columns, white tile split by ochre pilaster lines over a dark wainscot, rose-and-tan speckled floor.",
   "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/Franklin_Street_station_(IRT_Broadway\u2013Seventh_Avenue_Line)"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "wall",
-   "band",
-   "tablet",
-   "ceiling",
-   "caption",
-   "art",
-   "plaque.text"
+   "band.rows"
   ]
  },
- "138": {
-  "section": "W P d u P W",
-  "express": [],
+ "137": {
+  "section": "W d P D c U P u W",
+  "express": [
+   "2",
+   "3"
+  ],
   "structure": "underground",
-  "platform_width": null,
-  "wall": null,
-  "band": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#8a6a44",
+   "border": "#4a5a78",
+   "rows": null,
+   "style": "mosaic"
+  },
   "tablet": null,
   "caption": null,
+  "plaque": {
+   "desc": "mosaic picture panel of a red building set in the frieze",
+   "text": null,
+   "colors": [
+    "#8a3a2a",
+    "#6a7a4a",
+    "#4a5a78"
+   ]
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#27466e",
+   "where": "both",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#3a3a3c"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#a89c84"
+  },
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Two island platforms: dark blue I-beam columns, exposed dark beam ceiling, long wooden benches.",
+  "sources": [
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/Chambers_Street_station_(IRT_Broadway\u2013Seventh_Avenue_Line)",
+   "https://commons.wikimedia.org/wiki/File:Chambers_Street_(Bway-7th)_Platform.JPG",
+   "https://commons.wikimedia.org/wiki/File:Chambers_Street_IRT_001.JPG"
+  ],
+  "unverified": [
+   "tablet",
+   "caption"
+  ],
+  "bench": "wood"
+ },
+ "138": {
+  "section": "W P d c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "large_panel",
+   "color": "#eeede9",
+   "rough": false
+  },
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "World Trade Center",
+   "font": "sans"
+  },
+  "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#8a8f94",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": "#55524e"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#8a8a8a"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [
    {
     "where": "platform_wall",
-    "desc": "Chorus artwork",
-    "colors": []
+    "desc": "Chorus: white walls with embossed words from the Declaration of Independence and UN Declaration of Human Rights",
+    "colors": [
+     "#eeede9",
+     "#d8d8d4"
+    ]
    }
   ],
   "features": [],
-  "note": "Destroyed on 9/11 and rebuilt, reopened 2018 as WTC Cortlandt with the Chorus artwork.",
+  "note": "Modern 2018 station: bright white walls with embossed text, grey tile floor, grey columns, dark panelled ceiling with linear lights.",
   "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/WTC_Cortlandt_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "wall",
-   "band",
-   "tablet",
-   "ceiling",
-   "caption",
-   "plaque"
+   "band"
   ]
  },
  "139": {
-  "section": "W P d u P W",
+  "section": "W P d c u P W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
-  "wall": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
-   "color": "#8a6a48",
-   "border": "#d8c7a0",
+   "color": "#8a5248",
+   "border": "#6f7a50",
    "rows": null,
    "style": "mosaic"
   },
   "tablet": {
    "style": "mosaic",
    "bg": "#7f9080",
-   "border": "#7a5232",
-   "fg": null,
-   "text": "RECTOR ST."
+   "border": "#8a5248",
+   "fg": "#e6e2d0",
+   "text": "RECTOR ST.",
+   "font": "serif"
   },
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "'R' tablet with diamond ornament in the frieze",
+   "text": "R",
+   "colors": [
+    "#c9a040",
+    "#8a5248"
+   ]
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#6a7560",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": "#b8b6ac"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#c2bfb4"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Frieze of brown and beige with yellow-brown diamonds; grey-green 'RECTOR ST.' tablets with brown trim.",
+  "note": "Grey-green I-beam columns, white square tile with brown-red and green mosaics, 'RECTOR ST.' tablets, pale tile floor with dark border.",
   "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/Rector_Street_station_(IRT_Broadway\u2013Seventh_Avenue_Line)"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "wall",
-   "ceiling",
-   "caption",
-   "plaque",
-   "art",
-   "band.rows",
-   "tablet.fg"
+   "band.rows"
   ]
  },
  "142": {
   "section": "W d P u W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": {
-   "tile": null,
-   "color": "#c98f88",
+   "tile": "large_panel",
+   "color": "#e8e6e2",
    "rough": false
   },
   "band": {
-   "color": "#3a2a24",
-   "border": "#222222",
+   "color": "#a8322a",
+   "border": null,
    "rows": null,
-   "style": null
+   "style": "solid"
   },
-  "tablet": null,
+  "tablet": {
+   "style": "painted",
+   "bg": "#e8e6e2",
+   "border": null,
+   "fg": "#222222",
+   "text": "South Ferry",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "tiled",
+   "color": "#eeece8",
+   "where": "center",
+   "spacing": "normal",
+   "between": false
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": "#c8c8c2"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#8e6a5e"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
-  "art": [
-   {
-    "where": "platform_wall",
-    "desc": "See It Split, See It Change",
-    "colors": []
-   }
+  "art": [],
+  "features": [
+   "curved"
   ],
-  "features": [],
-  "note": "2009 island platform in rose-coloured tile with black, dark brown and dark grey accents; metal benches. Reopened 2017 after Sandy.",
+  "note": "Modern 2009 station: big glossy white wall panels with thin black horizontal lines, a red-and-white slanted stripe band, black \"South Ferry\" lettering, square white tiled columns, reddish-brown tile floor.",
   "sources": [
-   "https://nycsubway.org/wiki/IRT_West_Side_Line"
+   "https://nycsubway.org/wiki/IRT_West_Side_Line",
+   "https://en.wikipedia.org/wiki/South_Ferry/Whitehall_Street_station",
+   "https://commons.wikimedia.org/wiki/File:NYCT_South_Ferry_Platform.jpg",
+   "https://commons.wikimedia.org/wiki/File:South_Ferry_Station_May_2025.jpg"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "tablet",
-   "ceiling",
    "caption",
    "plaque",
-   "wall.tile",
-   "band.rows",
-   "band.style"
-  ]
+   "band.rows"
+  ],
+  "bench": "metal"
  }
 }

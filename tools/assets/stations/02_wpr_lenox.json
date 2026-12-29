@@ -9,19 +9,28 @@
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5a58",
+   "where": "center",
+   "spacing": "normal",
+   "between": false
+  },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8e8b84"
+  },
   "canopy": {
    "cover": "full",
-   "color": null,
-   "posts": null,
+   "color": "#7a2a2c",
+   "posts": "#2f5a58",
    "style": null
   },
   "windscreen": {
-   "kind": null,
-   "color": "#e8dfc0",
-   "height": null
+   "kind": "metal_panel",
+   "color": "#ddd8c6",
+   "height": "full"
   },
   "surroundings": null,
   "art": [
@@ -36,13 +45,13 @@
   "sources": [
    "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
    "https://subwaynut.com/irt/241n2/index.php",
-   "https://en.wikipedia.org/wiki/Wakefield%E2%80%93241st_Street_station"
+   "https://en.wikipedia.org/wiki/Wakefield%E2%80%93241st_Street_station",
+   "https://en.wikipedia.org/wiki/Wakefield\u2013241st_Street_station"
   ],
   "unverified": [
    "platform_width",
-   "columns",
-   "floor",
-   "surroundings"
+   "surroundings",
+   "canopy.style"
   ]
  },
  "204": {
@@ -55,31 +64,52 @@
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#4a6468",
+   "where": "center",
+   "spacing": "normal",
+   "between": false
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8e8b84"
+  },
+  "canopy": {
+   "cover": null,
+   "color": "#7a2a2c",
+   "posts": "#4a6468",
+   "style": "peaked"
+  },
   "windscreen": {
-   "kind": null,
-   "color": "#e8dfc0",
-   "height": null
+   "kind": "metal_panel",
+   "color": "#ddd8c6",
+   "height": "full"
   },
   "surroundings": null,
-  "art": [],
+  "art": [
+   {
+    "where": "windscreen",
+    "desc": "Leaf of Life by Noel Copeland",
+    "colors": []
+   }
+  ],
   "features": [],
   "note": "Cream windscreens with green trim lines and mesh windows; exposed platform ends with low black fence and white lampposts.",
   "sources": [
    "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
-   "https://subwaynut.com/irt/nereidn2/index.php"
+   "https://subwaynut.com/irt/nereidn2/index.php",
+   "https://en.wikipedia.org/wiki/Nereid_Avenue_station"
   ],
   "unverified": [
    "platform_width",
-   "columns",
-   "floor",
-   "art",
    "canopy",
-   "surroundings"
-  ]
+   "surroundings",
+   "canopy.cover",
+   "tablet"
+  ],
+  "bench": "wood"
  },
  "205": {
   "section": "W P d x u P W",
@@ -88,37 +118,59 @@
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "233 Street",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5a58",
+   "where": "center",
+   "spacing": "normal",
+   "between": false
+  },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8e8b84"
+  },
   "canopy": {
    "cover": "center",
-   "color": null,
-   "posts": null,
-   "style": null
+   "color": "#7a2a2c",
+   "posts": "#2f5a58",
+   "style": "peaked"
   },
   "windscreen": {
-   "kind": null,
-   "color": "#e8dfc0",
-   "height": null
+   "kind": "metal_panel",
+   "color": "#ddd8c6",
+   "height": "full"
   },
-  "surroundings": null,
-  "art": [],
+  "surroundings": [
+   "city",
+   "trees"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "desc": "Secret Garden: stained glass plants, fruits and trees (Skowmon Hastanan)",
+    "colors": []
+   }
+  ],
   "features": [],
   "note": "Canopy over the middle of each platform with cream windscreens and green accents; exposed ends with white lampposts.",
   "sources": [
    "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
-   "https://subwaynut.com/irt/233n2/index.php"
+   "https://subwaynut.com/irt/233n2/index.php",
+   "https://en.wikipedia.org/wiki/233rd_Street_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "surroundings"
+   "platform_width"
   ]
  },
  "206": {
@@ -128,34 +180,61 @@
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "225 Street",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5a58",
+   "where": "center",
+   "spacing": "normal",
+   "between": false
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8e8b84"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#7a2a2c",
+   "posts": "#2f5a58",
+   "style": null
+  },
   "windscreen": {
-   "kind": null,
-   "color": "#e8dfc0",
-   "height": null
+   "kind": "metal_panel",
+   "color": "#ddd8c6",
+   "height": "full"
   },
   "surroundings": null,
-  "art": [],
+  "art": [
+   {
+    "where": "windscreen",
+    "desc": "Universal City: bright faceted glass astronomy panels (Nicky Enright)",
+    "colors": [
+     "#d8b020",
+     "#b03028",
+     "#2f7a3a"
+    ]
+   }
+  ],
   "features": [],
-  "note": "225 St: three-track elevated local stop with two side platforms, renovated 2005. Windscreen colour inferred from the 233 St page (green and cream on renovated White Plains Road stations).",
+  "note": "Cream windscreens in teal-green frames with a zigzag truss above, some mesh sections, bright stained glass beside the white-on-black name sign; red canopies at the centre, black fences and white lampposts at the ends.",
   "sources": [
    "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
-   "https://subwaynut.com/irt/233n2/index.php"
+   "https://subwaynut.com/irt/233n2/index.php",
+   "https://en.wikipedia.org/wiki/225th_Street_station"
   ],
   "unverified": [
    "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "canopy",
-   "surroundings",
-   "windscreen"
+   "surroundings"
   ]
  },
  "207": {
@@ -165,34 +244,59 @@
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "219 Street",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": {
-   "kind": null,
-   "color": "#e8dfc0",
-   "height": null
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5a58",
+   "where": "center",
+   "spacing": "normal",
+   "between": false
   },
-  "surroundings": null,
-  "art": [],
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8e8b84"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#7a2a2c",
+   "posts": "#2f5a58",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#ddd8c6",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "trees"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "desc": "Homage: stained glass colours (Joseph D'Alesandro)",
+    "colors": []
+   }
+  ],
   "features": [],
-  "note": "219 St: three-track elevated local stop with two side platforms, renovated 2005. Windscreen colour inferred from the 233 St page (green and cream on renovated White Plains Road stations).",
+  "note": "Cream windscreens with teal-green frames and mesh sections, red hip-roofed canopies at the centre, black waist-high fences with tall white gooseneck lamps at the exposed ends.",
   "sources": [
    "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
-   "https://subwaynut.com/irt/233n2/index.php"
+   "https://subwaynut.com/irt/233n2/index.php",
+   "https://en.wikipedia.org/wiki/219th_Street_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "canopy",
-   "surroundings",
-   "windscreen"
+   "platform_width"
   ]
  },
  "209": {
@@ -202,34 +306,63 @@
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Burke Avenue",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": {
-   "kind": null,
-   "color": "#e8dfc0",
-   "height": null
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5a58",
+   "where": "center",
+   "spacing": "normal",
+   "between": false
   },
-  "surroundings": null,
-  "art": [],
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8e8b84"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#7a2a2c",
+   "posts": "#2f5a58",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#ddd8c6",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "desc": "Bronx Literature: faceted glass story scenes (Beatrice Coron)",
+    "colors": [
+     "#2458b0",
+     "#c03028",
+     "#e0b030",
+     "#2f7a3a"
+    ]
+   }
+  ],
   "features": [],
-  "note": "Burke Av: three-track elevated local stop with two side platforms, renovated 2005. Windscreen colour inferred from the 233 St page (green and cream on renovated White Plains Road stations).",
+  "note": "Cream windscreens with teal-green frames and mesh sections, red hip-roofed canopies at the centre, black waist-high fences with tall white gooseneck lamps at the exposed ends.",
   "sources": [
    "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
-   "https://subwaynut.com/irt/233n2/index.php"
+   "https://subwaynut.com/irt/233n2/index.php",
+   "https://en.wikipedia.org/wiki/Burke_Avenue_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "canopy",
-   "surroundings",
-   "windscreen"
+   "platform_width"
   ]
  },
  "210": {
@@ -239,71 +372,129 @@
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Allerton Avenue",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": {
-   "kind": null,
-   "color": "#e8dfc0",
-   "height": null
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5a58",
+   "where": "center",
+   "spacing": "normal",
+   "between": false
   },
-  "surroundings": null,
-  "art": [],
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8e8b84"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#7a2a2c",
+   "posts": "#2f5a58",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#ddd8c6",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "trees"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "desc": "Allerton Mandalas: swirling red and green stained glass (Michele Brody)",
+    "colors": [
+     "#b02a2a",
+     "#2f7a3a"
+    ]
+   }
+  ],
   "features": [],
-  "note": "Allerton Av: three-track elevated local stop with two side platforms, renovated 2005. Windscreen colour inferred from the 233 St page (green and cream on renovated White Plains Road stations).",
+  "note": "Cream windscreens with teal-green frames and mesh sections, red hip-roofed canopies at the centre, black waist-high fences with tall white gooseneck lamps at the exposed ends.",
   "sources": [
    "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
-   "https://subwaynut.com/irt/233n2/index.php"
+   "https://subwaynut.com/irt/233n2/index.php",
+   "https://en.wikipedia.org/wiki/Allerton_Avenue_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "canopy",
-   "surroundings",
-   "windscreen"
+   "platform_width"
   ]
  },
  "212": {
   "section": "W P d x u P W",
   "express": [],
-  "structure": "elevated",
+  "structure": "viaduct",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Bronx Park East",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": {
-   "kind": null,
-   "color": "#e8dfc0",
-   "height": null
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5a58",
+   "where": "center",
+   "spacing": "normal",
+   "between": false
   },
-  "surroundings": null,
-  "art": [],
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8e8b84"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": null,
+   "posts": "#2f5a58",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#ddd8c6",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "trees"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "desc": "B is for Birds in the Bronx: stained glass (Candida Alvarez)",
+    "colors": [
+     "#2f6fb0",
+     "#d8c048",
+     "#3a8a5a"
+    ]
+   }
+  ],
   "features": [],
-  "note": "Bronx Park East: three-track elevated local stop with two side platforms, renovated 2005. Windscreen colour inferred from the 233 St page (green and cream on renovated White Plains Road stations).",
+  "note": "Decorative concrete structure; cream windscreens in dark green frames with blue-and-yellow glass, zigzag truss and dark steel canopy framing above, concrete station house.",
   "sources": [
    "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
-   "https://subwaynut.com/irt/233n2/index.php"
+   "https://subwaynut.com/irt/233n2/index.php",
+   "https://en.wikipedia.org/wiki/Bronx_Park_East_station"
   ],
   "unverified": [
    "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "canopy",
-   "surroundings",
-   "windscreen"
+   "canopy.color"
   ]
  },
  "208": {
@@ -313,103 +504,178 @@
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#1c2440",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Gun Hill Road",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": {
-   "kind": null,
-   "color": "#e8dfc0",
-   "height": null
+  "columns": {
+   "kind": "ibeam",
+   "color": "#35474a",
+   "where": "center",
+   "spacing": "normal",
+   "between": false
   },
-  "surroundings": null,
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8e8b84"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#7a2a2c",
+   "posts": "#35474a",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#ddd8c6",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
   "art": [],
   "features": [],
-  "note": "Two island platforms around three tracks, renovated 2005; disused 3rd Av El level below. Windscreen colour inferred from the line-wide green-and-cream scheme.",
+  "note": "Two island platforms around three tracks; red hip-roofed canopies, white double-headed gooseneck lamps down the open ends, white sign panels in blue-green frames. Disused 3rd Av El level removed.",
   "sources": [
    "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
-   "https://subwaynut.com/irt/233n2/index.php"
+   "https://subwaynut.com/irt/233n2/index.php",
+   "https://en.wikipedia.org/wiki/Gun_Hill_Road_station_(IRT_White_Plains_Road_Line)"
   ],
   "unverified": [
    "platform_width",
-   "columns",
-   "floor",
    "art",
-   "canopy",
-   "surroundings",
    "windscreen"
   ]
  },
  "211": {
   "section": "W P d x u P W",
   "express": [],
-  "structure": "elevated",
-  "platform_width": null,
+  "structure": "viaduct",
+  "platform_width": "normal",
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Pelham Parkway",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": {
-   "kind": null,
-   "color": "#e8dfc0",
-   "height": null
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null,
+   "between": false
   },
-  "surroundings": null,
-  "art": [],
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#6a6e74"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#2e3430",
+   "posts": "#2f4a3e",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#2f4a3e",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "highrise",
+   "trees"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "desc": "Back to the Garden: stained glass trees and plants (Tomie Arai)",
+    "colors": [
+     "#2f7a3a"
+    ]
+   }
+  ],
   "features": [],
-  "note": "Windscreens run along most of both side platforms; renovated 2005. Colour inferred from the line-wide green-and-cream scheme.",
+  "note": "Inside: dark green panelled windscreens with windows (some stained glass), dark steel canopies with no platform columns, asphalt-grey floor. Outside the station is encased in pale concrete.",
   "sources": [
    "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
-   "https://subwaynut.com/irt/233n2/index.php"
+   "https://subwaynut.com/irt/233n2/index.php",
+   "https://en.wikipedia.org/wiki/Pelham_Parkway_station_(IRT_White_Plains_Road_Line)",
+   "https://commons.wikimedia.org/wiki/File:Pelham_Pkwy_IRTWP_SB_plat_jeh.jpg",
+   "https://commons.wikimedia.org/wiki/File:R142_Flatbush_2_at_Pelham.jpg",
+   "https://commons.wikimedia.org/wiki/File:Pelham_Parkway_Station_002.jpg"
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "canopy",
-   "surroundings",
-   "windscreen.color"
-  ]
+  "unverified": []
  },
  "213": {
   "section": "W d P x P u W",
   "express": [],
   "structure": "elevated",
-  "platform_width": null,
+  "platform_width": "wide",
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "East 180 St",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#3f6a64",
+   "where": "center",
+   "spacing": "normal",
+   "between": false
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#a0947c"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#7a3a32",
+   "posts": "#3f6a64",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "none",
+   "color": null,
+   "height": null
+  },
+  "surroundings": [
+   "yard",
+   "city"
+  ],
   "art": [],
   "features": [],
-  "note": "Two island platforms and three tracks, the centre one for shuttles and special service; station house restored 2013.",
+  "note": "Wide open island platforms with dark double-headed lampposts, a teal-green steel footbridge at the south end and the East 180th Street yard alongside. Centre track used by rush-hour 5 expresses and late-night shuttles.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://en.wikipedia.org/wiki/East_180th_Street_station",
+   "https://commons.wikimedia.org/wiki/File:5_train_at_E_180_St_1.jpg",
+   "https://commons.wikimedia.org/wiki/File:East_180th_Street_Station_-_54466303695.jpg",
+   "https://commons.wikimedia.org/wiki/File:Southbound_5_at_East_180th.jpg"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "art"
   ]
  },
  "214": {
@@ -419,29 +685,59 @@
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "West Farms Sq\u2013East Tremont Av",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5a58",
+   "where": "center",
+   "spacing": "normal",
+   "between": false
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
-  "note": "Very high elevated station with two side platforms, reached by escalators.",
+  "floor": {
+   "kind": "concrete",
+   "color": "#6e6c68"
+  },
+  "canopy": {
+   "cover": "end",
+   "color": "#7a2a2c",
+   "posts": "#2f5a58",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#ddd8c6",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "desc": "Animal Tracks: faceted glass Bronx Zoo murals (Naomi Campbell)",
+    "colors": []
+   }
+  ],
+  "features": [
+   "curved"
+  ],
+  "note": "High curved el: red-roofed canopies with green frames and cream windscreens on the northern half, grey waist-high fences with lampposts on the southern half.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://en.wikipedia.org/wiki/West_Farms_Square\u2013East_Tremont_Avenue_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "platform_width"
   ]
  },
  "215": {
@@ -451,32 +747,61 @@
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "174 Street",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5a58",
+   "where": "center",
+   "spacing": "normal",
+   "between": false
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
+  "floor": {
+   "kind": "concrete",
+   "color": "#8e8b84"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#7a2a2c",
+   "posts": "#2f5a58",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#ddd9cc",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "desc": "A Trip up the Bronx River: stained glass river scenes (Daniel del Valle)",
+    "colors": []
+   }
+  ],
   "features": [
    "curved"
   ],
-  "note": "Three-track side-platform station on a curve with a wide platform gap.",
+  "note": "Sharply curved platforms with gaps; off-white windscreen panels in teal-green frames under a zigzag truss, wooden benches, red-roofed canopies, black fencing and very narrow platform ends.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://en.wikipedia.org/wiki/174th_Street_station_(IRT_White_Plains_Road_Line)"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "canopy",
-   "windscreen",
-   "surroundings"
-  ]
+   "platform_width"
+  ],
+  "bench": "wood"
  },
  "216": {
   "section": "W P d x u P W",
@@ -490,66 +815,100 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8e8b84"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#7a2a2c",
+   "posts": null,
+   "style": "peaked"
+  },
   "windscreen": null,
-  "surroundings": null,
-  "art": [],
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "desc": "The El: faceted glass windbreaks of the street and elevated (Daniel Hauben)",
+    "colors": []
+   }
+  ],
   "features": [],
-  "note": "Three-track elevated station with two side platforms; heaters and a wooden mezzanine below.",
+  "note": "Three-track el with red-roofed canopies, grey gooseneck lampposts and grey steel railings at the open ends; faceted glass windbreaks.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://en.wikipedia.org/wiki/Freeman_Street_station"
   ],
   "unverified": [
    "platform_width",
    "columns",
-   "floor",
-   "art",
-   "canopy",
    "windscreen",
-   "surroundings"
+   "tablet"
   ]
  },
  "217": {
   "section": "W P d x u P W",
   "express": [],
   "structure": "elevated",
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Simpson Street",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5a58",
+   "where": "center",
+   "spacing": "normal",
+   "between": false
+  },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#6c6e72"
+  },
   "canopy": {
    "cover": "center",
-   "color": null,
-   "posts": null,
+   "color": "#7a2a2c",
+   "posts": "#2f5a58",
    "style": null
   },
   "windscreen": {
-   "kind": null,
-   "color": null,
+   "kind": "metal_panel",
+   "color": "#e4dcc0",
    "height": "full"
   },
-  "surroundings": null,
-  "art": [],
-  "features": [],
-  "note": "Similar to Prospect Av: full-length windscreens, canopy at the middle; glass block elevator towers.",
-  "sources": [
-   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+  "surroundings": [
+   "city"
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "surroundings",
-   "canopy",
-   "windscreen"
-  ]
+  "art": [
+   {
+    "where": "windscreen",
+    "desc": "What We Build is Not Permanent: stained glass (Lisa Amowitz)",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Cream windscreens, red canopies on green frames and columns, green ornamental waist-high fences with lampposts at the ends.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://en.wikipedia.org/wiki/Simpson_Street_station",
+   "https://commons.wikimedia.org/wiki/File:SB_Station_House_%26_Platform_from_NB_Platform%3B_Simpson_St_IRT_WPR.JPG",
+   "https://commons.wikimedia.org/wiki/File:Simpson_Street_Helvetica_Sign%3B_NB_Platform.JPG",
+   "https://commons.wikimedia.org/wiki/File:Simpson_Street_August_2021.jpg"
+  ],
+  "unverified": []
  },
  "218": {
   "section": "W P d x u P W",
@@ -558,34 +917,52 @@
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Intervale Avenue",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5a58",
+   "where": "center",
+   "spacing": "normal",
+   "between": false
+  },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8e8b84"
+  },
   "canopy": {
-   "cover": null,
-   "color": null,
-   "posts": null,
+   "cover": "center",
+   "color": "#5a3a2a",
+   "posts": "#2f5a58",
    "style": null
   },
-  "windscreen": null,
-  "surroundings": null,
+  "windscreen": {
+   "kind": "corrugated",
+   "color": "#cfc4a4",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
   "art": [],
   "features": [],
-  "note": "Three-track elevated station with two side platforms, metal canopy and metal mezzanine, rebuilt in 1992 after a fire.",
+  "note": "Full-length beige corrugated windscreens, brown canopies on green steel, concrete platform with yellow edge; rebuilt in 1992.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://en.wikipedia.org/wiki/Intervale_Avenue_station"
   ],
   "unverified": [
-   "art",
-   "canopy.cover",
-   "columns",
-   "floor",
    "platform_width",
-   "surroundings",
-   "windscreen"
+   "art"
   ]
  },
  "219": {
@@ -595,36 +972,57 @@
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Prospect Avenue",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5a58",
+   "where": "center",
+   "spacing": "normal",
+   "between": false
+  },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8e8b84"
+  },
   "canopy": {
    "cover": "center",
-   "color": null,
-   "posts": null,
+   "color": "#7a2a2c",
+   "posts": "#2f5a58",
    "style": null
   },
   "windscreen": {
-   "kind": null,
-   "color": null,
+   "kind": "metal_panel",
+   "color": "#ddd8c6",
    "height": "full"
   },
-  "surroundings": null,
-  "art": [],
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "desc": "Bronx, Four Seasons: stained glass (Marina Tsersarskaya)",
+    "colors": []
+   }
+  ],
   "features": [],
-  "note": "Three tracks, two side platforms with full-length windscreens and centre canopies.",
+  "note": "Centre red canopies and beige windscreens with green frames; open ends have green steel fences and green gooseneck lamps, brick apartment blocks close by.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://en.wikipedia.org/wiki/Prospect_Avenue_station_(IRT_White_Plains_Road_Line)"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "surroundings"
+   "platform_width"
   ]
  },
  "220": {
@@ -634,34 +1032,58 @@
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Jackson Avenue",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5a58",
+   "where": "center",
+   "spacing": "normal",
+   "between": false
+  },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8e8b84"
+  },
   "canopy": {
    "cover": "center",
-   "color": null,
-   "posts": null,
+   "color": "#7a2a2c",
+   "posts": "#2f5a58",
    "style": null
   },
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#ddd8c6",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "trees"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "desc": "Latin American Stories: stained glass folk tales (George Crespo)",
+    "colors": []
+   }
+  ],
   "features": [],
-  "note": "Three-track side-platform station with canopy only at the station house.",
+  "note": "Low el near the tunnel portal: red canopies on green steel, beige windscreens, lime-green waist-high fences with green gooseneck lamps; red-roofed Queen Anne station houses.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://en.wikipedia.org/wiki/Jackson_Avenue_station_(IRT_White_Plains_Road_Line)"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "windscreen",
-   "surroundings",
-   "canopy.cover"
+   "platform_width"
   ]
  },
  "221": {
@@ -671,59 +1093,103 @@
   "platform_width": null,
   "wall": {
    "tile": null,
-   "color": null,
+   "color": "#e8e6e0",
    "rough": false
   },
   "band": {
-   "color": "#7a1f22",
-   "border": null,
+   "color": "#7a2a26",
+   "border": "#4a5a4e",
    "rows": null,
-   "style": null
+   "style": "solid"
   },
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "castiron",
+   "color": "#7a2a22",
+   "where": "edge",
+   "spacing": "normal",
+   "between": false
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": "#b9ad9c"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#b8b4ac"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
-  "art": [],
-  "features": [],
-  "note": "Fully renovated wall platforms with platform-level fare control; red and green/grey tile with a dark red upper border.",
+  "art": [
+   {
+    "where": "platform_wall",
+    "desc": "Una Raza, Un Mundo, Universo: ceramic mosaics near fare control (Jose Ortega)",
+    "colors": []
+   }
+  ],
+  "features": [
+   "platform_barriers"
+  ],
+  "note": "Glossy dark red round columns, white walls with a dark red and grey-green lower wainscot and red upper border, large light grey floor tiles, wooden benches.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://en.wikipedia.org/wiki/Third_Avenue\u2013149th_Street_station"
   ],
   "unverified": [
    "platform_width",
-   "columns",
-   "floor",
-   "art",
    "tablet",
    "caption",
    "plaque",
-   "ceiling",
-   "wall",
-   "section"
-  ]
+   "wall.tile",
+   "columns.between"
+  ],
+  "bench": "wood"
  },
  "222": {
   "section": "W P d u P W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "brick",
+   "color": "#b49c6c",
+   "rough": false
+  },
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "149 St\u2013Hostos",
+   "font": "sans"
+  },
   "caption": null,
-  "plaque": null,
-  "columns": null,
+  "plaque": {
+   "desc": "round mosaic ornaments flanking a mosaic frame on the brick wall",
+   "text": null,
+   "colors": [
+    "#8a6a40"
+   ]
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#24427c",
+   "where": "edge",
+   "spacing": "normal",
+   "between": null
+  },
   "ceiling": {
    "kind": "vault",
    "color": null
   },
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#6f6a5e"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -732,105 +1198,172 @@
    "high_ceiling",
    "lower_level"
   ],
-  "note": "Original lower level of the 149 St-Grand Concourse complex (Mott Av), with a high rounded ceiling and low crossovers at the platform ends.",
+  "note": "Side platforms with a buff brick wall, blue riveted columns at the platform edge with black 'Hostos' signs, wooden benches and a black name sign in a mosaic frame; text describes a deep arched ceiling over the original mosaic Mott Avenue tablets.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://en.wikipedia.org/wiki/149th_Street\u2013Hostos_station"
   ],
   "unverified": [
    "platform_width",
-   "columns",
-   "floor",
    "art",
-   "wall",
    "band",
-   "tablet",
    "caption",
-   "plaque",
-   "section"
-  ]
+   "ceiling.color",
+   "columns.between"
+  ],
+  "bench": "wood"
  },
  "224": {
-  "section": "W P d x u P W",
+  "section": "W P d c x c u P W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#e6e3da",
+   "rough": false
+  },
+  "band": {
+   "color": "#5a3c44",
+   "border": "#e8e4d8",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#34504c",
+   "border": "#8a5c4a",
+   "fg": "#ece8dc",
+   "text": "135TH ST",
+   "font": "serif"
+  },
   "caption": null,
   "plaque": {
-   "desc": "terra cotta cartouche with station number",
+   "desc": "green terra cotta cartouche with station number",
    "text": "135",
-   "colors": []
+   "colors": [
+    "#3f7a5a",
+    "#eeeae0"
+   ]
   },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "castiron",
+   "color": "#2f4438",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "jackarch",
+   "color": "#8a8a84"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#a9a69c"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
-  "art": [],
-  "features": [],
-  "note": "Three tracks and two side platforms; new name tablet and \"135\" terra cotta cartouches.",
+  "art": [
+   {
+    "where": "platform_wall",
+    "desc": "Harlem Timeline: mosaics of notable Harlem residents (Willie Birch)",
+    "colors": []
+   }
+  ],
+  "features": [
+   "platform_barriers"
+  ],
+  "note": "Dark green round columns, grey tiled floor, violet tile band with white cornice and green 135 plaques; platform-level turnstiles behind iron fencing.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://en.wikipedia.org/wiki/135th_Street_station_(IRT_Lenox_Avenue_Line)"
   ],
   "unverified": [
    "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "ceiling"
+   "caption"
   ]
  },
  "225": {
-  "section": "W P d u P W",
+  "section": "W P d c u P W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#e6e3da",
+   "rough": false
+  },
+  "band": {
+   "color": "#84463a",
+   "border": "#4a5a40",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#1f3478",
+   "border": "#a07c48",
+   "fg": "#e8d8a0",
+   "text": "125TH ST",
+   "font": "serif"
+  },
   "caption": null,
   "plaque": {
-   "desc": "terra cotta cartouche with station number",
+   "desc": "dark blue terra cotta cartouche with station number",
    "text": "125",
-   "colors": []
+   "colors": [
+    "#1f2f5a"
+   ]
   },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "castiron",
+   "color": "#2e4560",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "jackarch",
+   "color": "#7d776a"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#8f8a80"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
-  "art": [],
-  "features": [],
-  "note": "Two side platforms; new name tablet and some original \"125\" terra cotta cartouches.",
+  "art": [
+   {
+    "where": "platform_wall",
+    "desc": "Flying Home: Harlem Heroes and Heroines, mosaics (Faith Ringgold)",
+    "colors": []
+   }
+  ],
+  "features": [
+   "platform_barriers"
+  ],
+  "note": "Blue-grey round cast iron columns, white rectangular wall tile over a brown base, pink tile band with green cornice, dark steel columns between the two tracks.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://en.wikipedia.org/wiki/125th_Street_station_(IRT_Lenox_Avenue_Line)"
   ],
   "unverified": [
    "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "ceiling"
+   "caption"
   ]
  },
  "226": {
-  "section": "W P d u P W",
+  "section": "W P d c u P W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": null,
+   "color": "#e4ded0",
+   "rough": false
+  },
   "band": null,
   "tablet": null,
   "caption": null,
@@ -839,34 +1372,50 @@
    "text": "116",
    "colors": []
   },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "castiron",
+   "color": "#5c9060",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "jackarch",
+   "color": "#5a4a38"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#b4ab9c"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [
    {
     "where": "platform_wall",
-    "desc": "mosaics on Harlem history",
+    "dir": "u",
+    "desc": "Minton's Playhouse mosaic (Vincent Smith)",
+    "colors": []
+   },
+   {
+    "where": "platform_wall",
+    "dir": "d",
+    "desc": "Movers and Shakers mosaic (Vincent Smith)",
     "colors": []
    }
   ],
   "features": [],
-  "note": "Two side platforms; 1998 renovation with new wall tile, restored \"116\" terra cotta cartouches and mosaics on Harlem history.",
+  "note": "Bright green round cast iron columns, white walls over an orange-brown brick wainscot, forest of brown steel columns between the tracks, restored 116 terra cotta cartouches.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://en.wikipedia.org/wiki/116th_Street_station_(IRT_Lenox_Avenue_Line)"
   ],
   "unverified": [
    "platform_width",
-   "columns",
-   "floor",
-   "wall",
    "band",
    "tablet",
    "caption",
-   "ceiling",
-   "art"
+   "wall.tile"
   ]
  },
  "227": {
@@ -874,40 +1423,55 @@
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": null,
+   "color": "#d4d2ca",
+   "rough": false
+  },
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "castiron",
+   "color": "#141c26",
+   "where": "center",
+   "spacing": "normal",
+   "between": false
+  },
+  "ceiling": {
+   "kind": "jackarch",
+   "color": "#2c2a26"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#b8ac88"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [
    {
     "where": "platform_wall",
-    "desc": "Message from Malcolm (Malcolm X tribute artwork)",
+    "desc": "Message from Malcolm: mosaic panels of Malcolm X quotes (Maren Hassinger)",
     "colors": []
    }
   ],
-  "features": [],
-  "note": "Renovated two-track island platform with the artwork Message from Malcolm.",
+  "features": [
+   "platform_barriers"
+  ],
+  "note": "Narrowing island with a single row of near-black round columns carrying white-on-black '110 Street' signs, yellowish floor tile, white track walls with an orange-red strip low down.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://en.wikipedia.org/wiki/110th_Street\u2013Malcolm_X_Plaza_station"
   ],
   "unverified": [
    "platform_width",
-   "columns",
-   "floor",
-   "wall",
    "band",
    "tablet",
    "caption",
    "plaque",
-   "ceiling",
-   "art"
+   "wall.tile"
   ]
  },
  "301": {
@@ -920,9 +1484,21 @@
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#232a3a",
+   "where": null,
+   "spacing": null,
+   "between": null
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#26262c"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#8e8b84"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": [
@@ -930,52 +1506,77 @@
   ],
   "art": [],
   "features": [],
-  "note": "Surface-level terminal with a single island platform beside Lenox Yard, opened 1968.",
+  "note": "Ground-level island terminal that looks underground: roofed over by the apartment complex above, high dark ceiling, rows of dark steel columns beside the tracks, grey wheelchair ramp at the west end, yard alongside.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://en.wikipedia.org/wiki/Harlem\u2013148th_Street_station"
   ],
   "unverified": [
    "platform_width",
    "columns",
-   "floor",
    "art",
-   "canopy",
-   "windscreen"
+   "columns.where",
+   "wall",
+   "tablet"
   ]
  },
  "302": {
-  "section": "W P d u P W",
+  "section": "W P d c u P W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": null,
+   "border": null,
+   "fg": null,
+   "text": null
+  },
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "terra cotta cartouche with station number, plus a mosaic replica",
+   "text": "145",
+   "colors": []
+  },
+  "columns": {
+   "kind": "castiron",
+   "color": "#3a3f42",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "jackarch",
+   "color": "#7a6c52"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#c0bcb2"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
-  "art": [],
+  "art": [
+   {
+    "where": "platform_wall",
+    "desc": "Parade: ceramic and glass African-American parade scenes (Derek Fordjour)",
+    "colors": []
+   }
+  ],
   "features": [],
-  "note": "Two short side platforms; the only fare control is on the southbound side, northbound has just a high exit.",
+  "note": "Short side platforms with dark grey round cast iron columns bearing '145 Street' signs, pale floor, brownish ceiling with exposed pipes; dark steel columns between the tracks.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://en.wikipedia.org/wiki/145th_Street_station_(IRT_Lenox_Avenue_Line)"
   ],
   "unverified": [
    "platform_width",
-   "columns",
-   "floor",
-   "art",
    "wall",
    "band",
-   "tablet",
    "caption",
-   "plaque",
-   "ceiling"
+   "tablet.bg"
   ]
  }
 }

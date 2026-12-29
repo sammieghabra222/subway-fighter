@@ -51,7 +51,7 @@ export function layout(id, route, dir, H, flip = false) {
       r += w;
       return;
     } else if (c === 'c' || c === '|') w = 1.25;
-    else if (c === 'o') w = 9;
+    else if (c === 'o') w = (st.features || []).includes('trolley_terminal') ? 13 : 3.6;
     else if (c === 'W' && i && trk(a)) r += 0.6;
     els.push({ c, a: r, b: r + w, i });
     r += w;
@@ -62,6 +62,7 @@ export function layout(id, route, dir, H, flip = false) {
     by = (k) => els[k - 1]?.c === 'P' || els[k + 1]?.c === 'P';
   let k = -1;
   for (const c of want + (d0 ? 'dDx' : 'uUx')) if ((k = els.findIndex((o, j) => o.c === c && by(j))) >= 0) break;
+  if (id === 'M18' && d0) k = els.findLastIndex((o) => o.c === 'u'); // the track beside the old trolley terminal
   if (k < 0) k = els.findIndex((o) => trk(o.c));
   const me = els[k],
     r0 = (me.a + me.b) / 2,
@@ -108,6 +109,13 @@ const shade = (g, x, y, w, h, a) => {
   g.fillStyle = `rgba(${Math.random() < 0.5 ? '40,30,15' : '255,255,255'},${rnd(a)})`;
   g.fillRect(x, y, w, h);
 };
+// film-style tone mapping deepens paint colours, so lift them to land on the shade in the photos
+const lift = (h) => {
+  if (!/^#[0-9a-f]{6}$/i.test(h || '')) return h;
+  const n = parseInt(h.slice(1), 16),
+    c = [n >> 16, (n >> 8) & 255, n & 255].map((v) => Math.min(255, Math.round((v + (170 - v) * 0.12) * 1.16)));
+  return '#' + c.map((v) => v.toString(16).padStart(2, '0')).join('');
+};
 const lum = (h) => {
   const n = parseInt(h.slice(1), 16);
   return (((n >> 16) & 255) * 0.3 + ((n >> 8) & 255) * 0.59 + (n & 255) * 0.11) / 255;
@@ -140,7 +148,7 @@ const floorTex = (c, kind) =>
           const t = w / 6;
           for (let y = 0; y < 6; y++)
             for (let x = 0; x < 6; x++) {
-              shade(g, x * t, y * t, t, t, 0.13);
+              shade(g, x * t, y * t, t, t, 0.06);
               g.fillStyle = 'rgba(45,40,34,.55)';
               g.fillRect(x * t, y * t, t, 2.4);
               g.fillRect(x * t, y * t, 2.4, t);
@@ -193,9 +201,9 @@ function wallTex(st, name) {
       };
       lay(base, 0, H);
       if (!T) for (let i = 0; i < 900; i++) shade(g, rnd(W), rnd(H), rnd(60, 4), rnd(20, 2), 0.05);
-      const b = st.band,
+      const b = st.band && { ...st.band, color: lift(st.band.color), border: lift(st.band.border) },
         rows = Math.min(b?.rows || 2, 5),
-        by = 0.72 * P,
+        by = (st.ceiling?.kind === 'vault' ? 0.7 : 0.36) * P,
         bh = b ? Math.max(rows * 0.108, 0.16) * P : 0;
       if (b?.color) {
         g.fillStyle = b.border || b.color;
@@ -221,8 +229,8 @@ function wallTex(st, name) {
         } else lay(b.color, by, by + bh, [0.152, 0.108, 1]);
       }
       const short = name.split(/-| \(/)[0].toUpperCase(),
-        t = st.tablet,
-        ty = by + bh + 0.24 * P;
+        t = st.tablet && { ...st.tablet, bg: lift(st.tablet.bg), border: lift(st.tablet.border) },
+        ty = by + bh + (st.caption?.text ? 0.34 : 0.2) * P;
       g.textAlign = 'center';
       g.textBaseline = 'middle';
       if (t) {
@@ -231,8 +239,8 @@ function wallTex(st, name) {
           words = txt.split(/[ ]*[\n/|][ ]*/),
           two = words.length > 1 || txt.length > 17,
           ls = words.length > 1 ? words.slice(0, 3) : two ? wrap2(txt) : [txt],
-          h = (0.4 + ls.length * 0.24) * P,
-          w = Math.min(3.2, 1.3 + Math.max(...ls.map((l) => l.length)) * 0.13) * P,
+          h = (0.3 + ls.length * 0.3) * P,
+          w = Math.min(3.6, 0.75 + Math.max(...ls.map((l) => l.length)) * 0.19) * P,
           x = W / 2 - w / 2,
           bg = t.style === 'tile_letters' && !t.bg ? null : t.bg || b?.color || '#33383f';
         if (bg) {
@@ -247,7 +255,7 @@ function wallTex(st, name) {
           g.fillRect(x + m, ty + m, w - 2 * m, h - 2 * m);
         }
         g.fillStyle = t.fg || (bg && lum(bg) > 0.6 ? '#1a1a1a' : bg ? '#f4f0e4' : '#1a1a1a');
-        ls.forEach((l, i) => letters(g, l, W / 2, ty + h / 2 + (i - (ls.length - 1) / 2) * 0.26 * P, w - 0.3 * P, 0.25 * P, font));
+        ls.forEach((l, i) => letters(g, l, W / 2, ty + h / 2 + (i - (ls.length - 1) / 2) * 0.31 * P, w - 0.3 * P, 0.33 * P, font));
         if (t.style === 'mosaic') tesserae(g, x, ty, w, h, 4.6);
         else if (t.style === 'tile_letters') tesserae(g, x, ty, w, h, 15);
         const q = st.plaque;
@@ -358,7 +366,7 @@ function screenTex(kind, color) {
         for (let y = 0, r = 0; y < h; y += b, r++)
           for (let x = -a; x < w; x += a) {
             const o = kind === 'brick' && r % 2 ? a / 2 : 0;
-            shade(g, x + o, y, a, b, 0.2);
+            shade(g, x + o, y, a, b, kind === 'square' ? 0.07 : 0.2);
             g.fillStyle = 'rgba(30,26,20,.45)';
             g.fillRect(x + o, y, 1.5, b);
             g.fillRect(x, y, a, 1.5);
@@ -433,7 +441,7 @@ export function buildStation(world, info) {
     cmat = (c, kind = '') => {
       const key = c + kind;
       if (!colMat.has(key))
-        colMat.set(key, kind === 'tiled' ? S({ map: screenTex('square', c), roughness: 0.3 }) : S({ color: c, roughness: 0.5, metalness: kind === 'ibeam' ? 0.2 : 0 }));
+        colMat.set(key, kind === 'tiled' ? S({ map: screenTex('square', c), roughness: 0.3 }) : S({ color: lift(c), roughness: 0.5, metalness: kind === 'ibeam' ? 0.1 : 0 }));
       return colMat.get(key);
     };
   const column = (spec, x, z, y0, y1) => {
@@ -488,11 +496,18 @@ export function buildStation(world, info) {
     }
   });
   if (!out) {
-    k.tbox(M.ceil, (x0 + x1) / 2, high + 0.08, 0, x1 - x0 + 1, 0.15, PLAT, 3);
+    k.tbox(M.ceil, (x0 + x1) / 2, high + 0.08, 0, x1 - x0 + 1, 0.15, PLAT, 7);
     const L = els[1],
       R = els.at(-2);
-    wall(x0, 1, isP(L) ? FLOOR : BED);
-    wall(x1, -1, isP(R) ? FLOOR : BED);
+    if (f.has('trolley_terminal') && els.some((o) => o.c === 'o')) {
+      const o = els.find((q) => q.c === 'o'),
+        far = o.x > 0 ? 1 : -1; // the terminal is always the outermost thing on its side
+      wall(far > 0 ? x0 : x1, far, isP(far > 0 ? L : R) ? FLOOR : BED);
+      terminal(k, o, far, W, high);
+    } else {
+      wall(x0, 1, isP(L) ? FLOOR : BED);
+      wall(x1, -1, isP(R) ? FLOOR : BED);
+    }
     if (ck === 'jackarch' || ck === 'beams')
       for (let z = -HL + 0.75; z < HL; z += 1.5) k.box(cmat(st.ceiling?.color || '#b5b1a6', 'beam'), (x0 + x1) / 2, high - 0.09, z, x1 - x0, 0.2, 0.16);
     if (ck === 'vault' || ck === 'highvault') {
@@ -516,6 +531,21 @@ export function buildStation(world, info) {
       if (high > 3.7) k.box(W.wall, 0, (high + 3.7) / 2, z, 2 * world.X, high - 3.7, 0.1);
     }
   }
+  // now and then a train is standing on another track
+  const others = els.filter((o) => isT(o) && o !== me && o.c !== 'x');
+  if (others.length && Math.random() < 0.3) {
+    const o = others[(Math.random() * others.length) | 0],
+      t = (world.other ||= otherTrain()),
+      n = 8,
+      len = 17;
+    for (let i = 0; i < n; i++) {
+      const z = (i - n / 2 + 0.5) * len;
+      for (const s of [-1, 1]) k.add(new THREE.PlaneGeometry(len - 0.5, 2.55), t.side, [o.x + s * (e - 0.16), 1.2, z], [0, (s * Math.PI) / 2, 0]);
+      k.box(t.roof, o.x, 2.56, z, 2 * e - 0.4, 0.2, len - 0.5);
+      k.box(t.roof, o.x, -0.5, z, 2 * e - 0.7, 0.8, len - 2);
+      for (const s of [-1, 1]) k.box(t.roof, o.x, 1.2, z + s * (len / 2 - 0.3), 2 * e - 0.36, 2.5, 0.06);
+    }
+  }
   // ---- platforms
   const sign = nameSign(name, routes),
     plate = S({
@@ -536,12 +566,13 @@ export function buildStation(world, info) {
       roughness: 0.4,
     }),
     clock = clockFace(routes, seed),
-    cover = { full: 1, center: 0.62, end: 0.4, none: 0 }[st.canopy?.cover ?? (out ? 'center' : 'none')],
+    cover = { full: 1, center: /^S(09|[123])/.test(id) ? 0.24 : 0.62, end: 0.4, none: 0 }[st.canopy?.cover ?? (out ? 'center' : 'none')],
     shed = out && (st.canopy?.style === 'trainshed' || f.has('trainshed')),
     czo = st.canopy?.cover === 'end' ? HL * 0.6 : 0, // canopy at one end only
     under = (z) => Math.abs(z - czo) < HL * cover;
-  const roofM = out ? S({ color: st.canopy?.color || '#8a8a84', roughness: 0.8 }) : null;
-  M.post = S({ color: postC, roughness: 0.5, metalness: 0.2 });
+  const roofM = out ? S({ color: lift(st.canopy?.color) || '#8a8a84', roughness: 0.8 }) : null;
+  if (out) M.plat.color.setScalar(0.72); // concrete in daylight, not chalk
+  M.post = S({ color: lift(postC), roughness: 0.5, metalness: 0.2 });
   const wk = st.windscreen?.kind || 'metal_panel',
     wc = st.windscreen?.color || '#a9a79c',
     glassy = wk === 'glass' || wk === 'mesh',
@@ -695,6 +726,16 @@ export function buildStation(world, info) {
     }
     for (let z = -HL + 6; z < HL; z += 8) k.box(M.lamp, c, 4.6, z, w * 0.6, 0.06, 0.16);
   }
+  // greenery beyond the fence
+  if (out && /trees|park|cemetery/.test(lay.view || '') && st.structure !== 'elevated')
+    for (let z = -HL + 4; z < HL; z += rnd(11, 6))
+      for (const [x, q] of [[x0, -1], [x1, 1]]) {
+        const a = x + q * rnd(7, 2.6),
+          b = st.structure === 'opencut' ? 3.6 : -1.4,
+          c = rnd(1.5, 0.9);
+        k.add(new THREE.CylinderGeometry(0.1 * c, 0.17 * c, 3 * c, 5), W.wood, [a, b + 1.5 * c, z]);
+        for (let i = 0; i < 3; i++) k.add(new THREE.IcosahedronGeometry(rnd(1.7, 1) * c, 1), W.leaf, [a + rnd(1, -1) * c, b + rnd(4.4, 2.8) * c, z + rnd(1, -1) * c]);
+      }
   // what the platforms stand on
   if (out) {
     const w = x1 - x0,
@@ -814,3 +855,110 @@ const squareTex = () =>
     },
     { repeat: [1, 1] },
   );
+// the outside of a train: stainless steel, lit windows, doors
+function otherTrain() {
+  const draw = (lit) => (g, w, h) => {
+    const m = w / 16.5;
+    g.fillStyle = lit ? '#000' : '#9b9fa2';
+    g.fillRect(0, 0, w, h);
+    if (!lit) {
+      for (let y = h * 0.62; y < h; y += 5) {
+        g.fillStyle = 'rgba(0,0,0,.18)';
+        g.fillRect(0, y, w, 1.6);
+      }
+      g.fillStyle = '#c4c7c9';
+      g.fillRect(0, h * 0.1, w, 4);
+    }
+    const win = (x, y, a, b) => {
+      g.fillStyle = lit ? '#fff3d8' : '#2a2f33';
+      g.beginPath();
+      g.roundRect(x, y, a, b, 6);
+      g.fill();
+    };
+    for (let i = 0; i < 4; i++) {
+      const x = (2 + i * 4.15) * m;
+      if (!lit) {
+        g.fillStyle = '#85898c';
+        g.fillRect(x - 0.65 * m, h * 0.14, 1.3 * m, h * 0.86);
+        g.fillStyle = '#1c1e20';
+        g.fillRect(x - 2, h * 0.14, 4, h * 0.86);
+      }
+      win(x - 0.52 * m, h * 0.2, 0.4 * m, h * 0.36);
+      win(x + 0.12 * m, h * 0.2, 0.4 * m, h * 0.36);
+      if (i < 3) win(x + 1 * m, h * 0.2, 2.1 * m, h * 0.33);
+    }
+  };
+  const side = S({ map: canvas(1024, 160, draw(false)), metalness: 0.35, roughness: 0.45, emissive: '#fff', emissiveMap: canvas(1024, 160, draw(true)), emissiveIntensity: 0.75 });
+  return { side, roof: S({ color: '#4b4e50', roughness: 0.7 }) };
+}
+// Essex St: the Williamsburg Bridge trolley terminal, shut since 1948, open to view across the track
+function terminal(k, o, far, W, high) {
+  const near = far > 0 ? o.x0 : o.x1,
+    back = far > 0 ? o.x1 : o.x0,
+    red = S({ color: '#96301f', roughness: 0.6 }),
+    rust = S({ color: '#3c2a22', roughness: 0.9 }),
+    glow = new THREE.MeshBasicMaterial({ color: new THREE.Color('#ffc46a').multiplyScalar(2.2) }),
+    stripe = S({
+      map: canvas(
+        128,
+        64,
+        (g, w, h) => {
+          g.fillStyle = '#e9e4d8';
+          g.fillRect(0, 0, w, h);
+          g.fillStyle = '#b3301f';
+          for (let x = -64; x < w; x += 64) {
+            g.beginPath();
+            g.moveTo(x, h);
+            g.lineTo(x + 32, h);
+            g.lineTo(x + 96, 0);
+            g.lineTo(x + 64, 0);
+            g.fill();
+          }
+          for (let i = 0; i < 60; i++) shade(g, rnd(w), rnd(h), rnd(20, 2), rnd(10, 2), 0.2);
+        },
+        { repeat: [1, 1] },
+      ),
+      roughness: 0.8,
+    }),
+    wall = S({
+      map: canvas(1024, 256, (g, w, h) => {
+        g.fillStyle = '#2b2620';
+        g.fillRect(0, 0, w, h);
+        for (let i = 0; i < 500; i++) shade(g, rnd(w), rnd(h), rnd(60, 5), rnd(20, 3), 0.08);
+        // old paint on the back wall: loops of spray, no words
+        for (let i = 0; i < 26; i++) {
+          g.strokeStyle = ['#8d9a4a', '#a8552f', '#4d7c86', '#c8b45a', '#9a9a92'][i % 5];
+          g.globalAlpha = 0.6;
+          g.lineWidth = rnd(9, 3);
+          g.beginPath();
+          let x = rnd(w),
+            y = h * rnd(0.85, 0.4);
+          g.moveTo(x, y);
+          for (let j = 0; j < 6; j++) g.quadraticCurveTo(x + rnd(30, -10), y + rnd(50, -50), (x += rnd(34, 6)), y + rnd(20, -20));
+          g.stroke();
+        }
+        g.globalAlpha = 1;
+      }),
+      roughness: 0.95,
+    });
+  // striped blocks along our track, red columns standing on them
+  for (let z = -PLAT / 2 + 1.5; z < PLAT / 2; z += 3) {
+    k.tbox(W.wall, near + far * 0.35, -0.75, z, 0.5, 1.2, 2.3, 4);
+    const g = new THREE.PlaneGeometry(2.3, 0.3),
+      u = g.attributes.uv;
+    for (let i = 0; i < 4; i++) u.setX(i, u.getX(i) * 4);
+    k.add(g, stripe, [near + far * 0.09, -0.32, z], [0, (-far * Math.PI) / 2, 0]);
+  }
+  for (let z = -PLAT / 2 + 3; z < PLAT / 2; z += 4.5) {
+    k.box(red, near + far * 0.35, (high - 0.15) / 2, z, 0.3, high + 0.4, 0.14);
+    for (const t of [-1, 1]) k.box(red, near + far * 0.35 + t * 0.14, (high - 0.15) / 2, z, 0.04, high + 0.4, 0.34);
+    for (let x = 4; x < o.w; x += 4.2) k.box(rust, near + far * x, 0.9, z, 0.26, high + 1.6, 0.26);
+  }
+  for (let x = 2.4; x < o.w; x += 4.2) {
+    k.box(rust, near + far * (x + 1.6), high - 0.2, 0, 0.24, 0.4, PLAT);
+    for (let z = -PLAT / 2 + 5; z < PLAT / 2; z += 9) k.add(new THREE.IcosahedronGeometry(0.11, 1), glow, [near + far * x, high - 0.85, z + (x % 3)]);
+  }
+  for (let i = 0; i < 8; i++) k.add(new THREE.PlaneGeometry(PLAT / 8, 5), wall, [back - far * 0.1, 0.9, -PLAT / 2 + ((i + 0.5) * PLAT) / 8], [0, (-far * Math.PI) / 2, 0]);
+  k.box(rust, back, 1, 0, 0.1, 5, PLAT);
+  k.box(rust, (near + back) / 2 + far * 0.4, high - 0.24, 0, o.w - 0.6, 0.06, PLAT);
+}

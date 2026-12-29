@@ -1,974 +1,1366 @@
 {
  "B04": {
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "brick",
+   "color": "#8a4f3a",
+   "rough": false
+  },
+  "band": {
+   "color": "#111111",
+   "border": "#d9b23a",
+   "rows": 1,
+   "style": "solid"
+  },
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#5c4030",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "21 Street–Queensbridge",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": "normal",
+   "between": false
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": "#6a655c"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#7a5a48"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "section": "W d P u W",
-  "express": [],
-  "structure": "underground",
-  "note": "Not researched: appearance unknown.",
-  "sources": [
-   "none: no page read (fetch budget exhausted); section is model background knowledge"
+  "features": [
+   "high_ceiling",
+   "escalators_on_platform"
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "ceiling",
-   "section"
-  ]
+  "note": "Deep 63 St station with brown brick walls and brick paving, a band of larger brown panels carrying the signs, a thin black strip and yellow squares above; no columns except round dark ones by the mezzanine, escalators visible.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/21st_Street–Queensbridge_station"
+  ],
+  "unverified": []
  },
  "B06": {
-  "platform_width": null,
-  "wall": null,
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "metal_panel",
+   "color": "#e8e7e2",
+   "rough": false
+  },
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": "normal",
+   "between": false
+  },
+  "ceiling": {
+   "kind": "vault",
+   "color": "#d8d8d4"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#5c5a58"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "section": "W d P u W",
-  "express": [],
-  "structure": "underground",
-  "note": "Not researched: appearance unknown.",
+  "features": [
+   "deep_tube",
+   "high_ceiling",
+   "mezzanine_windows"
+  ],
+  "bench": "wood",
+  "note": "Very deep Paris-metro-like tube: high white ribbed vault with red ducts, white ribbed panel walls, wood benches, dark paved floor, low wall between the tracks, no columns, mezzanine visible above.",
   "sources": [
-   "none: no page read (fetch budget exhausted); section is model background knowledge"
+   "https://en.wikipedia.org/wiki/Roosevelt_Island_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "wall",
-   "band",
    "tablet",
-   "caption",
-   "plaque",
-   "ceiling",
-   "section"
+   "caption"
   ]
  },
  "B08": {
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
-  "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
-  "section": "W u P u W",
+  "section": "W b P b W",
   "express": [],
   "structure": "underground",
-  "note": "Not researched. Section shows one level only (both tracks Queens/uptown-bound).",
-  "sources": [
-   "none: no page read (fetch budget exhausted); section is model background knowledge"
-  ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "ceiling",
-   "section"
-  ]
- },
- "B10": {
-  "platform_width": null,
-  "wall": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "large_panel",
+   "color": "#d9d6d0",
+   "rough": false
+  },
   "band": null,
   "tablet": null,
-  "caption": null,
+  "caption": {
+   "text": "LEX 63",
+   "style": "black_on_white"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": "normal",
+   "between": false
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": "#4a4038"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#77706a"
+  },
   "canopy": null,
   "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
-  "section": "W d P u W",
-  "express": [],
-  "structure": "underground",
-  "note": "Not researched: appearance unknown.",
-  "sources": [
-   "none: no page read (fetch budget exhausted); section is model background knowledge"
-  ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "ceiling",
-   "section"
-  ]
- },
- "B12": {
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
-  "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": {
-   "cover": "center",
-   "color": null,
-   "posts": null,
-   "style": null
-  },
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
-  "section": "W d P x P u W",
-  "express": [],
-  "structure": "opencut",
-  "note": "Open cut, three tracks and two island platforms; canopies cover about the middle three quarters.",
-  "sources": [
-   "https://www.subwaynut.com/bmt/9d/index.php",
-   "https://en.wikipedia.org/wiki/BMT_West_End_Line"
-  ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "windscreen",
-   "surroundings",
-   "wall"
-  ]
- },
- "B13": {
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
-  "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": {
-   "cover": "full",
-   "color": null,
-   "posts": null,
-   "style": null
-  },
-  "windscreen": {
-   "kind": null,
-   "color": "#2f6b4a",
-   "height": "full"
-  },
   "surroundings": null,
   "art": [
    {
-    "where": "windscreen",
-    "desc": "Gardens of Fort Hamilton Parkway Station, laminated glass by Portia Munson (2012)",
+    "where": "platform_wall",
+    "desc": "Elevated by Jean Shin: glass panels with vintage scenes of the old els, at the platform waiting areas",
     "colors": []
    }
   ],
-  "features": [],
-  "section": "W P d x u P W",
-  "express": [],
-  "structure": "elevated",
-  "note": "Green windscreens (2012) along almost the full length, canopy except the ends, mesh on exposed sections; concrete structure with green mosaic trim.",
+  "features": [
+   "lower_level",
+   "deep_tube"
+  ],
+  "note": "Stacked island platforms (one level per direction); white-beige panelled track wall lettered LEX 63 with a red/white striped strip below, speckled grey floor, long light strips under a dark ceiling, hanging black name signs, no columns seen.",
   "sources": [
-   "https://www.subwaynut.com/bmt/fort_hamiltond/index.php"
+   "https://en.wikipedia.org/wiki/Lexington_Avenue–63rd_Street_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "features",
-   "surroundings",
-   "wall"
+   "tablet"
   ]
  },
- "B14": {
-  "platform_width": null,
+ "B10": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#d6d4cc",
+   "rough": false
+  },
+  "band": null,
+  "tablet": null,
+  "caption": {
+   "text": "57th St",
+   "style": "black_on_white"
+  },
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#1b1d1e",
+   "where": "edge",
+   "spacing": "normal",
+   "between": false
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#c9c3b4"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#9a9894"
+  },
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Island platform with rows of black square-edged I-beam columns, small grey-white square tiles with dark grout, narrow \"57th St\" tile lettering, smooth grey floor and cream beamed ceiling (ESI 2018).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/57th_Street_station_(IND_Sixth_Avenue_Line)"
+  ],
+  "unverified": [
+   "tablet",
+   "band"
+  ]
+ },
+ "B12": {
+  "section": "W d P x P u W",
+  "express": [],
+  "structure": "opencut",
+  "platform_width": "normal",
   "wall": null,
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#3f655c",
+   "where": "center",
+   "spacing": "normal",
+   "between": false
+  },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#a5a29a"
+  },
   "canopy": {
    "cover": "center",
-   "color": "#6b4a32",
-   "posts": "#2f6b4a",
-   "style": null
+   "color": "#5a524a",
+   "posts": "#3f655c",
+   "style": "peaked"
   },
   "windscreen": {
-   "kind": null,
-   "color": "#d8c9a3",
-   "height": "full"
+   "kind": "none",
+   "color": null,
+   "height": null
   },
-  "surroundings": null,
+  "surroundings": [
+   "cut_walls",
+   "trees",
+   "city"
+  ],
   "art": [],
   "features": [],
+  "note": "Open cut with two island platforms; green-steel peaked canopies over part of the platforms, bare ends with black twin-head lampposts, trees and the old station house above.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ninth_Avenue_station",
+   "https://www.subwaynut.com/bmt/9d/index.php"
+  ],
+  "unverified": []
+ },
+ "B13": {
   "section": "W P d x u P W",
   "express": [],
   "structure": "elevated",
-  "note": "Beige windscreens and brown canopies with green frames at the middle; bare ends with waist-high black fences.",
+  "platform_width": "normal",
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Fort Hamilton Parkway",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5e50",
+   "where": "edge",
+   "spacing": "normal",
+   "between": false
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8d8b86"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#7a3a2e",
+   "posts": "#2f5e50",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#dcd3b8",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "desc": "Gardens of Fort Hamilton Parkway Station, stained glass plants by Portia Munson (2012)",
+    "colors": [
+     "#3f8f4a",
+     "#d9b23a",
+     "#b0405a"
+    ]
+   }
+  ],
+  "features": [],
+  "note": "Side platforms with full cream windscreens in green frames, red-brown canopies on green columns at the centre, Portia Munson plant glass in the windscreens.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fort_Hamilton_Parkway_station_(BMT_West_End_Line)",
+   "https://www.subwaynut.com/bmt/fort_hamiltond/index.php"
+  ],
+  "unverified": []
+ },
+ "B14": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": "normal",
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "50 Street",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5e50",
+   "where": "edge",
+   "spacing": "normal",
+   "between": false
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8d8b86"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#6b4a32",
+   "posts": "#2f5e50",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#dcd3b8",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Beige windscreens and brown canopies with green frames at the centre; bare ends with waist-high black steel fences.",
   "sources": [
    "https://en.wikipedia.org/wiki/50th_Street_station_(BMT_West_End_Line)",
    "https://www.subwaynut.com/bmt/50d/index.php"
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "surroundings",
-   "wall"
-  ]
+  "unverified": []
  },
  "B15": {
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
-  "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": {
-   "cover": "center",
-   "color": null,
-   "posts": null,
-   "style": null
-  },
-  "windscreen": {
-   "kind": null,
-   "color": "#3f7a55",
-   "height": "full"
-  },
-  "surroundings": null,
-  "art": [],
-  "features": [],
   "section": "W P d x u P W",
   "express": [],
   "structure": "elevated",
-  "note": "Modern green and tan windscreens (2010-11) and canopies at mid-platform; ends exposed.",
+  "platform_width": "normal",
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "55 Street",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5e50",
+   "where": "edge",
+   "spacing": "normal",
+   "between": false
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8d8b86"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#6b4a32",
+   "posts": "#2f5e50",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#dcd3b8",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Beige windscreens and brown canopies with green frames along most of the platforms; open ends with waist-high black fences and black lampposts, low rooftops around.",
   "sources": [
+   "https://en.wikipedia.org/wiki/55th_Street_station",
    "https://www.subwaynut.com/bmt/55d/index.php"
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "surroundings",
-   "wall"
-  ]
+  "unverified": []
  },
  "B16": {
-  "platform_width": null,
+  "section": "W d P x P u W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": "normal",
   "wall": null,
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5e56",
+   "where": "center",
+   "spacing": "normal",
+   "between": false
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8d8b86"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#8a8478",
+   "posts": "#2f5e56",
+   "style": "peaked"
+  },
   "windscreen": null,
-  "surroundings": null,
+  "surroundings": [
+   "city"
+  ],
   "art": [],
   "features": [],
-  "section": "W d P x P u W",
-  "express": [],
-  "structure": "elevated",
-  "note": "Not researched: appearance unknown.",
+  "note": "Express station with two island platforms under canopies on a central row of blue-green lattice columns, grey concrete floor.",
   "sources": [
-   "https://en.wikipedia.org/wiki/BMT_West_End_Line"
+   "https://en.wikipedia.org/wiki/62nd_Street/New_Utrecht_Avenue_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
    "windscreen",
-   "surroundings",
-   "wall",
-   "section"
+   "canopy.cover"
   ]
  },
  "B17": {
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
-  "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
   "section": "W P d x u P W",
   "express": [],
   "structure": "elevated",
-  "note": "Not researched: appearance unknown.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/BMT_West_End_Line"
+  "platform_width": "normal",
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "71 Street",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5e50",
+   "where": "edge",
+   "spacing": "normal",
+   "between": false
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8d8b86"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#6b4a32",
+   "posts": "#2f5e50",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#dcd3b8",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "wall",
-   "section"
-  ]
+  "art": [],
+  "features": [],
+  "note": "Beige windscreens full length, brown canopies on green riveted columns with black \"71 St\" plates at the centre, black iron railings.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/71st_Street_station"
+  ],
+  "unverified": []
  },
  "B18": {
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
-  "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
   "section": "W P d x u P W",
   "express": [],
   "structure": "elevated",
-  "note": "Not researched: appearance unknown.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/BMT_West_End_Line"
+  "platform_width": "normal",
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "79 Street",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5e50",
+   "where": "edge",
+   "spacing": "normal",
+   "between": false
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8d8b86"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#6b4a32",
+   "posts": "#2f5e50",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#dcd3b8",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "wall",
-   "section"
-  ]
+  "art": [],
+  "features": [],
+  "note": "Cream windscreen panels in grey-green frames, green columns with black \"79 St\" plates under a brown canopy; mesh fences at the Coney Island platform ends.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/79th_Street_station_(BMT_West_End_Line)"
+  ],
+  "unverified": []
  },
  "B19": {
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
-  "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
   "section": "W P d x u P W",
   "express": [],
   "structure": "elevated",
-  "note": "Not researched: appearance unknown.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/BMT_West_End_Line"
+  "platform_width": "normal",
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "18 Avenue",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5e50",
+   "where": "edge",
+   "spacing": "normal",
+   "between": false
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8d8b86"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#6b4a32",
+   "posts": "#2f5e50",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#dcd3b8",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "wall",
-   "section"
-  ]
+  "art": [
+   {
+    "where": "windscreen",
+    "desc": "Bensonhurst Gardens, laminated glass imaginary flower landscapes by Francesco Simeti (2012)",
+    "colors": [
+     "#6a9a5a",
+     "#c86a8a",
+     "#e0c060"
+    ]
+   }
+  ],
+  "features": [],
+  "note": "Beige windscreens with laminated-glass flower art, brown peaked canopy with green columns; exposed ends with tall black lampposts.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/18th_Avenue_station_(BMT_West_End_Line)"
+  ],
+  "unverified": []
  },
  "B20": {
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
-  "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
   "section": "W P d x u P W",
   "express": [],
   "structure": "elevated",
-  "note": "Not researched: appearance unknown.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/BMT_West_End_Line"
-  ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "wall",
-   "section"
-  ]
- },
- "B21": {
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "20 Avenue",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5e50",
+   "where": "edge",
+   "spacing": "normal",
+   "between": false
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
+  "floor": {
+   "kind": "concrete",
+   "color": "#8d8b86"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#6b4a32",
+   "posts": "#2f5e50",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#dcd3b8",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "desc": "Kaleidoscope, abstract laminated glass by Odili Donald Odita (2012)",
+    "colors": []
+   }
+  ],
   "features": [],
+  "note": "Beige windscreens full length with abstract glass art, brown canopy on green columns at the centre, open ends with black lampposts.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/20th_Avenue_station_(BMT_West_End_Line)"
+  ],
+  "unverified": []
+ },
+ "B21": {
   "section": "W d P x P u W",
   "express": [],
   "structure": "elevated",
-  "note": "Not researched: appearance unknown.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/BMT_West_End_Line"
+  "platform_width": "normal",
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Bay Parkway",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#1f7263",
+   "where": "center",
+   "spacing": "normal",
+   "between": false
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8a7d68"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#6b4a32",
+   "posts": "#1f7263",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#1f7263",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "wall",
-   "section"
-  ]
+  "art": [],
+  "features": [],
+  "bench": "wood",
+  "note": "Two island platforms; canopy only at the middle, long bare ends with teal-green sign frames, mushroom-top lampposts, brown aggregate floor; wood benches inside green windscreens.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bay_Parkway_station_(BMT_West_End_Line)"
+  ],
+  "unverified": []
  },
  "B22": {
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
-  "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
   "section": "W P d x u P W",
   "express": [],
   "structure": "elevated",
-  "note": "Not researched: appearance unknown.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/BMT_West_End_Line"
+  "platform_width": "normal",
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "25 Avenue",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5e50",
+   "where": "edge",
+   "spacing": "normal",
+   "between": false
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8d8b86"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#6b4a32",
+   "posts": "#2f5e50",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#dcd3b8",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "wall",
-   "section"
-  ]
+  "art": [
+   {
+    "where": "windscreen",
+    "desc": "Rediscovery, laminated glass imaginary land and sky scenes by Amy Cheng (2012)",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Cream windscreen panels in green frames, brown canopy with green columns at the centre, high mesh fences at the ends; Amy Cheng glass panels.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/25th_Avenue_station"
+  ],
+  "unverified": []
  },
  "B23": {
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
-  "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
   "section": "W P d x u P W",
   "express": [],
   "structure": "elevated",
-  "note": "Not researched: appearance unknown.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/BMT_West_End_Line"
-  ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "wall",
-   "section"
-  ]
- },
- "D01": {
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": null,
-  "band": {
-   "color": "#5fae6e",
-   "border": "#1f6b45",
-   "rows": 2,
-   "style": "solid"
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Bay 50 Street",
+   "font": "sans"
   },
-  "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5e50",
+   "where": "edge",
+   "spacing": "normal",
+   "between": false
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
+  "floor": {
+   "kind": "concrete",
+   "color": "#8d8b86"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#6b4a32",
+   "posts": "#2f5e50",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#dcd3b8",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "trees",
+   "yard"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "desc": "Laminated glass windscreens by Amy Cheng (2012)",
+    "colors": []
+   }
+  ],
   "features": [],
+  "note": "Beige windscreens and brown canopy at the centre, tall green-posted mesh fences at the ends with black lampposts; brick buildings, trees and the Coney Island yard beyond.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bay_50th_Street_station"
+  ],
+  "unverified": []
+ },
+ "D01": {
   "section": "W d P u W",
   "express": [],
   "structure": "underground",
-  "note": "Original IND trim line: medium light green with campus green border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#e4e2d8",
+   "rough": false
+  },
+  "band": {
+   "color": "#8fc46a",
+   "border": "#2f6b45",
+   "rows": 2,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": {
+   "text": "205",
+   "style": "white_on_black"
+  },
+  "plaque": null,
+  "columns": {
+   "kind": "concrete",
+   "color": "#1f4a36",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#3a3a36"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#85827c"
+  },
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Grimy white brick-shaped tile with a black base, lime green trim on darker green, dark green concrete-clad columns in two rows, \"205\" tile captions; leaks and peeling paint.",
   "sources": [
-   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+   "https://en.wikipedia.org/wiki/Norwood–205th_Street_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "wall",
-   "tablet",
-   "caption",
-   "plaque",
-   "ceiling",
-   "section"
+   "tablet"
   ]
  },
  "D03": {
-  "platform_width": null,
-  "wall": null,
-  "band": {
-   "color": "#4c9a3f",
-   "border": "#24603a",
-   "rows": 3,
-   "style": "solid"
-  },
-  "tablet": null,
-  "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
   "section": "W d P b P u W",
   "express": [],
   "structure": "underground",
-  "note": "Original IND trim line: grass green with chrome green border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#5a9e45",
+   "border": "#1f5a35",
+   "rows": 2,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": {
+   "text": "BEDFORD",
+   "style": "white_on_black"
+  },
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#3f6b58",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#cfc8b4"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#85827c"
+  },
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Two islands around a centre track where B trains terminate; sage-to-dark green I-beams, lawn green trim on darker green, black \"BEDFORD\" captions, white square tile, cream ceiling.",
   "sources": [
-   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+   "https://en.wikipedia.org/wiki/Bedford_Park_Boulevard_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "wall",
-   "tablet",
-   "caption",
-   "plaque",
-   "ceiling",
-   "section"
+   "tablet"
   ]
  },
  "D04": {
-  "platform_width": null,
-  "wall": null,
+  "section": "W d P x P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e6e1d4",
+   "rough": false
+  },
   "band": {
-   "color": "#2a4fb0",
-   "border": "#1c3f8c",
-   "rows": 3,
+   "color": "#27509a",
+   "border": "#14255a",
+   "rows": 2,
    "style": "solid"
   },
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f62a8",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#6a5a40"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#85827c"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "section": "W P d x u P W",
-  "express": [],
-  "structure": "underground",
-  "note": "Original IND trim line: ultramarine blue with cobalt blue border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "note": "Two islands with marine blue I-beams, white square tile with a marine blue band and a dark red-brown base on the track walls.",
   "sources": [
-   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+   "https://en.wikipedia.org/wiki/Kingsbridge_Road_station_(IND_Concourse_Line)"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "wall",
    "tablet",
-   "caption",
-   "plaque",
-   "ceiling",
-   "section"
+   "caption"
   ]
  },
  "D05": {
-  "platform_width": null,
-  "wall": null,
+  "section": "W d P x P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
-   "color": "#6b3f7a",
-   "border": "#5a2a55",
-   "rows": 3,
+   "color": "#5b2f72",
+   "border": "#2a1438",
+   "rows": 2,
    "style": "solid"
   },
-  "tablet": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#2a1438",
+   "border": "#5b2f72",
+   "fg": "#ffffff",
+   "text": "FORDHAM RD.",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#1f3f7a",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#4a453e"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#85827c"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "section": "W P d x u P W",
-  "express": [],
-  "structure": "underground",
-  "note": "Original IND trim line: grape with plum border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "note": "Two islands with Prussian blue I-beams, grape purple trim with near-black purple border and matching FORDHAM RD. mosaics; southbound island splits around a wall at the north end.",
   "sources": [
-   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+   "https://en.wikipedia.org/wiki/Fordham_Road_station_(IND_Concourse_Line)"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "wall",
-   "tablet",
-   "caption",
-   "plaque",
-   "ceiling",
-   "section"
+   "caption"
   ]
  },
  "D06": {
-  "platform_width": null,
-  "wall": null,
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
-   "color": "#8a1f33",
+   "color": "#7a1f2e",
    "border": "#111111",
    "rows": 2,
    "style": "solid"
   },
-  "tablet": null,
-  "caption": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#141414",
+   "border": "#7a1f2e",
+   "fg": "#ffffff",
+   "text": "182ND-183RD ST.",
+   "font": "sans"
+  },
+  "caption": {
+   "text": "182",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2e6a4a",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": null
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#85827c"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "section": "W P d x u P W",
-  "express": [],
-  "structure": "underground",
-  "note": "Original IND trim line: claret red with black border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "features": [
+   "curved"
+  ],
+  "note": "White square tile, claret red trim with black border, 182ND-183RD ST. mosaics with 182 or 183 captions, hunter green I-beams on a gently curving platform.",
   "sources": [
-   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+   "https://en.wikipedia.org/wiki/182nd–183rd_Streets_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "wall",
-   "tablet",
-   "caption",
-   "plaque",
-   "ceiling",
-   "section"
+   "columns.between"
   ]
  },
  "D07": {
-  "platform_width": null,
-  "wall": null,
+  "section": "W d P b P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
-   "color": "#8a1f33",
+   "color": "#7a1f2e",
    "border": "#111111",
    "rows": 3,
    "style": "solid"
   },
-  "tablet": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#141414",
+   "border": "#7a1f2e",
+   "fg": "#ffffff",
+   "text": "TREMONT AVE.",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#a32c2a",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#cfc6ae"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#85827c"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "section": "W d P x P u W",
-  "express": [],
-  "structure": "underground",
-  "note": "Original IND trim line: claret red with black border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "note": "Express station with two islands full of red I-beams, claret red tile band, replica 1933 name mosaics, grey tiled floor and cream ceiling. Wikipedia says the columns were repainted black, but the platform photo shows red.",
   "sources": [
-   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+   "https://en.wikipedia.org/wiki/Tremont_Avenue_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "wall",
-   "tablet",
+   "tablet.text",
+   "tablet.bg",
    "caption",
-   "plaque",
-   "ceiling",
-   "section"
+   "wall.tile"
   ]
  },
  "D08": {
-  "platform_width": null,
-  "wall": null,
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#efeade",
+   "rough": false
+  },
   "band": {
-   "color": "#eab220",
+   "color": "#c57a18",
    "border": "#111111",
    "rows": 2,
    "style": "solid"
   },
-  "tablet": null,
-  "caption": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#141414",
+   "border": "#c57a18",
+   "fg": "#ffffff",
+   "text": "174TH-175TH ST.",
+   "font": "sans"
+  },
+  "caption": {
+   "text": "175",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#5c5e60",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#cfc3a8"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#c9c0ae"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
-  "art": [],
-  "features": [],
-  "section": "W P d x u P W",
-  "express": [],
-  "structure": "underground",
-  "note": "Original IND trim line: deep yellow with black border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "art": [
+   {
+    "where": "platform_wall",
+    "desc": "Bronx Seasons Everchanging, large abstract nature mosaics by Roy Secord (2018)",
+    "colors": [
+     "#3f7a4a",
+     "#5a8fc0",
+     "#d9a030"
+    ]
+   }
+  ],
+  "features": [
+   "curved"
+  ],
+  "note": "Renovated: white square tile, orange trim with black border, 174TH-175TH ST. tablets, 174/175 captions, grey I-beams, Roy Secord abstract mosaics; strongly curved.",
   "sources": [
-   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+   "https://en.wikipedia.org/wiki/174th–175th_Streets_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "wall",
-   "tablet",
-   "caption",
-   "plaque",
-   "ceiling",
-   "section"
+   "columns.between"
   ]
  },
  "D09": {
-  "platform_width": null,
-  "wall": null,
+  "section": "W P d c x c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
-   "color": "#e5792b",
+   "color": "#c8801c",
    "border": "#111111",
    "rows": 2,
    "style": "solid"
   },
-  "tablet": null,
-  "caption": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#141414",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "170TH ST.",
+   "font": "sans"
+  },
+  "caption": {
+   "text": "170",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#c98f2c",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#2a2a28"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#85827c"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "section": "W P d x u P W",
-  "express": [],
-  "structure": "underground",
-  "note": "Original IND trim line: spanish orange with black border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
-  "sources": [
-   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  "features": [
+   "curved"
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "wall",
-   "tablet",
-   "caption",
-   "plaque",
-   "ceiling",
-   "section"
-  ]
+  "note": "Curved station with orange-yellow riveted I-beams, black columns between the tracks, white brick-shaped tile, orange trim on black, 170TH ST. mosaics.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/170th_Street_station_(IND_Concourse_Line)"
+  ],
+  "unverified": []
  },
  "D10": {
-  "platform_width": null,
-  "wall": null,
+  "section": "W P d c x c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#efece2",
+   "rough": false
+  },
   "band": {
-   "color": "#e5792b",
+   "color": "#c57a18",
    "border": "#111111",
    "rows": 2,
    "style": "solid"
   },
-  "tablet": null,
-  "caption": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#141414",
+   "border": "#ffffff",
+   "fg": "#ffffff",
+   "text": "167TH ST.",
+   "font": "sans"
+  },
+  "caption": {
+   "text": "167",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#55575a",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#d2c4a4"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#cfc6b4"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
-  "art": [],
-  "features": [],
-  "section": "W P d x u P W",
-  "express": [],
-  "structure": "underground",
-  "note": "Original IND trim line: spanish orange with black border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
-  "sources": [
-   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  "art": [
+   {
+    "where": "platform_wall",
+    "desc": "Beacons by Rico Gatson: mosaic portraits of Bronx figures with radiating colour stripes",
+    "colors": [
+     "#c02028",
+     "#111111",
+     "#f0c020",
+     "#ffffff"
+    ]
+   }
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "wall",
-   "tablet",
-   "caption",
-   "plaque",
-   "ceiling",
-   "section"
-  ]
+  "features": [],
+  "note": "Renovated (ESI): bright white brick-shaped tile, orange band with black border, 167TH ST. mosaics, dark grey I-beams, black columns between tracks, pale floor, Rico Gatson Beacons sunburst murals.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/167th_Street_station_(IND_Concourse_Line)"
+  ],
+  "unverified": []
  },
  "D11": {
-  "platform_width": null,
-  "wall": null,
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
-   "color": "#d2a62c",
+   "color": "#d08a18",
    "border": "#111111",
    "rows": 2,
    "style": "solid"
@@ -976,495 +1368,662 @@
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#d9941f",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#3a3834"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#8a7a68"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
-  "art": [],
+  "art": [
+   {
+    "where": "platform_wall",
+    "desc": "Wall-Slide by Vito Acconci: sections of wall sliding out to form pointed black-edged seats",
+    "colors": [
+     "#ffffff",
+     "#111111"
+    ]
+   }
+  ],
   "features": [],
-  "section": "W P d x u P W",
-  "express": [],
-  "structure": "underground",
-  "note": "Original IND trim line: mustard yellow with black border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "note": "White tile with orange-yellow band and black border, orange-yellow I-beams, tan tiled floor, and Wall-Slide: wedges of the wall pushed out to form white seats.",
   "sources": [
-   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+   "https://en.wikipedia.org/wiki/161st_Street–Yankee_Stadium_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "wall",
    "tablet",
    "caption",
-   "plaque",
-   "ceiling",
-   "section"
+   "columns.between"
   ]
  },
  "D12": {
-  "platform_width": null,
-  "wall": null,
+  "section": "W P d c x c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
-   "color": "#eab220",
+   "color": "#c98a14",
    "border": "#111111",
    "rows": 2,
    "style": "solid"
   },
-  "tablet": null,
-  "caption": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#141414",
+   "border": "#c98a14",
+   "fg": "#ffffff",
+   "text": "155TH ST. – 8TH AVE.",
+   "font": "sans"
+  },
+  "caption": {
+   "text": "155",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#c8881c",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#3a342c"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#6a584a"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "section": "W P d x u P W",
-  "express": [],
-  "structure": "underground",
-  "note": "Original IND trim line: deep yellow with black border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "note": "White brick-shaped tile, orange trim with black border, orange-bordered \"155TH ST. – 8TH AVE.\" mosaics, orange-yellow I-beams and black columns between tracks; dim, worn floor.",
   "sources": [
-   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+   "https://en.wikipedia.org/wiki/155th_Street_station_(IND_Concourse_Line)"
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "wall",
-   "tablet",
-   "caption",
-   "plaque",
-   "ceiling",
-   "section"
-  ]
+  "unverified": []
  },
  "D13": {
-  "platform_width": null,
-  "wall": null,
+  "section": "W d P b P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
-   "color": "#eab220",
+   "color": "#d9a018",
    "border": "#111111",
    "rows": 2,
    "style": "solid"
   },
   "tablet": null,
-  "caption": null,
+  "caption": {
+   "text": "145",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#d69a28",
+   "where": "both",
+   "spacing": "normal",
+   "between": false
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#c4beac"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#7f7b73"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "section": "W d P x P u W",
-  "express": [],
-  "structure": "underground",
-  "note": "Original IND trim line: deep yellow with black border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "features": [
+   "lower_level"
+  ],
+  "note": "Lower level of a bi-level express station: riveted yellow-ochre I-beams on grey concrete floor, white square tile with black base, yellow trim, \"145\" captions, cream beamed ceiling that goes black over the tracks. Northbound platform is twice as wide, with two rows of columns.",
   "sources": [
-   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+   "https://en.wikipedia.org/wiki/145th_Street_station_(IND_lines)",
+   "https://commons.wikimedia.org/wiki/File:145th_Street_Southbound_IND_Concourse_Line_Platform,_December_2026.jpg",
+   "https://commons.wikimedia.org/wiki/File:145th_Street_-_Brooklyn_Bound_Lower_Level_Platform.jpg"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "wall",
-   "tablet",
-   "caption",
-   "plaque",
-   "ceiling",
-   "section"
+   "tablet"
   ]
  },
  "D14": {
-  "platform_width": null,
-  "wall": null,
+  "section": "W b P b W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
-   "color": "#5b3a8e",
+   "color": "#20223a",
    "border": "#111111",
-   "rows": null,
+   "rows": 2,
    "style": "solid"
   },
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2c4060",
+   "where": "center",
+   "spacing": "normal",
+   "between": false
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#222224"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#8c8a84"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "section": "W d P x W",
-  "express": [],
-  "structure": "underground",
-  "note": "Original IND trim line: royal purple with black border (1930s scheme; a later renovation could differ). Rest of platform not researched. Section shows one of two levels.",
+  "features": [
+   "lower_level"
+  ],
+  "note": "Stacked island platforms (one per direction); blue-grey riveted I-beams, white square tile with a dark navy/black band, grey tiled floor, dark exposed ceiling.",
   "sources": [
-   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+   "https://en.wikipedia.org/wiki/Seventh_Avenue_station_(IND_lines)"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "wall",
    "tablet",
-   "caption",
-   "plaque",
-   "ceiling",
-   "section"
+   "caption"
   ]
  },
  "D15": {
-  "platform_width": null,
-  "wall": null,
+  "section": "W D P d c U P u W",
+  "express": [
+   "B",
+   "D"
+  ],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
-   "color": "#c8102e",
-   "border": "#4a2c1d",
+   "color": "#b0321f",
+   "border": "#4a2418",
    "rows": 3,
    "style": "solid"
   },
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#8a2a22",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#24221f"
+  },
   "floor": null,
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "section": "W d P D c U P u W",
-  "express": [
-   "B",
-   "D"
-  ],
-  "structure": "underground",
-  "note": "Original IND trim line: scarlet red with dark brown border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "note": "Two islands with dark red columns, white walls with a red band bordered in chocolate brown, columns and equipment cabinets between the tracks. Southbound express runs on the outer side.",
   "sources": [
-   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+   "https://en.wikipedia.org/wiki/47th–50th_Streets–Rockefeller_Center_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "wall",
    "tablet",
    "caption",
-   "plaque",
-   "ceiling",
-   "section"
+   "floor",
+   "wall.tile"
   ]
  },
  "D16": {
-  "platform_width": null,
-  "wall": null,
-  "band": {
-   "color": "#c8102e",
-   "border": "#4a2c1d",
-   "rows": 3,
-   "style": "solid"
-  },
-  "tablet": null,
-  "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
   "section": "W d P D c U P u W",
   "express": [
    "B",
    "D"
   ],
   "structure": "underground",
-  "note": "Original IND trim line: scarlet red with dark brown border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#a8392c",
+   "border": "#4a2418",
+   "rows": 3,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": {
+   "text": "42",
+   "style": "white_on_black"
+  },
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#8a2f26",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#c2bcab"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#a8a298"
+  },
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Two islands with dark-red I-beams along both edges, small grey square floor tiles, white wall tile with black base, red trim band and \"42\" captions. A dark wall with openings divides the express tracks.",
   "sources": [
-   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+   "https://en.wikipedia.org/wiki/42nd_Street–Bryant_Park/Fifth_Avenue_station",
+   "https://commons.wikimedia.org/wiki/File:42nd_Street_-_Bryant_Park_Southbound_IND_6th_Avenue_Line_Platform,_August_2026.jpg",
+   "https://commons.wikimedia.org/wiki/File:42nd_Street-Bryant_Pk_platform.JPG",
+   "https://commons.wikimedia.org/wiki/File:42nd_Street_Bryant_Park_Station_001.jpg"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "wall",
-   "tablet",
-   "caption",
-   "plaque",
-   "ceiling",
-   "section"
+   "tablet"
   ]
  },
  "D17": {
-  "platform_width": null,
-  "wall": null,
-  "band": {
-   "color": "#eab220",
-   "border": "#c08a1e",
-   "rows": 3,
-   "style": "solid"
-  },
-  "tablet": null,
-  "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
   "section": "W d P D c U P u W",
   "express": [
    "B",
    "D"
   ],
   "structure": "underground",
-  "note": "Original IND trim line: deep yellow with yellow ochre border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#7a2420",
+   "border": null,
+   "rows": 2,
+   "style": "checker"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#8a2c22",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#5e5242"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#8f7468"
+  },
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "ceiling",
+    "desc": "Yab-Yum by David Provan: fourteen red paddles above the northbound local track",
+    "colors": [
+     "#b02a22"
+    ]
+   }
+  ],
+  "features": [],
+  "note": "Dark-red boxed I-beams, red-brown and grey tile floor, white outer walls with two rows of small spaced dark-red squares near the top and a dark base. A brown wall with openings divides the express tracks. Red Yab-Yum paddles hang over the northbound local track.",
   "sources": [
-   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+   "https://en.wikipedia.org/wiki/34th_Street–Herald_Square_station",
+   "https://commons.wikimedia.org/wiki/File:34th_Street_IND_004.JPG",
+   "https://commons.wikimedia.org/wiki/File:IND_Sixth_34th_Street-Herald_Square.jpg",
+   "https://commons.wikimedia.org/wiki/File:34th_St-Herald_Sq_td_(2018-08-17)_02_-_IND.jpg"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "wall",
    "tablet",
-   "caption",
-   "plaque",
-   "ceiling",
-   "section"
+   "caption"
   ]
  },
  "D18": {
-  "platform_width": null,
-  "wall": null,
+  "section": "W P d | u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
-   "color": "#5fae6e",
-   "border": "#17824a",
+   "color": "#4f8a4a",
+   "border": "#1f4a30",
    "rows": 2,
    "style": "solid"
   },
-  "tablet": null,
-  "caption": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#3f6a48",
+   "border": "#8fbf7f",
+   "fg": "#ffffff",
+   "text": "23RD STREET",
+   "font": "sans"
+  },
+  "caption": {
+   "text": "23RD ST",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": "normal",
+   "between": false
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#2e2a24"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#5a4a3e"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
-  "art": [],
-  "features": [],
-  "section": "W P d c u P W",
-  "express": [],
-  "structure": "underground",
-  "note": "Original IND trim line: medium light green with true green border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
-  "sources": [
-   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  "art": [
+   {
+    "where": "platform_wall",
+    "desc": "Stationary Figures by William Wegman: glass mosaics of dressed Weimaraners",
+    "colors": [
+     "#8a8078",
+     "#d04030",
+     "#2f6fb0"
+    ]
+   }
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "wall",
-   "tablet",
-   "caption",
-   "plaque",
-   "ceiling",
-   "section"
-  ]
+  "features": [],
+  "note": "Two side platforms with a wall between the tracks (PATH behind), white square tile, green trim with darker border, green 23RD STREET mosaics, worn brown floor, Wegman dog mosaics.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/23rd_Street_station_(IND_Sixth_Avenue_Line)"
+  ],
+  "unverified": []
  },
  "D19": {
-  "platform_width": null,
-  "wall": null,
-  "band": {
-   "color": "#5fae6e",
-   "border": "#17824a",
-   "rows": 2,
-   "style": "solid"
-  },
-  "tablet": null,
-  "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
-  "section": "W P d c u P W",
+  "section": "W d P | P u W",
   "express": [],
   "structure": "underground",
-  "note": "Original IND trim line: medium light green with true green border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
-  "sources": [
-   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
-  ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "wall",
-   "tablet",
-   "caption",
-   "plaque",
-   "ceiling",
-   "section"
-  ]
- },
- "D20": {
-  "platform_width": null,
-  "wall": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
-   "color": "#4c9a3f",
-   "border": "#24603a",
+   "color": "#5f9a58",
+   "border": "#2a5a38",
    "rows": 2,
    "style": "solid"
   },
-  "tablet": null,
-  "caption": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#3a4a36",
+   "border": "#7fb07a",
+   "fg": "#ffffff",
+   "text": "14TH STREET",
+   "font": "sans"
+  },
+  "caption": {
+   "text": "14TH ST",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#1f5c3c",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#cfc8b0"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#5e544a"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
+  "bench": "wood",
+  "note": "Side platforms on the inner side of the tracks (doors open on the left): white square tile, green trim on darker green, green 14TH STREET mosaics with black direction captions, forest green I-beams, wood benches.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/14th_Street/Sixth_Avenue_station"
+  ],
+  "unverified": []
+ },
+ "D20": {
   "section": "W d P D c U P u W",
   "express": [
    "B",
    "D"
   ],
   "structure": "underground",
-  "note": "Original IND trim line: grass green with chrome green border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
-  "sources": [
-   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
-  ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "wall",
-   "tablet",
-   "caption",
-   "plaque",
-   "ceiling",
-   "section"
-  ]
- },
- "D21": {
-  "platform_width": null,
-  "wall": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
-   "color": "#1f4fbf",
+   "color": "#3a7458",
    "border": "#111111",
    "rows": 3,
    "style": "solid"
   },
   "tablet": null,
-  "caption": null,
+  "caption": {
+   "text": "W 4",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#40664c",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#b4ae9e"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#8a857c"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
+  "features": [
+   "lower_level",
+   "escalators_on_platform"
+  ],
+  "note": "Riveted sage-green I-beams at the platform edges, broad glossy green tile band with black border, white square tile over a tall black base, escalators to the mezzanine, grey columns and a low divider between the express tracks.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/West_Fourth_Street–Washington_Square_station",
+   "https://commons.wikimedia.org/wiki/File:West_4th_Street_Southbound_IND_Sixth_Avenue_Line_Platform,_July_2026.jpg",
+   "https://commons.wikimedia.org/wiki/File:West_4th_Street_Southbound_IND_Sixth_Avenue_Line_Platform,_October_2024.jpg",
+   "https://commons.wikimedia.org/wiki/File:West_4th_Street_Station_View_001.jpg",
+   "https://commons.wikimedia.org/wiki/File:West_4th_Street_Washington_Square_Station_Lower_Level_002.jpg"
+  ],
+  "unverified": [
+   "tablet",
+   "caption.text"
+  ]
+ },
+ "D21": {
   "section": "W d P D c U P u W",
   "express": [
    "B",
    "D"
   ],
   "structure": "underground",
-  "note": "Original IND trim line: royal blue with black border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#1f3372",
+   "border": "#111111",
+   "rows": 2,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": {
+   "text": "BROADWAY",
+   "style": "white_on_black"
+  },
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2c467c",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#bdb7a7"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#a6a298"
+  },
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "platform_wall",
+    "desc": "Signal by Mel Chin: ceramic tiles on the platform walls",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Deep-blue I-beams (some with yellow feet) along both edges, grey-beige square floor tiles, white walls with navy band on black, dark columns between the express tracks, big black 'Broadway-Lafayette St' hanging signs.",
   "sources": [
-   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+   "https://en.wikipedia.org/wiki/Broadway–Lafayette_Street/Bleecker_Street_station",
+   "https://commons.wikimedia.org/wiki/File:Broadway_-_Lafayette_Street_Northbound_IND_6th_Avenue_Line_Platform,_November_2026.jpg",
+   "https://commons.wikimedia.org/wiki/File:Broadway_Lafayette_Street_Station_001.jpg",
+   "https://commons.wikimedia.org/wiki/File:IND_Sixth_Broadway-Lafayette_Street.jpg"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "wall",
-   "tablet",
-   "caption",
-   "plaque",
-   "ceiling",
-   "section"
+   "tablet"
   ]
  },
  "D22": {
-  "platform_width": null,
-  "wall": null,
-  "band": null,
+  "section": "W P d c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "narrow",
+  "wall": {
+   "tile": "white_square",
+   "color": "#ebe9e2",
+   "rough": false
+  },
+  "band": {
+   "color": "#3a6ab8",
+   "border": null,
+   "rows": 3,
+   "style": "solid"
+  },
   "tablet": null,
-  "caption": null,
+  "caption": {
+   "text": "GRAND ST",
+   "style": "other"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#2a2826"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#6e6a64"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "section": "W P d c u P W",
-  "express": [],
-  "structure": "underground",
-  "note": "Not researched: appearance unknown.",
+  "note": "Narrow column-free side platforms with glossy white tile, a broad blue band lettered GRAND ST, dark ceiling with many pipes and dark columns between the tracks.",
   "sources": [
-   "none: no page read (fetch budget exhausted); section is model background knowledge"
+   "https://en.wikipedia.org/wiki/Grand_Street_station_(IND_Sixth_Avenue_Line)"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "ceiling",
-   "section"
+   "tablet"
   ]
  }
 }

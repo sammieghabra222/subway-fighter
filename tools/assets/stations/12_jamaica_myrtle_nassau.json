@@ -1,26 +1,41 @@
 {
  "J12": {
-  "section": "W P d u P W",
+  "section": "W P d o u P W",
   "express": [],
   "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "121 Street",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5d46",
+   "where": "center",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
   "canopy": {
    "cover": "full",
    "color": "#2f5d46",
    "posts": "#2f5d46",
-   "style": null
+   "style": "flat"
   },
   "windscreen": {
    "kind": "metal_panel",
-   "color": "#d8ccaa",
+   "color": "#ddd5bd",
    "height": "full"
   },
   "surroundings": [
@@ -28,17 +43,12 @@
   ],
   "art": [],
   "features": [],
-  "note": "Two side platforms over Jamaica Av with room for a never-built middle track; cream/beige metal windscreens and green canopies for almost the whole length. Easternmost elevated stop before the Archer Av tunnel.",
+  "note": "Two side platforms spread apart with room for a never-built middle track; beige windscreens and green canopies. Photo predates the 2017-18 repairs.",
   "sources": [
-   "https://subwaynut.com/bmt/121j/index.php",
    "https://en.wikipedia.org/wiki/121st_Street_station_(BMT_Jamaica_Line)"
   ],
   "unverified": [
-   "platform_width",
-   "floor",
-   "columns",
-   "canopy.style",
-   "art"
+   "platform_width"
   ]
  },
  "J13": {
@@ -48,26 +58,36 @@
   "platform_width": "narrow",
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "111 Street",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
   "columns": {
    "kind": "ibeam",
-   "color": "#2f5d46",
+   "color": "#1f3a2e",
    "where": "center",
    "spacing": "normal"
   },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
   "canopy": {
    "cover": "full",
    "color": "#6b4a32",
    "posts": "#2f5d46",
-   "style": null
+   "style": "flat"
   },
   "windscreen": {
    "kind": "metal_panel",
-   "color": "#d8ccaa",
+   "color": "#ddd5bd",
    "height": "full"
   },
   "surroundings": [
@@ -77,7 +97,7 @@
    {
     "where": "windscreen",
     "dir": null,
-    "desc": "Kathleen McCarthy 'Points of Observation' (1990): face-shaped wire-mesh sculpture set in the windscreen with a view to the street",
+    "desc": "Kathleen McCarthy 'Points of Observation': face-shaped wire-mesh sculpture set in the windscreen, with a view to the street",
     "colors": [
      "#8a8d90"
     ]
@@ -86,45 +106,49 @@
   "features": [
    "curved"
   ],
-  "note": "Side platforms around three tracks (middle one a dead-end lay-up track); narrow platforms, gentle curve, beige windscreens, brown canopies on green frames; west end uncovered. McCarthy wire-mesh face in the windscreen.",
+  "note": "Side platforms around three tracks (middle one a dead-end lay-up track); cream windscreens in dark green frames, brown canopies, gentle curve.",
   "sources": [
-   "https://subwaynut.com/bmt/111j/index.php",
    "https://en.wikipedia.org/wiki/111th_Street_station_(BMT_Jamaica_Line)"
   ],
-  "unverified": [
-   "floor",
-   "canopy.style",
-   "columns.kind",
-   "columns.where"
-  ]
+  "unverified": []
  },
  "J14": {
-  "section": "W P d u P W",
+  "section": "W P d o u P W",
   "express": [],
   "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "104 Street",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
   "columns": {
    "kind": "ibeam",
-   "color": "#2f5d46",
+   "color": "#1f3a2e",
    "where": "center",
    "spacing": "normal"
   },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
   "canopy": {
    "cover": "full",
    "color": "#6b4a32",
    "posts": "#2f5d46",
-   "style": null
+   "style": "flat"
   },
   "windscreen": {
    "kind": "metal_panel",
-   "color": "#d8ccaa",
+   "color": "#ddd5bd",
    "height": "full"
   },
   "surroundings": [
@@ -134,50 +158,59 @@
    {
     "where": "windscreen",
     "dir": null,
-    "desc": "Kathleen McCarthy 'Points of Observation' (1990): face-shaped wire-mesh sculpture set in the windscreen with a view to the street",
+    "desc": "Kathleen McCarthy 'Points of Observation': face-shaped wire-mesh sculpture set in the windscreen, with a view to the street",
     "colors": [
      "#8a8d90"
     ]
    }
   ],
-  "features": [
-   "curved"
-  ],
-  "note": "Two side platforms with a gap for an unbuilt middle track; beige windscreens, brown canopies with green frames, waist-high steel fences with lampposts at the ends; black name plates. McCarthy wire-mesh face.",
+  "features": [],
+  "bench": "metal",
+  "note": "Side platforms with a gap for an unbuilt middle track; cream panels in green frames, brown canopies, slatted metal benches, waist-high steel fences at the ends.",
   "sources": [
-   "https://subwaynut.com/bmt/104j/index.php",
    "https://en.wikipedia.org/wiki/104th_Street_station_(BMT_Jamaica_Line)"
   ],
   "unverified": [
-   "platform_width",
-   "floor",
-   "canopy.style",
-   "columns.kind",
-   "columns.where"
+   "platform_width"
   ]
  },
  "J15": {
-  "section": "W P d u P W",
+  "section": "W P d o u P W",
   "express": [],
   "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Woodhaven Blvd",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5d46",
+   "where": "center",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
   "canopy": {
    "cover": "full",
-   "color": "#2f5d46",
+   "color": "#6b4a32",
    "posts": "#2f5d46",
-   "style": null
+   "style": "flat"
   },
   "windscreen": {
    "kind": "metal_panel",
-   "color": "#d8ccaa",
+   "color": "#ddd5bd",
    "height": "full"
   },
   "surroundings": [
@@ -187,44 +220,58 @@
    {
     "where": "windscreen",
     "dir": null,
-    "desc": "Kathleen McCarthy 'Points of Observation' (1990): face-shaped wire-mesh sculpture set in the windscreen with a view to the street",
+    "desc": "Kathleen McCarthy face sculptures and laminated glass windows (2024)",
     "colors": [
      "#8a8d90"
     ]
    }
   ],
-  "features": [
-   "curved"
-  ],
-  "note": "Renovated 2023-24 with new platforms, windscreens and canopies; beige windscreens, brown canopies with green roofs, black fences at the west end. Side platforms spread apart around space for a middle track, over a wide boulevard; McCarthy face sculptures.",
+  "features": [],
+  "note": "Renovated 2023-24: cream windscreens, brown canopies with green roofs and frames, black waist-high fences at the west end; side platforms set apart around space for a middle track.",
   "sources": [
-   "https://subwaynut.com/bmt/woodhavenj/index.php",
    "https://en.wikipedia.org/wiki/Woodhaven_Boulevard_station_(BMT_Jamaica_Line)"
   ],
   "unverified": [
-   "platform_width",
-   "floor",
-   "columns",
-   "canopy.style"
+   "platform_width"
   ]
  },
  "J16": {
-  "section": "W P d u P W",
+  "section": "W P d o u P W",
   "express": [],
   "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "85 St-Forest Pkwy",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#1f3a2e",
+   "where": "center",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#3a332c",
+   "posts": "#2f5d46",
+   "style": "flat"
+  },
   "windscreen": {
-   "kind": "corrugated",
-   "color": null,
+   "kind": "metal_panel",
+   "color": "#ddd5bd",
    "height": "full"
   },
   "surroundings": [
@@ -232,258 +279,354 @@
   ],
   "art": [],
   "features": [],
-  "note": "Simple Jamaica Av el station with side platforms (room for a third track); older corrugated metal windscreens with small metal designs, near Forest Park. Under renovation from 2024 (new canopies, windscreens, art).",
+  "bench": "wood",
+  "note": "Cream panels in dark green frames with a lattice clerestory above, long wooden benches, dark canopy underside. Station renewal 2024-26.",
   "sources": [
-   "https://subwaynut.com/bmt/85_forestj/index.php",
-   "https://en.wikipedia.org/wiki/85th_Street%E2%80%93Forest_Parkway_station"
+   "https://en.wikipedia.org/wiki/85th_Street–Forest_Parkway_station"
   ],
   "unverified": [
    "platform_width",
-   "floor",
-   "columns",
-   "canopy",
-   "windscreen.color",
    "art"
   ]
  },
  "J17": {
-  "section": "W P d u P W",
+  "section": "W P d o u P W",
   "express": [],
   "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "75 St-Elderts Lane",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#1f3a2e",
+   "where": "center",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#6b4a32",
+   "posts": "#2f5d46",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#ddd5bd",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": null,
+    "desc": "Kathleen McCarthy 'Points of Observation': face-shaped wire-mesh sculpture set in the windscreen, with a view to the street",
+    "colors": [
+     "#8a8d90"
+    ]
+   }
+  ],
   "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "note": "Renovated 2023-24: cream windscreens in green frames with a lattice clerestory, brown canopies on green columns, black waist fences and lampposts at the south end.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/75th_Street–Elderts_Lane_station"
   ],
   "unverified": [
-   "section",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "platform_width"
   ]
  },
  "J19": {
-  "section": "W P d u P W",
+  "section": "W P d o u P W",
   "express": [],
   "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Cypress Hills",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#1f3a2e",
+   "where": "center",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#6b4a32",
+   "posts": "#2f5d46",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#ddd5bd",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "cemetery"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": null,
+    "desc": "Kathleen McCarthy 'Points of Observation': face-shaped wire-mesh sculpture set in the windscreen, with a view to the street",
+    "colors": [
+     "#8a8d90"
+    ]
+   }
+  ],
+  "features": [
+   "curved"
+  ],
+  "note": "Cream windscreens, green canopies with brown roofs end to end; sharp curves just west of the station, cemetery to the east.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Cypress_Hills_station"
   ],
   "unverified": [
-   "section",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "platform_width"
   ]
  },
  "J20": {
-  "section": "W P d u P W",
+  "section": "W d P u W",
   "express": [],
   "structure": "elevated",
-  "platform_width": null,
+  "platform_width": "narrow",
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Crescent St",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
+  "canopy": {
+   "cover": "end",
+   "color": "#3a3f3c",
+   "posts": "#2f5d46",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "none",
+   "color": null,
+   "height": null
+  },
+  "surroundings": [
+   "city",
+   "rowhouses"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": null,
+    "desc": "Jung Hyang Kim 'Wheel of Bloom - Soak Up the Sun': stained glass train wheels on the platform sign structures",
+    "colors": []
+   }
+  ],
+  "features": [
+   "curved"
+  ],
+  "note": "Narrow island platform; arched canopy over the east half only, the rest open with silver lampposts and teal sign panels. Sharp S-curve beside the station.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Crescent_Street_station_(BMT_Jamaica_Line)"
   ],
   "unverified": [
-   "section",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "canopy.style",
+   "canopy.color",
+   "columns"
   ]
  },
  "J21": {
-  "section": "W P d u P W",
+  "section": "W d P u W",
   "express": [],
   "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Norwood Av",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
+  "canopy": {
+   "cover": "end",
+   "color": "#7a3228",
+   "posts": "#2f5d46",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "none",
+   "color": null,
+   "height": null
+  },
+  "surroundings": [
+   "city",
+   "rowhouses"
+  ],
   "art": [],
   "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "note": "Island platform, short red canopy with green frames at the east end only; otherwise open with silver lampposts, black sign structures and beige concrete boxes.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Norwood_Avenue_station"
   ],
   "unverified": [
-   "section",
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
    "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "art"
   ]
  },
  "J22": {
-  "section": "W P d u P W",
+  "section": "W d P u W",
   "express": [],
   "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Cleveland St",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
+  "canopy": {
+   "cover": "end",
+   "color": "#b9bab3",
+   "posts": "#2f4a3c",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "none",
+   "color": null,
+   "height": null
+  },
+  "surroundings": [
+   "city",
+   "rowhouses"
+  ],
   "art": [],
   "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "note": "Island platform with a short low-gabled canopy at the west end; the rest open with silver twin-head lampposts among low houses.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Cleveland_Street_station"
   ],
   "unverified": [
-   "section",
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
    "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "canopy.color"
   ]
  },
  "J23": {
-  "section": "W P d u P W",
+  "section": "W d P u W",
   "express": [],
   "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Van Siclen Av",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
+  "canopy": {
+   "cover": "end",
+   "color": "#d8d8d2",
+   "posts": null,
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "none",
+   "color": null,
+   "height": null
+  },
+  "surroundings": [
+   "city",
+   "rowhouses"
+  ],
   "art": [],
   "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "note": "Island platform with a short, squared-off flat canopy; open remainder with silver lampposts. Barbara Ellmann's 'The View From Here' (2007), placement not stated.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Van_Siclen_Avenue_station_(BMT_Jamaica_Line)"
   ],
   "unverified": [
-   "section",
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
    "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "canopy.posts",
+   "art"
   ]
  },
  "J24": {
@@ -493,41 +636,57 @@
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Alabama Av",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
+  "canopy": {
+   "cover": "end",
+   "color": "#7a3228",
+   "posts": "#2f5d46",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "none",
+   "color": null,
+   "height": null
+  },
+  "surroundings": [
+   "city",
+   "rowhouses"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": null,
+    "desc": "Scott Redden stained glass farm scenes (farmhouse, chicken, pick-up truck) in the platform sign structures",
+    "colors": []
+   }
+  ],
   "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "note": "Island platform; red canopy on green frames at the west end, rest open with silver lampposts and teal sign panels. An unused express trackway rises above the canopy toward Broadway Junction.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Alabama_Avenue_station"
   ],
   "unverified": [
-   "section",
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "columns"
   ]
  },
  "J27": {
-  "section": "W d P u W",
+  "section": "W d P x P u W",
   "express": [],
   "structure": "elevated",
   "platform_width": null,
@@ -536,114 +695,156 @@
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#3d5f55",
+   "where": "center",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#76746e"
+  },
+  "canopy": {
+   "cover": null,
+   "color": "#b3a994",
+   "posts": "#3d5f55",
+   "style": "peaked"
+  },
   "windscreen": null,
-  "surroundings": null,
+  "surroundings": [
+   "city",
+   "yard",
+   "trees"
+  ],
   "art": [],
   "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "note": "Elevated island platforms under pitched canopies with tan undersides on dark green steel posts with curved brackets; the brick-red transfer house with a grey roof sits above the tracks, ironwork all around.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Broadway_Junction_station",
+   "https://commons.wikimedia.org/wiki/File:Bway_Junction_td_(2023-04-17)_01_-_BMT_Jamaica.jpg",
+   "https://commons.wikimedia.org/wiki/File:Broadway_Junction_station_20261003.jpg"
   ],
   "unverified": [
-   "section",
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
    "windscreen",
-   "surroundings"
+   "tablet",
+   "art"
   ]
  },
  "J28": {
-  "section": "W d P u W",
+  "section": "W P d x u P W",
   "express": [],
   "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Chauncey St",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5d46",
+   "where": "center",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#5a3426",
+   "posts": "#2f5d46",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "corrugated",
+   "color": "#d6cdb4",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
   "art": [],
   "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "bench": "wood",
+  "note": "Side platforms around three tracks; beige corrugated windscreens, brown canopy underside on green steel. Maria Dominguez 'El-Views' (2002), placement not stated.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Chauncey_Street_station"
   ],
   "unverified": [
-   "section",
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "art"
   ]
  },
  "J29": {
-  "section": "W d P u W",
+  "section": "W P d x u P W",
   "express": [],
   "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Halsey Street",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5d46",
+   "where": "center",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#7a3228",
+   "posts": "#2f5d46",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "corrugated",
+   "color": "#d6cdb4",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": null,
+    "desc": "SOL'SAX 'SOL'SCRYPT': glass mosaic panels of African-American heritage on the windscreens",
+    "colors": []
+   }
+  ],
   "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "bench": "wood",
+  "note": "Beige windscreens, green canopies and columns with red-brown roofs, high mesh fences at both ends; three tracks.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Halsey_Street_station_(BMT_Jamaica_Line)"
   ],
   "unverified": [
-   "section",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "platform_width"
   ]
  },
  "J30": {
@@ -653,37 +854,56 @@
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Gates Av",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5d46",
+   "where": "center",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#7a3228",
+   "posts": "#2f5d46",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "corrugated",
+   "color": "#d6cdb4",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": null,
+    "desc": "Chris Robinson 'Dream Train': transit-themed stained glass windows",
+    "colors": []
+   }
+  ],
   "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "note": "Beige windscreens and red canopies, both on green riveted frames; three tracks.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Gates_Avenue_station"
   ],
   "unverified": [
-   "section",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "platform_width"
   ]
  },
  "J31": {
@@ -693,41 +913,62 @@
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Kosciuszko Street",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#4a5a50",
+   "where": "center",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
+  "canopy": {
+   "cover": null,
+   "color": "#3a302a",
+   "posts": "#2f5d46",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "corrugated",
+   "color": "#d6cdb4",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": null,
+    "desc": "Ronald Calloway 'Euphorbias': floral stained glass panels set in the windscreen",
+    "colors": []
+   }
+  ],
   "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "bench": "wood",
+  "note": "Beige corrugated windscreen with small groups of floral art glass, wooden benches, dark canopy; pointed rooftop turret behind.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Kosciuszko_Street_station"
   ],
   "unverified": [
-   "section",
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "canopy.cover"
   ]
  },
  "M01": {
-  "section": "W d P u W",
+  "section": "W b P b W",
   "express": [],
   "structure": "atgrade",
   "platform_width": null,
@@ -736,75 +977,95 @@
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#a8aaac",
+   "where": "center",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#d8cfb8",
+   "posts": "#a8aaac",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "iron_fence",
+   "color": "#4a4c4c",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "trees",
+   "yard"
+  ],
   "art": [],
-  "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "features": [
+   "adjacent_railroad"
+  ],
+  "note": "Ground-level terminal: island platform, flat cream canopy on square silver columns, tall metal fence and trees beside the outer track, bumper blocks at the north end and a brick station house.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Middle_Village–Metropolitan_Avenue_station"
   ],
   "unverified": [
-   "section",
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "tablet"
   ]
  },
  "M04": {
-  "section": "W P d u P W",
+  "section": "W d P u W",
   "express": [],
   "structure": "elevated",
-  "platform_width": null,
+  "platform_width": "wide",
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Fresh Pond Road",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5d46",
+   "where": "edge",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#6b4a32",
+   "posts": "#2f5d46",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "none",
+   "color": null,
+   "height": null
+  },
+  "surroundings": [
+   "city"
+  ],
   "art": [],
   "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "note": "Unusually wide island platform; brown canopy on green latticed steel columns along both edges, black-framed sign panels.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Fresh_Pond_Road_station"
   ],
-  "unverified": [
-   "section",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings"
-  ]
+  "unverified": []
  },
  "M05": {
   "section": "W d P u W",
@@ -813,77 +1074,105 @@
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Forest Av",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#23483a",
+   "where": "both",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#2c4038",
+   "posts": "#23483a",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "none",
+   "color": null,
+   "height": null
+  },
+  "surroundings": [
+   "city",
+   "rowhouses",
+   "trees"
+  ],
   "art": [],
   "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "note": "Island platform with a dark green steel canopy, latticed green columns and black posts framing cream sign panels.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Forest_Avenue_station"
   ],
   "unverified": [
-   "section",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "platform_width"
   ]
  },
  "M06": {
-  "section": "W P d u P W",
+  "section": "W d P u W",
   "express": [],
   "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Seneca Av",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#1f3a2e",
+   "where": "both",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#55533c",
+   "posts": "#2f5d46",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "none",
+   "color": null,
+   "height": null
+  },
+  "surroundings": [
+   "city",
+   "rowhouses"
+  ],
   "art": [],
   "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "bench": "metal",
+  "note": "Island platform, steel canopy on black and green columns, cream sign panels between square black posts, a small hut on the platform.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Seneca_Avenue_station"
   ],
   "unverified": [
-   "section",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "platform_width"
   ]
  },
  "M08": {
@@ -896,154 +1185,207 @@
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#22302d",
+   "where": "both",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#77756f"
+  },
+  "canopy": {
+   "cover": null,
+   "color": "#2e302e",
+   "posts": "#22302d",
+   "style": null
+  },
   "windscreen": null,
-  "surroundings": null,
+  "surroundings": [
+   "city",
+   "rowhouses"
+  ],
   "art": [],
   "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "note": "Elevated island platform with a dark canopy on two rows of near-black steel posts with arched brackets, black iron stair railings, low brick Bushwick/Ridgewood rooftops all around (canopy photo dates from 2007).",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Myrtle–Wyckoff_Avenues_station",
+   "https://commons.wikimedia.org/wiki/File:Myrtle-Wyckoff_M-Train_platform.jpg",
+   "https://commons.wikimedia.org/wiki/File:Bushwick_Brooklyn_October_2025_028.jpg"
   ],
   "unverified": [
-   "section",
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
    "canopy",
    "windscreen",
-   "surroundings"
+   "tablet",
+   "art"
   ]
  },
  "M09": {
-  "section": "W d P u W",
+  "section": "W P d o u P W",
   "express": [],
   "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Knickerbocker Av",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#1f5c4a",
+   "where": "center",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#3d5048",
+   "posts": "#1f5c4a",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#c4c8c6",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
   "art": [],
   "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "note": "Side platforms spread apart (middle track removed); teal-green steel canopy, grey windscreens on the western half, waist-high steel fences on the eastern half.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Knickerbocker_Avenue_station"
   ],
   "unverified": [
-   "section",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "platform_width"
   ]
  },
  "M10": {
-  "section": "W d P u W",
+  "section": "W P d o u P W",
   "express": [],
   "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Central Avenue",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5d46",
+   "where": "center",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#6b4a32",
+   "posts": "#2f5d46",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#d8d4c6",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
   "art": [],
   "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "note": "Brown canopies on green frames. Manhattan-bound has cream windscreens under the whole canopy; Queens-bound has them only in the centre, black waist fences elsewhere.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Central_Avenue_station_(BMT_Myrtle_Avenue_Line)"
   ],
   "unverified": [
-   "section",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "platform_width"
   ]
  },
  "M11": {
-  "section": "W d P b P u W",
+  "section": "W d P x P u W",
   "express": [],
   "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Myrtle Av",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#23483a",
+   "where": "center",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "floor": {
+   "kind": "concrete",
+   "color": "#86685e"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#6b4a32",
+   "posts": "#2f5d46",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "corrugated",
+   "color": "#b9bcb4",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": null,
+    "desc": "Verna Hart 'Jammin' Under the El': stained glass music scenes on the platform sign structures",
+    "colors": []
+   }
+  ],
+  "features": [
+   "closed_platform"
+  ],
+  "note": "Two island platforms and three tracks; skeletal remains of the abandoned upper-level Myrtle el cross overhead. Twin-lamp black lampposts past the brown canopies.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Myrtle_Avenue_station_(BMT_Jamaica_Line)"
   ],
   "unverified": [
-   "section",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "platform_width"
   ]
  },
  "M12": {
@@ -1053,37 +1395,56 @@
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Flushing Avenue",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5d46",
+   "where": "center",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#7a3228",
+   "posts": "#2f5d46",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "corrugated",
+   "color": "#d6cdb4",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": null,
+    "desc": "Robin Holder 'Migration': stained glass windows on the windscreens",
+    "colors": []
+   }
+  ],
   "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "note": "Beige windscreens with a lattice strip on top, red canopies on green frames, three tracks.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Flushing_Avenue_station_(BMT_Jamaica_Line)"
   ],
   "unverified": [
-   "section",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "platform_width"
   ]
  },
  "M13": {
@@ -1093,37 +1454,56 @@
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Lorimer Street",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5d46",
+   "where": "center",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#7a3228",
+   "posts": "#2f5d46",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "corrugated",
+   "color": "#d6cdb4",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": null,
+    "desc": "Annette Davidek 'Roundlet Series': 16 floral-and-vine stained glass panels, 36 inches square, on the windscreens",
+    "colors": []
+   }
+  ],
   "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "note": "Beige windscreens (some mesh sections showing the street), red canopies on green frames, three tracks.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Lorimer_Street_station_(BMT_Jamaica_Line)"
   ],
   "unverified": [
-   "section",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "platform_width"
   ]
  },
  "M14": {
@@ -1133,92 +1513,160 @@
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Hewes Street",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5d46",
+   "where": "center",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#7a3228",
+   "posts": "#2f5d46",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "corrugated",
+   "color": "#d6cdb4",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
   "art": [],
   "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "bench": "wood",
+  "note": "Very high el: beige windscreens, green frames with red roofs end to end, wooden benches. Mara Held 'El in 16 Notes' art glass, placement not stated.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Hewes_Street_station"
   ],
   "unverified": [
-   "section",
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "art"
   ]
  },
  "M16": {
-  "section": "W P d u P W",
+  "section": "W P d x u P W",
   "express": [],
   "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Marcy Av",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5d46",
+   "where": "center",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7a75"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#7a3228",
+   "posts": "#2f5d46",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "corrugated",
+   "color": "#d6cdb4",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": null,
+    "desc": "Ellsworth Ausby 'Space Odyssey': stained glass triptychs of space travel on the windscreens",
+    "colors": []
+   }
+  ],
   "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "note": "Beige windscreens and red canopies on green frames, waist-high black fences at the southeast end; platform-level station houses with red peaked roofs. Middle track dead-ends.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Marcy_Avenue_station"
   ],
   "unverified": [
-   "section",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "platform_width"
   ]
  },
  "M18": {
-  "section": "W P d u P W",
+  "section": "W P d u P u o W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#e9e8e1",
+   "rough": false
+  },
+  "band": {
+   "color": "#b39a4a",
+   "border": "#5e2b30",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#5e2b36",
+   "border": "#4a6478",
+   "fg": "#e8e4d4",
+   "text": "ESSEX",
+   "font": "serif"
+  },
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "square mosaic letter E set in the Greek-key band",
+   "text": "E",
+   "colors": [
+    "#5e2b30",
+    "#ece8da",
+    "#2f4a50"
+   ]
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#7a2c2a",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#bdb9a4"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#b58a75"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -1226,214 +1674,316 @@
   "features": [
    "trolley_terminal"
   ],
-  "note": "Essex St Nassau-line level with the old trolley terminal beside it (per the research brief). Not otherwise researched: web-fetch budget ran out.",
+  "note": "White subway tile with a maroon-and-gold Greek-key mosaic band, \"E\" squares and framed ESSEX tablets (also vertical ones by stairs); maroon riveted columns; salmon floor tile with grey stripes. Beyond the far Brooklyn-bound track: red-orange columns on a low wall with red-and-white diagonal stripes, then the huge dim abandoned trolley terminal - rows of rusty steel columns, bare glowing lamps, graffiti on the back wall, bare dirt-and-puddle floor, low beamed roof.",
   "sources": [
-   "/home/user/research/BRIEF.md (trolley terminal only)",
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Delancey_Street/Essex_Street_station",
+   "https://commons.wikimedia.org/wiki/File:Essex_Street_BMT_9198.JPG",
+   "https://commons.wikimedia.org/wiki/File:Essex_Street_BMT_9192.JPG",
+   "https://commons.wikimedia.org/wiki/File:Delancey–Essex_Streets_td_(2025-09-22)_01_-_BMT.jpg",
+   "https://commons.wikimedia.org/wiki/File:Essex_Street_BMT_9195.JPG",
+   "https://commons.wikimedia.org/wiki/File:Essex_Street_Abandoned_Trolley_Terminal_vc.jpg",
+   "https://commons.wikimedia.org/wiki/File:LowLine_Existing.png"
   ],
   "unverified": [
-   "section",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "ceiling"
+   "platform_width"
   ]
  },
  "M19": {
-  "section": "W X | d P u W",
+  "section": "W d P u | X x W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#dcd8cc",
+   "rough": false
+  },
+  "band": {
+   "color": "#7d6a55",
+   "border": null,
+   "rows": null,
+   "style": "mosaic"
+  },
   "tablet": null,
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "raised letter B tile",
+   "text": "B",
+   "colors": []
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#86262e",
+   "where": "both",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#3a3632"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#5a554f"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "features": [
+   "platform_barriers",
+   "escalators_on_platform",
+   "closed_platform",
+   "high_ceiling"
+  ],
+  "note": "Grimy, dim island platform: dark red riveted I-beams along both edges (some with yellow bases), stained white tile walls, dark ceiling, escalator at the east end.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Bowery_station"
   ],
   "unverified": [
-   "section",
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "ceiling"
+   "tablet"
   ]
  },
  "M20": {
-  "section": "W d P u | X W",
+  "section": "W d P u | X x W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#e8e6de",
+   "rough": false
+  },
+  "band": {
+   "color": "#4e6652",
+   "border": "#6b5836",
+   "rows": 2,
+   "style": "mosaic"
+  },
   "tablet": null,
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "letter C panel in the green mosaic frieze, Greek-key strip above",
+   "text": "C",
+   "colors": [
+    "#4e6652",
+    "#d8d0a8"
+   ]
+  },
+  "columns": {
+   "kind": "tiled",
+   "color": "#e8e6de",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#cfc9b4"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#a9a296"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "features": [
+   "closed_platform",
+   "platform_barriers"
+  ],
+  "note": "Island platform with white-tiled square columns topped by Greek-key mosaic; white tile walls with a black dado and a dark green frieze with Greek key and \"C\" panels; red-and-white diagonal warning stripes on the dividing wall to the abandoned side.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Canal_Street_station_(New_York_City_Subway)",
+   "https://commons.wikimedia.org/wiki/File:Canal_Street_-_Nassau_Line_Platform.jpg",
+   "https://commons.wikimedia.org/wiki/File:Canal_St_Nassau_panorama_vc.jpg",
+   "https://commons.wikimedia.org/wiki/File:Canal_Street_J_5238.JPG"
   ],
   "unverified": [
-   "section",
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "ceiling"
+   "tablet"
   ]
  },
  "M21": {
-  "section": "W X d P u | X W",
+  "section": "W d P x X x P u X W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#d8d0b2",
+   "rough": false
+  },
+  "band": {
+   "color": "#efe6c8",
+   "border": null,
+   "rows": null,
+   "style": "solid"
+  },
   "tablet": null,
-  "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "caption": {
+   "text": "CHAMBERS ST",
+   "style": "other"
+  },
+  "plaque": {
+   "desc": "T-shaped ceramic plaque of the Brooklyn Bridge on the disused east side platform pilasters",
+   "text": null,
+   "colors": []
+  },
+  "columns": {
+   "kind": "tiled",
+   "color": "#dbd9d0",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#4a3a30"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#65625e"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "features": [
+   "closed_platform",
+   "high_ceiling"
+  ],
+  "note": "Cavernous and badly deteriorated: rows of tall white-tiled square columns, peeling dark brown beamed ceiling, stained grey floors, several dead platforms visible across the tracks, pale cream tile track walls lettered CHAMBERS ST.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Brooklyn_Bridge–City_Hall/Chambers_Street_station",
+   "https://commons.wikimedia.org/wiki/File:Chambers_St_BMT_td_(2022-03-28)_03.jpg",
+   "https://commons.wikimedia.org/wiki/File:Chambers_Street_BMT_019.JPG",
+   "https://commons.wikimedia.org/wiki/File:Chambers_Street_BMT_panoramic.jpg"
   ],
   "unverified": [
-   "section",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "ceiling"
+   "platform_width"
   ]
  },
  "M22": {
-  "section": "W P d u P W",
+  "section": "W P b W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "platform_width": "narrow",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e8e0",
+   "rough": false
+  },
+  "band": {
+   "color": "#a39466",
+   "border": "#4a4434",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#4a4c48",
+   "border": "#a39466",
+   "fg": "#e8e4d4",
+   "text": "FULTON ST"
+  },
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "letter F mosaic below a Greek-key band",
+   "text": "F",
+   "colors": []
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#77251f",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#c9c2ac"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#6f6b66"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
-  "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+  "features": [
+   "lower_level",
+   "platform_barriers",
+   "under_street"
   ],
-  "unverified": [
-   "section",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "ceiling"
-  ]
+  "note": "Narrow curving stacked platform: white tile walls split into panels by thin black lines, black dado, tan Greek-key mosaic band, small FULTON ST tablets, maroon I-beams near the edge, dark ductwork over the track.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fulton_Street_station_(New_York_City_Subway)",
+   "https://commons.wikimedia.org/wiki/File:Fulton_Street_Northbound_BMT_Nassau_Street_Line_Platform,_December_2024.jpg",
+   "https://commons.wikimedia.org/wiki/File:Fulton_Street_BMT_Nassau_Street_Line_Mosaics.jpg"
+  ],
+  "unverified": []
  },
  "M23": {
   "section": "W P d u P W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "wall": {
+   "tile": null,
+   "color": "#e9e3d2",
+   "rough": false
+  },
+  "band": {
+   "color": "#c4a24e",
+   "border": "#742a30",
+   "rows": 2,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#56777c",
+   "border": "#c4a24e",
+   "fg": "#ffffff",
+   "text": "BROAD ST"
+  },
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "letter B tablet in the gold frieze",
+   "text": "B",
+   "colors": [
+    "#56777c",
+    "#ffffff",
+    "#c4a24e"
+   ]
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#7a2c2c",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": "#ece5cf"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#bda987"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "Not researched: web-fetch budget ran out. Layout is a placeholder to verify; no visual details.",
+  "features": [
+   "platform_barriers"
+  ],
+  "note": "Warm cream station: gold and maroon mosaic frieze with BROAD ST tablets, dark red columns near the platform edges, tan tiled floor.",
   "sources": [
-   "none: not researched (web-fetch budget exhausted); section and structure are from background knowledge"
+   "https://en.wikipedia.org/wiki/Broad_Street_station_(BMT_Nassau_Street_Line)"
   ],
   "unverified": [
-   "section",
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "floor",
-   "art",
-   "features",
-   "ceiling"
+   "art"
   ]
  }
 }

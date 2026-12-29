@@ -1,36 +1,53 @@
 {
  "Q01": {
-  "section": "W P d u P W",
+  "section": "W P d c u P W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e6e5dc",
+   "rough": false
+  },
+  "band": {
+   "color": "#4f7d6c",
+   "border": "#2e3f6e",
+   "style": "mosaic"
+  },
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null,
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#bdbbb2"
+  },
+  "floor": {
+   "kind": "terrazzo",
+   "color": "#8e8b85"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Deep two-track side-platform level under the local station, re-tiled in 2001 with an all-modern trim line.",
+  "note": "Side platforms with white square tile over a deep teal-green tile dado, a blue-green-yellow mosaic trim band, concrete beamed ceiling, speckled grey floor and a row of dark steel columns between the two tracks.",
   "sources": [
    "https://en.wikipedia.org/wiki/Canal_Street_station_(New_York_City_Subway)",
    "https://subwaynut.com/ct/canal_nq/index.php",
-   "https://www.nycsubway.org/wiki/BMT_Broadway_Line"
+   "https://www.nycsubway.org/wiki/BMT_Broadway_Line",
+   "https://commons.wikimedia.org/wiki/File:BMT_Broadway_Bridge_Canal_Street_Southbound_Platform.jpg",
+   "https://commons.wikimedia.org/wiki/File:Canal_Street_Northbound_BMT_Broadway_Line_Express_Platform,_December_2024.jpg"
   ],
   "unverified": [
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "columns",
-   "ceiling",
-   "floor"
+   "tablet"
   ]
  },
  "Q03": {
@@ -62,9 +79,12 @@
   },
   "ceiling": {
    "kind": "mezzanine",
-   "color": null
+   "color": "#55565a"
   },
-  "floor": null,
+  "floor": {
+   "kind": "tile",
+   "color": "#b4b2ae"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -73,80 +93,102 @@
    "high_ceiling",
    "deep_tube"
   ],
-  "note": "Wide, column-free deep island platform under a full-length mezzanine; grey track-wall panels with black lines and small black 72s. Vik Muniz portraits are in mezzanine and exits, not on the platform.",
+  "note": "Wide, column-free deep island platform under a full-length mezzanine; grey track-wall panels with black lines and small black 72s. Vik Muniz portraits are in mezzanine and exits, not on the platform. Speckled light-grey floor tile, yellow edge strips.",
   "sources": [
    "https://subwaynut.com/second_ave_subway/72_street/index.php",
    "https://en.wikipedia.org/wiki/72nd_Street_station_(Second_Avenue_Subway)"
   ],
-  "unverified": [
-   "floor"
-  ]
+  "unverified": []
  },
  "Q04": {
   "section": "W d P u W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
-  "wall": null,
+  "platform_width": "wide",
+  "wall": {
+   "tile": "large_panel",
+   "color": "#a9abad",
+   "rough": false
+  },
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null
+  },
+  "ceiling": {
+   "kind": "highvault",
+   "color": "#d5d3cd"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#b4b2ae"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [
-   "deep_tube"
+   "deep_tube",
+   "high_ceiling"
   ],
-  "note": "Deep modern island platform (Second Avenue design). Chuck Close portraits are in mezzanines and near exits; 'Excelsior' is lettered on a beam above the stairs.",
+  "note": "Deep modern island platform under a tall coffered white vault with long light strips; grey ribbed wall panels, no columns, an EXCELSIOR beam over the stairs.",
   "sources": [
    "https://en.wikipedia.org/wiki/86th_Street_station_(Second_Avenue_Subway)"
   ],
-  "unverified": [
-   "wall",
-   "columns",
-   "ceiling",
-   "floor"
-  ]
+  "unverified": []
  },
  "Q05": {
   "section": "W d P u W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
-  "wall": null,
+  "platform_width": "wide",
+  "wall": {
+   "tile": "large_panel",
+   "color": "#a9abad",
+   "rough": false
+  },
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null
+  },
+  "ceiling": {
+   "kind": "highvault",
+   "color": "#d5d3cd"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#b4b2ae"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "Island platform, more open than most underground stations. Sarah Sze's blue-and-white porcelain panels are in the station, but the source does not say whether they face the platform.",
+  "features": [
+   "high_ceiling",
+   "escalators_on_platform"
+  ],
+  "note": "Column-free island platform with grey wall panels striped by thin black lines, high vaulted ceiling, escalator and stair in the middle.",
   "sources": [
    "https://en.wikipedia.org/wiki/96th_Street_station_(Second_Avenue_Subway)"
   ],
-  "unverified": [
-   "wall",
-   "columns",
-   "ceiling",
-   "floor"
-  ]
+  "unverified": []
  },
  "R01": {
   "section": "W b P b W",
   "express": [],
   "structure": "elevated",
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": null,
   "band": null,
   "tablet": null,
@@ -154,7 +196,10 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#9c988f"
+  },
   "canopy": {
    "cover": "end",
    "color": null,
@@ -166,7 +211,9 @@
    "color": "#e6ddc0",
    "height": null
   },
-  "surroundings": null,
+  "surroundings": [
+   "city"
+  ],
   "art": [
    {
     "where": "windscreen",
@@ -175,23 +222,21 @@
    }
   ],
   "features": [],
-  "note": "Elevated two-track island terminal partly under the Hell Gate Bridge viaduct, with new green and cream windscreens (2018-19).",
+  "note": "Elevated two-track island terminal partly under the Hell Gate Bridge viaduct, with new green and cream windscreens (2018-19). Dark twin-lamp posts on the uncanopied stretch; the cream arched railroad viaduct crosses overhead.",
   "sources": [
    "https://subwaynut.com/bmt/ditmarsn/index.php",
-   "https://www.nycsubway.org/wiki/BMT_Astoria_Line"
+   "https://www.nycsubway.org/wiki/BMT_Astoria_Line",
+   "https://en.wikipedia.org/wiki/Astoria–Ditmars_Boulevard_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "surroundings"
+   "columns"
   ]
  },
  "R03": {
   "section": "W d P x P u W",
   "express": [],
   "structure": "elevated",
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": null,
   "band": null,
   "tablet": null,
@@ -199,21 +244,25 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#9c978c"
+  },
   "canopy": {
    "cover": "center",
-   "color": null,
-   "posts": null,
-   "style": null
+   "color": "#8b8d8c",
+   "posts": "#2f4640",
+   "style": "flat"
   },
   "windscreen": {
-   "kind": null,
-   "color": "#1d1d1d",
-   "height": null
+   "kind": "metal_panel",
+   "color": "#d8d6d0",
+   "height": "full"
   },
   "surroundings": [
    "city",
-   "highway"
+   "highway",
+   "trees"
   ],
   "art": [
    {
@@ -223,42 +272,52 @@
    }
   ],
   "features": [],
-  "note": "Two elevated island platforms with three tracks, canopied mid-platform, beside the Triborough Bridge approach and Grand Central Parkway; rebuilt 2019 with glass art.",
+  "note": "Two elevated island platforms with three tracks, canopied mid-platform, beside the Triborough Bridge approach and Grand Central Parkway; rebuilt 2019 with glass art. Black-framed waist-to-head pale screens carry the name signs; dark twin-lamp posts.",
   "sources": [
    "https://subwaynut.com/bmt/astorian/index.php",
-   "https://www.nycsubway.org/wiki/BMT_Astoria_Line"
+   "https://www.nycsubway.org/wiki/BMT_Astoria_Line",
+   "https://en.wikipedia.org/wiki/Astoria_Boulevard_station"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor"
+   "columns"
   ]
  },
  "R04": {
   "section": "W P d x u P W",
   "express": [],
   "structure": "elevated",
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": null,
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#26282a",
+   "where": "center",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#a59e90"
+  },
   "canopy": {
    "cover": "center",
-   "color": null,
-   "posts": null,
-   "style": null
+   "color": "#4a4440",
+   "posts": "#26282a",
+   "style": "flat"
   },
   "windscreen": {
-   "kind": "glass",
-   "color": "#1d1d1d",
+   "kind": "mesh",
+   "color": "#4a4d50",
    "height": "full"
   },
-  "surroundings": null,
+  "surroundings": [
+   "city",
+   "highrise"
+  ],
   "art": [
    {
     "where": "windscreen",
@@ -267,43 +326,49 @@
    }
   ],
   "features": [],
-  "note": "Renovated 2018: old cream corrugated walls gone; black panels mixed with full-height glass under the mid-platform canopies, mesh toward the ends.",
+  "note": "Renovated 2018: old cream corrugated walls gone; black panels mixed with full-height glass under the mid-platform canopies, mesh toward the ends. In photos: dark flat canopies, grey-black mesh screens, three tracks.",
   "sources": [
    "https://subwaynut.com/bmt/30n/index.php",
-   "https://www.nycsubway.org/wiki/BMT_Astoria_Line"
+   "https://www.nycsubway.org/wiki/BMT_Astoria_Line",
+   "https://en.wikipedia.org/wiki/30th_Avenue_station"
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "surroundings"
-  ]
+  "unverified": []
  },
  "R05": {
   "section": "W P d x u P W",
   "express": [],
   "structure": "elevated",
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": null,
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#26282a",
+   "where": "center",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#a59e90"
+  },
   "canopy": {
    "cover": "center",
-   "color": null,
-   "posts": null,
-   "style": null
+   "color": "#4a4440",
+   "posts": "#26282a",
+   "style": "flat"
   },
   "windscreen": {
-   "kind": "glass",
-   "color": "#1d1d1d",
+   "kind": "mesh",
+   "color": "#4a4d50",
    "height": "full"
   },
-  "surroundings": null,
+  "surroundings": [
+   "city"
+  ],
   "art": [
    {
     "where": "windscreen",
@@ -312,43 +377,50 @@
    }
   ],
   "features": [],
-  "note": "Renovated 2018-19 with largely glass windscreens and black panels; Manhattan-bound platform fully screened, Astoria-bound canopied only mid-platform with mesh ends.",
+  "note": "Renovated 2018-19 with largely glass windscreens and black panels; Manhattan-bound platform fully screened, Astoria-bound canopied only mid-platform with mesh ends. In photos: dark flat canopies, grey-black mesh screens, three tracks.",
   "sources": [
    "https://subwaynut.com/bmt/broadwayn/index.php",
-   "https://www.nycsubway.org/wiki/BMT_Astoria_Line"
+   "https://www.nycsubway.org/wiki/BMT_Astoria_Line",
+   "https://en.wikipedia.org/wiki/Broadway_station_(BMT_Astoria_Line)"
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "surroundings"
-  ]
+  "unverified": []
  },
  "R06": {
   "section": "W P d x u P W",
   "express": [],
   "structure": "elevated",
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": null,
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#26282a",
+   "where": "center",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#a59e90"
+  },
   "canopy": {
    "cover": "center",
-   "color": null,
-   "posts": null,
-   "style": null
+   "color": "#4a4440",
+   "posts": "#26282a",
+   "style": "flat"
   },
   "windscreen": {
-   "kind": "glass",
-   "color": "#1d1d1d",
+   "kind": "mesh",
+   "color": "#4a4d50",
    "height": "full"
   },
-  "surroundings": null,
+  "surroundings": [
+   "city",
+   "highrise"
+  ],
   "art": [
    {
     "where": "windscreen",
@@ -357,45 +429,44 @@
    }
   ],
   "features": [],
-  "note": "Renovated 2018: black panels and full-height glass under mid-platform canopies, mesh screens toward the ends.",
+  "note": "Renovated 2018: black panels and full-height glass under mid-platform canopies, mesh screens toward the ends. In photos: dark flat canopies, grey-black mesh screens, three tracks.",
   "sources": [
    "https://subwaynut.com/bmt/36n/index.php",
-   "https://www.nycsubway.org/wiki/BMT_Astoria_Line"
+   "https://www.nycsubway.org/wiki/BMT_Astoria_Line",
+   "https://en.wikipedia.org/wiki/36th_Avenue_station"
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "surroundings"
-  ]
+  "unverified": []
  },
  "R08": {
   "section": "W P d x u P W",
   "express": [],
   "structure": "elevated",
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": null,
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
   "columns": {
-   "kind": null,
-   "color": "#8a8d8f",
-   "where": null,
-   "spacing": null
+   "kind": "ibeam",
+   "color": "#2f5a45",
+   "where": "center",
+   "spacing": "normal"
   },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8f8a82"
+  },
   "canopy": {
    "cover": "center",
-   "color": null,
-   "posts": null,
-   "style": null
+   "color": "#7a342c",
+   "posts": "#2f5a45",
+   "style": "flat"
   },
   "windscreen": {
-   "kind": "glass",
-   "color": "#1d1d1d",
+   "kind": "mesh",
+   "color": "#6c6f72",
    "height": "full"
   },
   "surroundings": [
@@ -410,38 +481,49 @@
    }
   ],
   "features": [],
-  "note": "Canopied for about half the platform length in the middle, mesh walls beyond; grey columns, views onto Sunnyside Yard.",
+  "note": "Full-length grey screens, red canopies on green columns over the middle only, views toward Sunnyside Yard.",
   "sources": [
    "https://subwaynut.com/bmt/39n/index.php",
-   "https://www.nycsubway.org/wiki/BMT_Astoria_Line"
+   "https://www.nycsubway.org/wiki/BMT_Astoria_Line",
+   "https://en.wikipedia.org/wiki/39th_Avenue_station_(BMT_Astoria_Line)"
   ],
-  "unverified": [
-   "platform_width",
-   "floor"
-  ]
+  "unverified": []
  },
  "R09": {
   "section": "W u P x W",
   "express": [],
   "structure": "elevated",
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": null,
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#9a9878",
+   "where": "center",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8e8c88"
+  },
   "canopy": {
    "cover": "full",
-   "color": null,
-   "posts": null,
-   "style": null
+   "color": "#6c685e",
+   "posts": "#9a9878",
+   "style": "gullwing"
   },
-  "windscreen": null,
+  "windscreen": {
+   "kind": "iron_fence",
+   "color": "#d8d8d4",
+   "height": "waist"
+  },
   "surroundings": [
-   "city"
+   "city",
+   "highrise"
   ],
   "art": [],
   "features": [
@@ -450,14 +532,10 @@
   "note": "Double-deck elevated station: this is the upper level (N/W to Astoria on the left, 7 across the same island), canopied almost its full length. Manhattan-bound N/W board on the level below in the same arrangement.",
   "sources": [
    "https://subwaynut.com/ct/queensboron/index.php",
-   "https://www.nycsubway.org/wiki/BMT_Astoria_Line"
+   "https://www.nycsubway.org/wiki/BMT_Astoria_Line",
+   "https://en.wikipedia.org/wiki/Queensboro_Plaza_station"
   ],
-  "unverified": [
-   "platform_width",
-   "windscreen",
-   "floor",
-   "columns"
-  ]
+  "unverified": []
  },
  "R11": {
   "section": "W d P u W",
@@ -477,9 +555,9 @@
   },
   "tablet": {
    "style": "mosaic",
-   "bg": null,
-   "border": null,
-   "fg": null,
+   "bg": "#5d6b50",
+   "border": "#7a5232",
+   "fg": "#e8e2cc",
    "text": "LEXINGTON AVE"
   },
   "caption": null,
@@ -490,9 +568,21 @@
     "#b03028"
    ]
   },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f6b48",
+   "where": "edge",
+   "spacing": "normal",
+   "between": false
+  },
+  "ceiling": {
+   "kind": "vault",
+   "color": "#d6ccae"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#97948d"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -500,47 +590,63 @@
   "features": [
    "high_ceiling"
   ],
-  "note": "Narrow island platform with a high ceiling; white modular wall panels with red border and red 'Lex' marks, brown trim with green border and 'Lexington Ave' tablets.",
+  "note": "Narrow island platform under a cream arched ceiling with green riveted columns along both edges; white wall panels with red-and-white chevrons below and brown-bordered LEXINGTON AVE mosaics.",
   "sources": [
    "https://subwaynut.com/ct/lexingtonn/index.php",
    "https://www.nycsubway.org/wiki/BMT_Broadway_Line",
    "https://en.wikipedia.org/wiki/Lexington_Avenue/59th_Street_station"
   ],
-  "unverified": [
-   "columns",
-   "floor",
-   "ceiling"
-  ]
+  "unverified": []
  },
  "R13": {
-  "section": "W P d u P W",
+  "section": "W P d c u P W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": {
-   "tile": null,
-   "color": "#ece9e0",
+   "tile": "white_square",
+   "color": "#eeebe2",
    "rough": false
   },
-  "band": null,
+  "band": {
+   "color": "#7a8456",
+   "border": "#c89a3c",
+   "rows": null,
+   "style": "mosaic"
+  },
   "tablet": {
    "style": "mosaic",
-   "bg": null,
-   "border": null,
-   "fg": null,
-   "text": "FIFTH AVE"
+   "bg": "#46566a",
+   "border": "#b8893a",
+   "fg": "#e8e2cc",
+   "text": "FIFTH AVE",
+   "font": "serif"
   },
   "caption": null,
   "plaque": {
-   "desc": "mosaic '5' numeral above an orange tile strip",
+   "desc": "white mosaic '5' on blue, set in the trim above ochre vertical tile strips",
    "text": "5",
    "colors": [
-    "#d9772b"
+    "#2b4f9e",
+    "#ffffff",
+    "#c89a3c"
    ]
   },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#bf9a34",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#c4bfae"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#a9a69c"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -552,28 +658,27 @@
    }
   ],
   "features": [],
-  "note": "Plain white tiled walls with restored mosaic bands, '5' icons and 'Fifth Ave' tablets, with orange tile verticals under the numerals.",
+  "note": "Side platforms with mustard-yellow columns, white square tile over a dark brown brick-like wainscot, gold-green trim with blue 5s and FIFTH AVE tablets.",
   "sources": [
    "https://www.nycsubway.org/wiki/BMT_Broadway_Line",
-   "https://en.wikipedia.org/wiki/Fifth_Avenue%E2%80%9359th_Street_station"
+   "https://en.wikipedia.org/wiki/Fifth_Avenue%E2%80%9359th_Street_station",
+   "https://en.wikipedia.org/wiki/Fifth_Avenue–59th_Street_station"
   ],
-  "unverified": [
-   "platform_width",
-   "band",
-   "columns",
-   "ceiling",
-   "floor"
-  ]
+  "unverified": []
  },
  "R14": {
-  "section": "W d P D U P u W",
+  "section": "W d P D c U P u W",
   "express": [
    "N",
    "Q"
   ],
   "structure": "underground",
-  "platform_width": null,
-  "wall": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#ecebe4",
+   "rough": false
+  },
   "band": null,
   "tablet": null,
   "caption": null,
@@ -583,30 +688,41 @@
    "colors": []
   },
   "columns": {
-   "kind": null,
+   "kind": "ibeam",
    "color": "#e8e4d6",
-   "where": null,
-   "spacing": null
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#b8b4a8"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#8f8d88"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
-  "art": [],
+  "art": [
+   {
+    "where": "platform_wall",
+    "dir": null,
+    "desc": "'Carnegie Hall Montage': colour portraits of performers and names on the white tiles",
+    "colors": []
+   }
+  ],
   "features": [],
   "note": "Two island platforms, four tracks; off-white columns and a faint trim line with little 57s on the outer walls.",
   "sources": [
    "https://subwaynut.com/bmt/57n/index.php",
-   "https://www.nycsubway.org/wiki/BMT_Broadway_Line"
+   "https://www.nycsubway.org/wiki/BMT_Broadway_Line",
+   "https://en.wikipedia.org/wiki/57th_Street–Seventh_Avenue_station"
   ],
   "unverified": [
-   "platform_width",
-   "wall",
    "band",
-   "tablet",
-   "ceiling",
-   "floor"
+   "tablet"
   ]
  },
  "R15": {
@@ -623,8 +739,16 @@
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": "#d0cdc4"
+  },
   "floor": {
    "kind": "terrazzo",
    "color": null
@@ -639,23 +763,27 @@
    "https://www.nycsubway.org/wiki/BMT_Broadway_Line",
    "https://en.wikipedia.org/wiki/49th_Street_station_(BMT_Broadway_Line)"
   ],
-  "unverified": [
-   "columns",
-   "ceiling",
-   "band",
-   "tablet"
-  ]
+  "unverified": []
  },
  "R16": {
-  "section": "W d P D U P u W",
+  "section": "W d P D c U P u W",
   "express": [
    "N",
    "Q"
   ],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#eae8e0",
+   "rough": false
+  },
+  "band": {
+   "color": "#c89a3c",
+   "border": "#3b6e8a",
+   "rows": null,
+   "style": "mosaic"
+  },
   "tablet": null,
   "caption": null,
   "plaque": {
@@ -670,8 +798,14 @@
    "spacing": null,
    "upper_color": "#e9e0c4"
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "jackarch",
+   "color": "#c9c4b4"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#5d5b55"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -679,18 +813,16 @@
   "features": [
    "high_ceiling"
   ],
-  "note": "High-ceilinged island platforms with columns painted teal up to the name signs and cream above; '42' monograms along the trim line.",
+  "note": "High-ceilinged island platforms with columns painted teal up to the name signs and cream above; '42' monograms along the trim line. White square tile trackside panels split by exposed steel, multicolour geometric frieze on top.",
   "sources": [
    "https://subwaynut.com/ct/times_sq_nqr/index.php",
-   "https://www.nycsubway.org/wiki/BMT_Broadway_Line"
+   "https://www.nycsubway.org/wiki/BMT_Broadway_Line",
+   "https://en.wikipedia.org/wiki/Times_Square–42nd_Street_station",
+   "https://commons.wikimedia.org/wiki/File:Times_Sq-42nd_St_td_37_-_BMT_Broadway.jpg"
   ],
   "unverified": [
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "floor",
-   "ceiling"
+   "tablet"
   ]
  },
  "R17": {
@@ -702,7 +834,7 @@
   "structure": "underground",
   "platform_width": null,
   "wall": {
-   "tile": null,
+   "tile": "white_square",
    "color": "#d3d3ce",
    "rough": false
   },
@@ -724,38 +856,50 @@
   },
   "columns": {
    "kind": "ibeam",
-   "color": "#e0701e",
-   "where": null,
-   "spacing": null
+   "color": "#7d2f28",
+   "where": "edge",
+   "spacing": "normal"
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#c9c6b8"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#9b7a72"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Orange columns; restored gold trim with orange borders and white-on-blue '34's, off-grey wall below with single black '34' tiles.",
+  "note": "Island platforms with dark brick-red riveted I-beams, pinkish tiled floor, white beamed ceiling; white tile track walls with red-and-white striped band over a dark base; gold trim with orange borders and \"34\"s.",
   "sources": [
    "https://subwaynut.com/ct/34_nqr/index.php",
-   "https://www.nycsubway.org/wiki/BMT_Broadway_Line"
+   "https://www.nycsubway.org/wiki/BMT_Broadway_Line",
+   "https://en.wikipedia.org/wiki/34th_Street–Herald_Square_station",
+   "https://commons.wikimedia.org/wiki/File:34th_Street_-_Herald_Square_Northbound_BMT_Broadway_Line_Platform,_December_2024.jpg",
+   "https://commons.wikimedia.org/wiki/File:34th_Street_-_Herald_Square_Southbound_BMT_Broadway_Line_Platform,_December_2024.jpg"
   ],
   "unverified": [
    "platform_width",
-   "tablet",
-   "ceiling",
-   "floor"
-  ]
+   "tablet"
+  ],
+  "bench": "wood"
  },
  "R18": {
-  "section": "W P d D U u P W",
+  "section": "W P d c D c U c u P W",
   "express": [],
   "structure": "underground",
   "platform_width": "narrow",
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ecebe3",
+   "rough": false
+  },
   "band": {
-   "color": "#c99a2e",
-   "border": "#2b4f9e",
+   "color": "#a99052",
+   "border": "#4f6e55",
    "rows": null,
    "style": "mosaic"
   },
@@ -776,13 +920,20 @@
    ]
   },
   "columns": {
-   "kind": null,
-   "color": "#2b55a8",
-   "where": "center",
-   "spacing": null
+   "kind": "ibeam",
+   "color": "#2a3550",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "flat",
+   "color": "#d6d2c2"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#97948c"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -794,29 +945,35 @@
    }
   ],
   "features": [],
-  "note": "Narrow-ended side platforms with blue columns in the wider middle; gold trim with blue and green border, '28' white on green, blue name tablets.",
+  "note": "Side platforms with dark blue-grey columns, white square tile with a low green stripe, gold-and-green mosaic trim with 28s and blue 28TH STREET tablets.",
   "sources": [
    "https://subwaynut.com/bmt/28n/index.php",
-   "https://www.nycsubway.org/wiki/BMT_Broadway_Line"
+   "https://www.nycsubway.org/wiki/BMT_Broadway_Line",
+   "https://en.wikipedia.org/wiki/28th_Street_station_(BMT_Broadway_Line)"
   ],
-  "unverified": [
-   "wall",
-   "ceiling",
-   "floor"
-  ]
+  "unverified": []
  },
  "R19": {
   "section": "W P d D U u P W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
-  "wall": null,
-  "band": null,
+  "platform_width": "narrow",
+  "wall": {
+   "tile": "white_square",
+   "color": "#ecebe3",
+   "rough": false
+  },
+  "band": {
+   "color": "#6f7446",
+   "border": "#c89a3c",
+   "rows": null,
+   "style": "mosaic"
+  },
   "tablet": {
    "style": "mosaic",
-   "bg": null,
-   "border": null,
-   "fg": null,
+   "bg": "#232f5a",
+   "border": "#7a7a3a",
+   "fg": "#e6dfc8",
    "text": "23RD STREET",
    "font": "serif"
   },
@@ -826,9 +983,20 @@
    "text": "23",
    "colors": []
   },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#1f3a5f",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": "#cfc8b2"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#8d8478"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -840,50 +1008,50 @@
    }
   ],
   "features": [],
-  "note": "Restored original tile band with '23' tablets and serif '23RD STREET' mosaics; the walls are dotted with mosaics of famous Flatiron-era hats.",
+  "note": "Dark blue columns, white square tile with a low brown stripe, olive-gold trim with 23s, navy 23RD STREET tablets, hat mosaics; floor tile with red-brown borders.",
   "sources": [
    "https://en.wikipedia.org/wiki/23rd_Street_station_(BMT_Broadway_Line)",
    "https://www.nycsubway.org/wiki/BMT_Broadway_Line"
   ],
-  "unverified": [
-   "platform_width",
-   "wall",
-   "band",
-   "columns",
-   "ceiling",
-   "floor"
-  ]
+  "unverified": []
  },
  "R20": {
-  "section": "W d P D U P u W",
+  "section": "W d P D c U P u W",
   "express": [
    "N",
    "Q"
   ],
   "structure": "underground",
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": {
    "tile": "white_square",
    "color": "#ecebe4",
    "rough": false
   },
   "band": {
-   "color": "#3b7d4f",
-   "border": null,
+   "color": "#c8a040",
+   "border": "#3b7d4f",
    "rows": null,
-   "style": "solid"
+   "style": "mosaic"
   },
   "tablet": null,
   "caption": null,
   "plaque": null,
   "columns": {
    "kind": "ibeam",
-   "color": null,
+   "color": "#2f6a48",
    "where": "edge",
-   "spacing": null
+   "spacing": "normal",
+   "between": true
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "jackarch",
+   "color": "#b9b4a4"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#94928c"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -895,16 +1063,14 @@
    }
   ],
   "features": [],
-  "note": "White square-tile panels 5 ft wide edged with narrow green bands, a multicolour geometric frieze with square mosaics every third panel, and I-beams near the platform edges.",
+  "note": "Green columns along the island platform edges; white square-tile trackside panels edged in green, gold-and-blue geometric mosaic frieze.",
   "sources": [
    "https://en.wikipedia.org/wiki/14th_Street%E2%80%93Union_Square_station",
-   "https://www.nycsubway.org/wiki/BMT_Broadway_Line"
+   "https://www.nycsubway.org/wiki/BMT_Broadway_Line",
+   "https://en.wikipedia.org/wiki/14th_Street–Union_Square_station"
   ],
   "unverified": [
-   "platform_width",
-   "tablet",
-   "ceiling",
-   "floor"
+   "tablet"
   ]
  },
  "R21": {
@@ -912,7 +1078,11 @@
   "express": [],
   "structure": "underground",
   "platform_width": "narrow",
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ecebe3",
+   "rough": false
+  },
   "band": {
    "color": "#c99a2e",
    "border": "#6b4423",
@@ -935,13 +1105,19 @@
    ]
   },
   "columns": {
-   "kind": null,
-   "color": "#2b55a8",
-   "where": null,
-   "spacing": null
+   "kind": "ibeam",
+   "color": "#1f2a3c",
+   "where": "edge",
+   "spacing": "normal"
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "flat",
+   "color": "#c9c4b2"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#a89c8a"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -953,29 +1129,54 @@
    }
   ],
   "features": [],
-  "note": "Narrow side platforms with blue columns, restored gold trim with brown border and 8s on green, and green '8th Street' tablets with gold borders.",
+  "note": "Narrow side platforms with dark navy columns, white square tile with a brown low stripe, gold trim, green 8TH STREET tablets, round Broadway Diary mosaics; tan floor with brown borders.",
   "sources": [
    "https://subwaynut.com/bmt/8_nyun/",
-   "https://www.nycsubway.org/wiki/BMT_Broadway_Line"
+   "https://www.nycsubway.org/wiki/BMT_Broadway_Line",
+   "https://en.wikipedia.org/wiki/Eighth_Street–New_York_University_station"
   ],
-  "unverified": [
-   "ceiling",
-   "floor"
-  ]
+  "unverified": []
  },
  "R22": {
   "section": "W P d D U u P W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#ece9de",
+   "rough": false
+  },
+  "band": {
+   "color": "#8a8660",
+   "border": "#4f6a55",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#2a3560",
+   "border": "#77784a",
+   "fg": "#e8e2cc",
+   "text": "PRINCE ST",
+   "font": "serif"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": "#cbc5b0"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#a29e92"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -987,28 +1188,29 @@
    }
   ],
   "features": [],
-  "note": "Restored original name mosaics and tile band; Janet Zweig's frieze of silhouetted New Yorkers carrying things runs the full length of both walls.",
+  "note": "Column-free side platform, white tile with a low green stripe, navy-and-olive PRINCE ST mosaics, small dark silhouettes of people carrying things along the wall.",
   "sources": [
    "https://en.wikipedia.org/wiki/Prince_Street_station_(BMT_Broadway_Line)",
-   "https://www.nycsubway.org/wiki/BMT_Broadway_Line"
+   "https://www.nycsubway.org/wiki/BMT_Broadway_Line",
+   "https://en.wikipedia.org/wiki/Prince_Street_station"
   ],
-  "unverified": [
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "columns",
-   "ceiling",
-   "floor"
-  ]
+  "unverified": []
  },
  "R23": {
   "section": "W P d x x u P W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#ecece6",
+   "rough": false
+  },
+  "band": {
+   "color": "#b9b07a",
+   "border": "#3f6a8a",
+   "style": "mosaic"
+  },
   "tablet": {
    "style": "mosaic",
    "bg": null,
@@ -1024,41 +1226,65 @@
     "#b3271f"
    ]
   },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#7a2a2e",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#cbc6b6"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#aaa59a"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Side platforms flanking two dead-end centre tracks; restored mosaics with a 'China Town' tablet, Chinese lettering and red plaques.",
+  "note": "Side platforms with dark red riveted I-beams near the edge, white wall tile with a maroon tile dado and pale multicolour mosaic trim with name tablets; a forest of dark steel columns beyond the dead-end centre tracks; \"China Town\" mosaics and red plaques.",
   "sources": [
    "https://www.nycsubway.org/wiki/BMT_Broadway_Line",
-   "https://en.wikipedia.org/wiki/Canal_Street_station_(New_York_City_Subway)"
+   "https://en.wikipedia.org/wiki/Canal_Street_station_(New_York_City_Subway)",
+   "https://commons.wikimedia.org/wiki/File:Canal_Street_Southbound_BMT_Broadway_Line_Local_Platform,_December_2024.jpg",
+   "https://commons.wikimedia.org/wiki/File:Canal_Street_-_Main_Line_Platform.jpg"
   ],
   "unverified": [
-   "platform_width",
-   "wall",
-   "band",
-   "columns",
-   "ceiling",
-   "floor"
-  ]
+   "platform_width"
+  ],
+  "bench": "wood"
  },
  "R24": {
   "section": "W d P u W",
   "express": [],
   "structure": "underground",
   "platform_width": "wide",
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ebe8dc",
+   "rough": false
+  },
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#c8942a",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": "#c8c0a8"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#77756f"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -1073,26 +1299,23 @@
    "curved",
    "lower_level"
   ],
-  "note": "One very wide, irregular island platform that tapers and curves at the south end; City Hall cupola mosaics on the track walls.",
+  "note": "One very wide, irregular island platform that tapers and curves at the south end; City Hall cupola mosaics on the track walls. Mustard-yellow columns, plain white square tile, black name plates.",
   "sources": [
    "https://en.wikipedia.org/wiki/City_Hall_station_(BMT_Broadway_Line)",
    "https://www.nycsubway.org/wiki/BMT_Broadway_Line"
   ],
-  "unverified": [
-   "wall",
-   "band",
-   "tablet",
-   "columns",
-   "ceiling",
-   "floor"
-  ]
+  "unverified": []
  },
  "R25": {
-  "section": "W P d u P W",
+  "section": "W P d c u P W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#eceae2",
+   "rough": false
+  },
   "band": {
    "color": "#c99a2e",
    "border": "#1f2f6b",
@@ -1112,9 +1335,21 @@
    "text": "C",
    "colors": []
   },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#7a2b22",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#5e5946"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#56544f"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -1123,24 +1358,22 @@
   "note": "Restored BMT mosaics: gold trim with dark blue secondary border on light blue, red-ground 'Cortlandt St' tablets set in the trim, small Cs at intervals.",
   "sources": [
    "https://subwaynut.com/bmt/cortlandtr/index.php",
-   "https://www.nycsubway.org/wiki/BMT_Broadway_Line"
+   "https://www.nycsubway.org/wiki/BMT_Broadway_Line",
+   "https://en.wikipedia.org/wiki/Chambers_Street–World_Trade_Center/Park_Place/Cortlandt_Street_station",
+   "https://commons.wikimedia.org/wiki/File:Cortlandt_St_BMT_td_(2018-12-13)_01.jpg"
   ],
   "unverified": [
-   "platform_width",
-   "wall",
-   "columns",
-   "ceiling",
-   "floor"
+   "platform_width"
   ]
  },
  "R26": {
-  "section": "W P d u P W",
+  "section": "W P d c u P W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": {
-   "tile": "large_panel",
-   "color": null,
+   "tile": "glazed_block",
+   "color": "#e9e7dd",
    "rough": false
   },
   "band": null,
@@ -1157,33 +1390,45 @@
    "text": "R",
    "colors": []
   },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#333c40",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": "#cdc6ac"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#77756f"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Mostly 1970s large rectangular tile with blue accent areas, hanging black exit signs; a lone grey original name tablet and 'R' trim near the north end and fare areas.",
+  "note": "Large white block tiles with blue recessed name/exit panels, dark grey-green columns, wooden benches against the wall; a lone grey original tablet near the north end.",
   "sources": [
    "https://subwaynut.com/bmt/rectorr/index.php",
-   "https://www.nycsubway.org/wiki/BMT_Broadway_Line"
+   "https://www.nycsubway.org/wiki/BMT_Broadway_Line",
+   "https://en.wikipedia.org/wiki/Rector_Street_station_(BMT_Broadway_Line)"
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "ceiling",
-   "floor",
-   "band"
-  ]
+  "unverified": [],
+  "bench": "wood"
  },
  "R27": {
   "section": "W d P x P u W",
   "express": [],
   "structure": "underground",
   "platform_width": "narrow",
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e3d4a4",
+   "rough": false
+  },
   "band": null,
   "tablet": null,
   "caption": null,
@@ -1192,51 +1437,70 @@
    "text": null,
    "colors": []
   },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#25484a",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#4a463c"
+  },
+  "floor": {
+   "kind": "terrazzo",
+   "color": "#8a7d78"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Narrow island platforms with three tracks; very dark customs-house mosaics in the trim line.",
+  "note": "Narrow island platforms with dark blue-green riveted columns, speckled pinkish-grey floor, dark beamed ceiling and cream-yellow tiled track walls with red-and-white stripes; dark Custom House mosaics in the trim.",
   "sources": [
    "https://subwaynut.com/bmt/whitehallr/index.php",
-   "https://www.nycsubway.org/wiki/BMT_Broadway_Line"
+   "https://www.nycsubway.org/wiki/BMT_Broadway_Line",
+   "https://en.wikipedia.org/wiki/South_Ferry/Whitehall_Street_station",
+   "https://commons.wikimedia.org/wiki/File:Whitehall_St_Re-NEW-vation_(53336968934).jpg",
+   "https://commons.wikimedia.org/wiki/File:Whitehall_Street_-_Broadway_Line_platform_2.jpg"
   ],
   "unverified": [
-   "wall",
    "band",
-   "tablet",
-   "columns",
-   "ceiling",
-   "floor"
-  ]
+   "tablet"
+  ],
+  "bench": "metal"
  },
  "N02": {
   "section": "W P d x u P W",
   "express": [],
   "structure": "opencut",
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": null,
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#3f6a52",
+   "where": "edge",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8d8a84"
+  },
   "canopy": {
-   "cover": null,
-   "color": "#6b4a35",
-   "posts": "#2f6a4a",
-   "style": null
+   "cover": "full",
+   "color": "#3c352e",
+   "posts": "#3f6a52",
+   "style": "peaked"
   },
   "windscreen": {
    "kind": "metal_panel",
    "color": "#d9ceae",
-   "height": null
+   "height": "full"
   },
   "surroundings": [
    "cut_walls",
@@ -1253,9 +1517,6 @@
    "https://www.nycsubway.org/wiki/BMT_Sea_Beach_Line"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
    "wall"
   ]
  },
@@ -1266,7 +1527,7 @@
   "platform_width": null,
   "wall": {
    "tile": "concrete",
-   "color": null,
+   "color": "#d6cbb0",
    "rough": false
   },
   "band": null,
@@ -1275,13 +1536,13 @@
   "plaque": null,
   "columns": {
    "kind": "concrete",
-   "color": null,
+   "color": "#d6cbb0",
    "where": "edge",
    "spacing": null,
    "by_dir": {
     "d": {
      "kind": "concrete",
-     "color": null
+     "color": "#d6cbb0"
     },
     "u": {
      "kind": "none",
@@ -1290,14 +1551,21 @@
    }
   },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#77736b"
+  },
   "canopy": {
    "cover": "full",
-   "color": null,
+   "color": "#3a302a",
    "posts": null,
-   "style": null
+   "style": "flat"
   },
-  "windscreen": null,
+  "windscreen": {
+   "kind": "concrete",
+   "color": "#d6cbb0",
+   "height": "full"
+  },
   "surroundings": [
    "cut_walls"
   ],
@@ -1308,75 +1576,101 @@
   "note": "Open cut beside the LIRR freight track; Coney Island-bound canopy stands on concrete pillars, Manhattan-bound wall is concrete below with windscreen above.",
   "sources": [
    "https://subwaynut.com/bmt/fort_hamiltonn/index.php",
-   "https://www.nycsubway.org/wiki/BMT_Sea_Beach_Line"
+   "https://www.nycsubway.org/wiki/BMT_Sea_Beach_Line",
+   "https://en.wikipedia.org/wiki/Fort_Hamilton_Parkway_station_(BMT_Sea_Beach_Line)"
   ],
   "unverified": [
-   "platform_width",
-   "floor"
+   "platform_width"
   ]
  },
  "N04": {
-  "section": "W P d x u P W",
-  "express": [],
-  "structure": "opencut",
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
-  "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": {
-   "cover": "full",
-   "color": null,
-   "posts": null,
-   "style": null
-  },
-  "windscreen": null,
-  "surroundings": [
-   "cut_walls"
-  ],
-  "art": [],
-  "features": [],
-  "note": "Open-cut side platforms canopied their whole length, crossing under 15 Av; West End elevated transfer above.",
-  "sources": [
-   "https://subwaynut.com/bmt/new_utrechtn/index.php",
-   "https://www.nycsubway.org/wiki/BMT_Sea_Beach_Line"
-  ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "windscreen",
-   "wall"
-  ]
- },
- "N05": {
-  "section": "W P d x u P W",
+  "section": "W P d x x u P W",
   "express": [],
   "structure": "opencut",
   "platform_width": null,
   "wall": {
    "tile": "concrete",
-   "color": "#e5dcc0",
+   "color": "#e6d8a8",
    "rough": false
   },
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#d8cda4",
+   "where": "edge",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8a877e"
+  },
   "canopy": {
    "cover": "full",
-   "color": null,
-   "posts": null,
-   "style": null
+   "color": "#c2b183",
+   "posts": "#d8cda4",
+   "style": "flat"
   },
-  "windscreen": null,
+  "windscreen": {
+   "kind": "concrete",
+   "color": "#e6d8a8",
+   "height": "full"
+  },
+  "surroundings": [
+   "cut_walls"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Open cut with cream-painted concrete walls under full-length cream canopies on cream columns with arched brackets; four tracks, green fencing on top of the walls; West End el station house at the far end.",
+  "sources": [
+   "https://subwaynut.com/bmt/new_utrechtn/index.php",
+   "https://www.nycsubway.org/wiki/BMT_Sea_Beach_Line",
+   "https://en.wikipedia.org/wiki/62nd_Street/New_Utrecht_Avenue_station",
+   "https://commons.wikimedia.org/wiki/File:New_Utrecht_Avenue_Northbound_BMT_Platform.jpg"
+  ],
+  "unverified": [
+   "platform_width"
+  ]
+ },
+ "N05": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "opencut",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "concrete",
+   "color": "#d9ceb0",
+   "rough": false
+  },
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "concrete",
+   "color": "#d9ceb0",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#77736b"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#5a4a3c",
+   "posts": "#d9ceb0",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "concrete",
+   "color": "#d9ceb0",
+   "height": "full"
+  },
   "surroundings": [
    "cut_walls",
    "city"
@@ -1386,198 +1680,260 @@
   "note": "Open cut tucked between buildings; uniform cream concrete side platforms canopied full length.",
   "sources": [
    "https://subwaynut.com/bmt/18n/",
-   "https://www.nycsubway.org/wiki/BMT_Sea_Beach_Line"
+   "https://www.nycsubway.org/wiki/BMT_Sea_Beach_Line",
+   "https://en.wikipedia.org/wiki/18th_Avenue_station_(BMT_Sea_Beach_Line)"
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "windscreen"
-  ]
+  "unverified": []
  },
  "N06": {
   "section": "W P d x u P W",
   "express": [],
   "structure": "opencut",
-  "platform_width": null,
-  "wall": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "concrete",
+   "color": "#d9ceb0",
+   "rough": false
+  },
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "concrete",
+   "color": "#d9ceb0",
+   "where": "edge",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#77736b"
+  },
   "canopy": {
    "cover": "full",
-   "color": null,
-   "posts": null,
-   "style": null
+   "color": "#5a4a3c",
+   "posts": "#d9ceb0",
+   "style": "flat"
   },
-  "windscreen": null,
+  "windscreen": {
+   "kind": "concrete",
+   "color": "#d9ceb0",
+   "height": "full"
+  },
   "surroundings": [
-   "cut_walls"
+   "cut_walls",
+   "city",
+   "trees"
   ],
   "art": [],
-  "features": [],
-  "note": "Standard renovated Sea Beach open cut: two side platforms with full-length canopies on columns.",
-  "sources": [
-   "https://www.nycsubway.org/wiki/BMT_Sea_Beach_Line"
+  "features": [
+   "curved"
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "windscreen",
-   "wall"
-  ]
+  "note": "Curving open cut: beige columns and walls under canopies, an arched concrete bridge house spanning the tracks, buildings and greenery above.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/BMT_Sea_Beach_Line",
+   "https://en.wikipedia.org/wiki/20th_Avenue_station_(BMT_Sea_Beach_Line)"
+  ],
+  "unverified": []
  },
  "N07": {
-  "section": "W P d x u P W",
+  "section": "W P d x x u P W",
   "express": [],
   "structure": "opencut",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "concrete",
+   "color": "#c4bda8",
+   "rough": false
+  },
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#3f4a42",
+   "where": "edge",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#77736b"
+  },
   "canopy": {
    "cover": "full",
-   "color": null,
-   "posts": null,
-   "style": null
+   "color": "#77706a",
+   "posts": "#3f4a42",
+   "style": "flat"
   },
-  "windscreen": null,
+  "windscreen": {
+   "kind": "concrete",
+   "color": "#c4bda8",
+   "height": "full"
+  },
   "surroundings": [
    "cut_walls"
   ],
   "art": [],
   "features": [],
-  "note": "Standard renovated Sea Beach open cut: two side platforms with full-length canopies on columns.",
+  "note": "Weathered open cut: grimy off-white/beige concrete walls, flat concrete canopy over each side platform on dark green-grey square posts; four tracks.",
   "sources": [
-   "https://www.nycsubway.org/wiki/BMT_Sea_Beach_Line"
+   "https://www.nycsubway.org/wiki/BMT_Sea_Beach_Line",
+   "https://en.wikipedia.org/wiki/Bay_Parkway_station_(BMT_Sea_Beach_Line)",
+   "https://commons.wikimedia.org/wiki/File:Bay_Parkway_Platform.jpg"
   ],
   "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "windscreen",
-   "wall"
+   "platform_width"
   ]
  },
  "N08": {
   "section": "W P d x x u P W",
   "express": [],
   "structure": "opencut",
-  "platform_width": null,
-  "wall": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "concrete",
+   "color": "#d9ceb0",
+   "rough": false
+  },
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "concrete",
+   "color": "#d9ceb0",
+   "where": "edge",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#77736b"
+  },
   "canopy": {
    "cover": "full",
-   "color": null,
-   "posts": null,
-   "style": null
+   "color": "#5a4a3c",
+   "posts": "#d9ceb0",
+   "style": "flat"
   },
-  "windscreen": null,
+  "windscreen": {
+   "kind": "concrete",
+   "color": "#d9ceb0",
+   "height": "full"
+  },
   "surroundings": [
-   "cut_walls"
+   "cut_walls",
+   "rowhouses"
   ],
   "art": [],
   "features": [],
-  "note": "Open cut with full-length canopied side platforms; all four tracks remain here, the two centre ones without passenger service.",
+  "note": "Open cut with full-length canopied side platforms; all four tracks remain here, the two centre ones without passenger service. Beige columns, rowhouses on both rims behind fences.",
   "sources": [
-   "https://www.nycsubway.org/wiki/BMT_Sea_Beach_Line"
+   "https://www.nycsubway.org/wiki/BMT_Sea_Beach_Line",
+   "https://en.wikipedia.org/wiki/Kings_Highway_station_(BMT_Sea_Beach_Line)"
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "windscreen",
-   "wall"
-  ]
+  "unverified": []
  },
  "N09": {
   "section": "W P d x x u P W",
   "express": [],
   "structure": "opencut",
-  "platform_width": null,
-  "wall": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "concrete",
+   "color": "#d9ceb0",
+   "rough": false
+  },
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "concrete",
+   "color": "#d9ceb0",
+   "where": "edge",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#77736b"
+  },
   "canopy": {
    "cover": "full",
-   "color": null,
-   "posts": null,
-   "style": null
+   "color": "#5a4a3c",
+   "posts": "#d9ceb0",
+   "style": "flat"
   },
-  "windscreen": null,
+  "windscreen": {
+   "kind": "concrete",
+   "color": "#d9ceb0",
+   "height": "full"
+  },
   "surroundings": [
-   "cut_walls"
+   "cut_walls",
+   "city"
   ],
   "art": [],
   "features": [],
   "note": "Open cut with full-length canopied side platforms; all four tracks remain here, the two centre ones without passenger service.",
   "sources": [
-   "https://www.nycsubway.org/wiki/BMT_Sea_Beach_Line"
+   "https://www.nycsubway.org/wiki/BMT_Sea_Beach_Line",
+   "https://en.wikipedia.org/wiki/Avenue_U_station_(BMT_Sea_Beach_Line)"
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "windscreen",
-   "wall"
-  ]
+  "unverified": []
  },
  "N10": {
   "section": "W P d x x u P W",
   "express": [],
   "structure": "opencut",
-  "platform_width": null,
-  "wall": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "concrete",
+   "color": "#d9ceb0",
+   "rough": false
+  },
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "concrete",
+   "color": "#d9ceb0",
+   "where": "edge",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#77736b"
+  },
   "canopy": {
    "cover": "full",
-   "color": null,
-   "posts": null,
-   "style": null
+   "color": "#5a4a3c",
+   "posts": "#d9ceb0",
+   "style": "flat"
   },
-  "windscreen": null,
+  "windscreen": {
+   "kind": "concrete",
+   "color": "#d9ceb0",
+   "height": "full"
+  },
   "surroundings": [
-   "cut_walls"
+   "cut_walls",
+   "rowhouses",
+   "trees"
   ],
   "art": [],
   "features": [],
   "note": "Open cut with full-length canopied side platforms; all four tracks remain here, the two centre ones without passenger service.",
   "sources": [
-   "https://www.nycsubway.org/wiki/BMT_Sea_Beach_Line"
+   "https://www.nycsubway.org/wiki/BMT_Sea_Beach_Line",
+   "https://en.wikipedia.org/wiki/86th_Street_station_(BMT_Sea_Beach_Line)"
   ],
-  "unverified": [
-   "platform_width",
-   "columns",
-   "floor",
-   "windscreen",
-   "wall"
-  ]
+  "unverified": []
  }
 }

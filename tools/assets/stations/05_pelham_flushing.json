@@ -3,7 +3,7 @@
   "section": "W X b P b X W",
   "express": [],
   "structure": "elevated",
-  "platform_width": null,
+  "platform_width": "wide",
   "wall": null,
   "band": null,
   "tablet": null,
@@ -11,33 +11,28 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#6b6b6b"
+  },
   "canopy": null,
   "windscreen": null,
-  "surroundings": null,
+  "surroundings": [
+   "city",
+   "highway",
+   "park"
+  ],
   "art": [],
   "features": [
    "closed_platform"
   ],
-  "note": "Elevated terminal: two tracks and an island platform, with disused side platforms outside them. Triangular light fixtures on the exposed parts of the platforms.",
+  "note": "Elevated terminal with a wide island platform; exposed southern part has grey posts with triangular light fixtures and a dark asphalt-like floor. Disused side platforms outside the tracks are used for crew rooms.",
   "sources": [
-   "https://subwaynut.com/irt/pelhambayparkn6/index.php"
+   "https://en.wikipedia.org/wiki/Pelham_Bay_Park_station"
   ],
   "unverified": [
-   "section",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
    "canopy",
-   "windscreen",
-   "surroundings",
-   "art"
+   "windscreen"
   ]
  },
  "602": {
@@ -47,43 +42,43 @@
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "fg": "#ffffff",
+   "text": "Buhre Av",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#7a7874"
+  },
   "canopy": {
    "cover": "center",
-   "color": null,
-   "posts": null,
+   "color": "#8f2f33",
+   "posts": "#2f5e50",
    "style": null
   },
   "windscreen": {
-   "kind": "corrugated",
-   "color": "#3f6b52",
+   "kind": "metal_panel",
+   "color": "#d8d0bc",
    "height": "full"
   },
-  "surroundings": null,
+  "surroundings": [
+   "city",
+   "trees"
+  ],
   "art": [],
   "features": [],
-  "note": "Green and cream windscreens (renovated 2014-15), canopies on about three quarters of the platforms, low black fences at the ends.",
+  "note": "Beige and green windscreens, dark red canopy roofs on green steel posts, black name plates, grey concrete platforms.",
   "sources": [
-   "https://subwaynut.com/irt/buhren6/index.php"
+   "https://en.wikipedia.org/wiki/Buhre_Avenue_station"
   ],
   "unverified": [
-   "section",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "surroundings",
-   "art",
    "features"
   ]
  },
@@ -94,44 +89,44 @@
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "fg": "#ffffff",
+   "text": "Middletown Rd",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#77716a"
+  },
   "canopy": {
    "cover": "center",
-   "color": null,
-   "posts": null,
+   "color": "#8f2f33",
+   "posts": "#2f5e50",
    "style": null
   },
   "windscreen": {
-   "kind": null,
-   "color": "#3f6b52",
-   "height": null
+   "kind": "metal_panel",
+   "color": "#d8d0bc",
+   "height": "full"
   },
-  "surroundings": null,
+  "surroundings": [
+   "trees",
+   "yard",
+   "city"
+  ],
   "art": [],
   "features": [],
-  "note": "Green and cream windscreens (renovated 2013-14), canopies for most of the platform length. Platforms offset by about half a car.",
+  "note": "Beige windscreens, red canopies with green frames and columns in the centre, waist-high fences and sodium lampposts at the ends. Station is over the Westchester Yard leads.",
   "sources": [
-   "https://subwaynut.com/irt/middletownn6/index.php"
+   "https://en.wikipedia.org/wiki/Middletown_Road_station"
   ],
-  "unverified": [
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "surroundings",
-   "art",
-   "features"
-  ]
+  "unverified": []
  },
  "604": {
   "section": "W P d x u P W",
@@ -140,53 +135,109 @@
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Westchester Square - East Tremont Avenue",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#77756f"
+  },
   "canopy": {
    "cover": "full",
-   "color": null,
-   "posts": null,
+   "color": "#22242a",
+   "posts": "#2f5e50",
    "style": null
   },
   "windscreen": {
-   "kind": "corrugated",
-   "color": null,
+   "kind": "metal_panel",
+   "color": "#c9c4b4",
    "height": "full"
   },
-  "surroundings": null,
+  "surroundings": [
+   "city",
+   "trees",
+   "yard"
+  ],
   "art": [
    {
     "where": "windscreen",
     "dir": null,
-    "desc": "Romare Bearden faceted-glass triptych of a subway train passing a skyline (placement on platform not confirmed)",
+    "desc": "Romare Bearden stained-glass triptych of a subway train passing a skyline",
+    "colors": []
+   },
+   {
+    "where": "windscreen",
+    "dir": null,
+    "desc": "Shervone Neckles' eight painted steel panels, The Land Between Open Water (2024)",
     "colors": []
    }
   ],
   "features": [],
-  "note": "Corrugated windscreens with mesh view openings, blue square tile with glass-block windows between the stairs, long canopy. Elevators opened 2025; eight painted steel panels added 2024. Wikipedia says there are no windscreens, contradicting subwaynut.",
+  "note": "Dark-roofed canopies on green posts over windscreens of cream panels framed in green, with glass-block sections; black name signs. Curving multi-track approach at one end, mid-rise blocks and trees beyond; Bearden stained glass and painted steel panels on the platforms.",
   "sources": [
-   "https://subwaynut.com/irt/westchestersqn6/index.php",
-   "https://en.wikipedia.org/wiki/Westchester_Square%E2%80%93East_Tremont_Avenue_station"
+   "https://en.wikipedia.org/wiki/Westchester_Square–East_Tremont_Avenue_station",
+   "https://commons.wikimedia.org/wiki/File:EastTremontNorthNew.JPG",
+   "https://commons.wikimedia.org/wiki/File:Westchester_Square_East_Tremont_Avenue_Station_View.jpg",
+   "https://commons.wikimedia.org/wiki/File:Westchester_Square%E2%80%93East_Tremont_Avenue_Station_-_54293120532.jpg"
   ],
-  "unverified": [
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "surroundings",
-   "features"
-  ]
+  "unverified": []
  },
  "606": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "fg": "#ffffff",
+   "text": "Zerega Avenue",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#5f5c58"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#8f2f33",
+   "posts": "#2f5e50",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#d8d0bc",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Cream panels in dark green frames, large black \"Zerega Avenue\" signs, green canopy steel; red canopy roof opposite.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zerega_Avenue_station"
+  ],
+  "unverified": [
+   "surroundings"
+  ]
+ },
+ "607": {
   "section": "W P d x u P W",
   "express": [],
   "structure": "elevated",
@@ -198,86 +249,40 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
   "canopy": {
-   "cover": "end",
-   "color": null,
-   "posts": null,
+   "cover": "center",
+   "color": "#8f2f33",
+   "posts": "#2f5e50",
    "style": null
   },
   "windscreen": {
-   "kind": "corrugated",
-   "color": "#3f6b52",
+   "kind": "metal_panel",
+   "color": "#e2dcc8",
    "height": "full"
   },
-  "surroundings": null,
+  "surroundings": [
+   "city"
+  ],
   "art": [],
   "features": [],
-  "note": "Green and cream corrugated windscreens; canopies over the northern two thirds, original 1920 railings on the exposed ends.",
+  "note": "Red canopy roofs on green posts, cream windscreens; green steel girders with red-and-white striped plates along the centre track.",
   "sources": [
-   "https://subwaynut.com/irt/zeregan6/index.php"
+   "https://en.wikipedia.org/wiki/Castle_Hill_Avenue_station"
   ],
   "unverified": [
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "surroundings",
-   "art",
-   "features"
-  ]
- },
- "607": {
-  "section": "W P d x u P W",
-  "express": [],
-  "structure": null,
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
-  "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
-  "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
-  ],
-  "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
+   "surroundings"
   ]
  },
  "608": {
-  "section": "W P d x u P W",
-  "express": [],
-  "structure": null,
+  "section": "W d P U P u W",
+  "express": [
+   "6X"
+  ],
+  "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
@@ -286,82 +291,93 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#77756f"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#8f2f33",
+   "posts": "#2f5e50",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#d8d0bc",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "trees"
+  ],
   "art": [],
   "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null. Platform arrangement is especially uncertain.",
+  "note": "Express stop with two island platforms under red canopies with green frames; cream enclosed stair shelters with 12-pane style windows; mushroom-shaped lamps at the ends.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/Parkchester_station"
   ],
-  "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
-  ]
+  "unverified": []
  },
  "609": {
   "section": "W P d x u P W",
   "express": [],
-  "structure": null,
+  "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "fg": "#ffffff",
+   "text": "St Lawrence Av",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#8f2f33",
+   "posts": "#2f7068",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#d8d0bc",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": null,
+    "desc": "green and white patterned art panels set into the windscreen",
+    "colors": [
+     "#7a9a80",
+     "#e8e6da"
+    ]
+   }
+  ],
   "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
+  "note": "Beige windscreen panels in a green grid with green-and-white artwork panels, red canopy roofs on teal-green posts, black benches and name plates.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/St._Lawrence_Avenue_station"
   ],
   "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
+   "surroundings"
   ]
  },
  "610": {
   "section": "W P d x u P W",
   "express": [],
-  "structure": null,
+  "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
@@ -370,40 +386,45 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
-  "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+  "floor": {
+   "kind": "concrete",
+   "color": "#5f5e5c"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#8f2f33",
+   "posts": "#2f5e50",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#d8d0bc",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
   ],
-  "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
-  ]
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": null,
+    "desc": "black openwork metal art panels in the windscreen",
+    "colors": [
+     "#22242a"
+    ]
+   }
+  ],
+  "features": [],
+  "note": "Beige windscreens with black openwork art grilles, green canopies posts with red roofs in the centre, black waist-high fences at the ends.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Morrison_Avenue–Soundview_station"
+  ],
+  "unverified": []
  },
  "611": {
   "section": "W P d x u P W",
   "express": [],
-  "structure": null,
+  "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
@@ -412,40 +433,37 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#8f2f33",
+   "posts": "#2f5e50",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#d8d0bc",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "rowhouses"
+  ],
   "art": [],
   "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
+  "note": "Beige windscreens, red canopies with green frames and posts in the centre, black fences at the ends; brick apartment buildings right behind.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/Elder_Avenue_station"
   ],
-  "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
-  ]
+  "unverified": []
  },
  "612": {
   "section": "W P d x u P W",
   "express": [],
-  "structure": null,
+  "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
@@ -454,376 +472,510 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
-  "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+  "floor": {
+   "kind": "concrete",
+   "color": "#b0a894"
+  },
+  "canopy": {
+   "cover": "end",
+   "color": "#8f2f33",
+   "posts": "#2f5e50",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#d8d0bc",
+   "height": "full"
+  },
+  "surroundings": [
+   "highway",
+   "city",
+   "water"
   ],
-  "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
-  ]
+  "art": [],
+  "features": [
+   "adjacent_railroad"
+  ],
+  "note": "Open north-of-windscreen sections with black iron fence and black gooseneck lamps, red-roofed canopy; beside the Sheridan Expressway and the old NYW&B station, next to the Bronx River truss bridge.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Whitlock_Avenue_station"
+  ],
+  "unverified": []
  },
  "613": {
-  "section": "W P d x u P W",
-  "express": [],
-  "structure": null,
+  "section": "W d P U P u W",
+  "express": [
+   "6X"
+  ],
+  "structure": "underground",
   "platform_width": null,
   "wall": null,
-  "band": null,
-  "tablet": null,
+  "band": {
+   "color": "#7a8a94",
+   "border": "#b8a888",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": null,
+   "border": null,
+   "fg": null,
+   "text": "H P",
+   "font": null
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2a4a38",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#3a3832"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#4a4540"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
+  "note": "Express stop: dark green I-beams, Squire Vickers geometric friezes on the track walls in muted blue, grey and beige with some pale pink, \"H P\" plaques.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/Hunts_Point_Avenue_station"
   ],
   "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
    "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
+   "floor.kind"
   ]
  },
  "614": {
-  "section": "W P d x u P W",
+  "section": "W P d c x c u P W",
   "express": [],
-  "structure": null,
+  "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#8fc0a8",
+   "border": "#2f5f5a",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#2f4a80",
+   "border": "#5a6a35",
+   "fg": "#ffffff",
+   "text": "LONGWOOD AVE.",
+   "font": "serif"
+  },
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "\"L\" tile plaques",
+   "text": "L",
+   "colors": [
+    "#8fc0a8",
+    "#2f5f5a"
+   ]
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#46664e",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": "#b8b2a0"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#6e675c"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
+  "note": "White tile walls, sea-foam green diamond trim with \"L\" plaques, mottled blue \"LONGWOOD AVE.\" tablets, green I-beams, dark columns between the tracks. Extensions have a blue trim line and no columns.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/Longwood_Avenue_station"
   ],
-  "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
-  ]
+  "unverified": []
  },
  "615": {
-  "section": "W P d x u P W",
+  "section": "W P d c x c u P W",
   "express": [],
-  "structure": null,
+  "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#8a5f62",
+   "border": "#6f8570",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": null,
+   "border": null,
+   "fg": null,
+   "text": "E. 149TH STREET",
+   "font": "serif"
+  },
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "\"149\" tile tablets",
+   "text": "149",
+   "colors": []
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#d8a828",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": "#9a958a"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#7a756c"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
-  "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+  "features": [
+   "curved"
   ],
-  "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
-  ]
+  "note": "White tile walls with a rose-and-green mosaic frieze carrying \"E. 149TH STREET\" and \"149\"; yellow I-beam columns along the platforms, rows of black steel columns on both sides of the centre track, grimy concrete ceiling; platforms curve.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/East_149th_Street_station",
+   "https://commons.wikimedia.org/wiki/File:Uptown_platform_at_East_149th_Street_station,_September_2018.JPG",
+   "https://commons.wikimedia.org/wiki/File:East_149_Street_both_platforms_vc.jpg"
+  ],
+  "unverified": []
  },
  "616": {
   "section": "W P d x u P W",
   "express": [],
-  "structure": null,
+  "structure": "underground",
   "platform_width": null,
   "wall": null,
-  "band": null,
-  "tablet": null,
+  "band": {
+   "color": null,
+   "border": null,
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": null,
+   "border": null,
+   "fg": null,
+   "text": "E. 143RD STREET",
+   "font": "serif"
+  },
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "\"143\" tile tablets",
+   "text": "143",
+   "colors": []
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#1f3f78",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": null,
+   "color": "#1c1a18"
+  },
+  "floor": {
+   "kind": null,
+   "color": "#4a4038"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
+  "note": "Dark blue I-beam columns are what stands out; \"143\" tiles on the trim and \"E. 143RD STREET\" tablets; narrower extensions with a blue trim line.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/East_143rd_Street–St._Mary's_Street_station"
   ],
   "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
    "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
+   "band.color",
+   "band.border",
+   "tablet.bg",
+   "ceiling.kind",
+   "floor.kind"
   ]
  },
  "617": {
-  "section": "W P d x u P W",
+  "section": "W P d c x c u P W",
   "express": [],
-  "structure": null,
+  "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e4e2cc",
+   "rough": false
+  },
+  "band": {
+   "color": "#5a7a48",
+   "border": null,
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#5a6a48",
+   "border": "#8a9a50",
+   "fg": "#ffffff",
+   "text": "CYPRESS AVE.",
+   "font": "serif"
+  },
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "\"C\" tile tablets",
+   "text": "C",
+   "colors": [
+    "#5a7a48"
+   ]
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#b89a48",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": "#2e2a24"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#3e3a32"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
+  "note": "Glossy white tile, olive-green mosaic \"CYPRESS AVE.\" tablets, \"C\" tiles on the trim, dark yellow I-beams, columns between the tracks.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/Cypress_Avenue_station"
   ],
   "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
+   "band.border"
   ]
  },
  "618": {
   "section": "W P d x u P W",
   "express": [],
-  "structure": null,
+  "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#2f7a70",
+   "border": "#a8322c",
+   "rows": 2,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#24457e",
+   "border": "#c08a30",
+   "fg": "#ffffff",
+   "text": "BROOK AVE.",
+   "font": "serif"
+  },
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "alternating \"B\" and concentric diamond plaques",
+   "text": "B",
+   "colors": [
+    "#2f5fa0",
+    "#3f8a58",
+    "#c08a30"
+   ]
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#b08c4c",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": "#b4b0a4"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#55524c"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
+  "note": "Vickers diamonds in blue and green between scarlet and yellow-ochre bands, \"B\" plaques, blue \"BROOK AVE.\" tablets with ochre border, dark yellow I-beams.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/Brook_Avenue_station"
   ],
   "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
+   "columns.between"
   ]
  },
  "619": {
-  "section": "W P d x u P W",
-  "express": [],
-  "structure": null,
+  "section": "W d P U P u W",
+  "express": [
+   "6X"
+  ],
+  "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
+  "wall": {
+   "tile": null,
+   "color": "#ddd8c8",
+   "rough": false
+  },
+  "band": {
+   "color": "#c8a878",
+   "border": "#8a6a48",
+   "rows": null,
+   "style": "mosaic"
+  },
   "tablet": null,
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "cruciform \"3\" plaques on slate blue with blue diamond clusters",
+   "text": "3",
+   "colors": [
+    "#4f6478",
+    "#1f3f78",
+    "#c8a878"
+   ]
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#b88430",
+   "where": "edge",
+   "spacing": "normal",
+   "two_tone": {
+    "lower": "#3a3e34",
+    "stripe": null
+   }
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#2a2620"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#6a5a50"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
+  "features": [
+   "high_ceiling"
+  ],
+  "note": "Express stop with a high dark ceiling: ochre I-beams with dark lower parts, yellow-painted patches on the dark floor, tan and buff track-wall trim with slate blue \"3\" plaques and blue diamonds.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/Third_Avenue–138th_Street_station"
   ],
   "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
+   "wall.tile",
+   "tablet"
   ]
  },
  "701": {
   "section": "W b P b P b W",
   "express": [],
-  "structure": null,
-  "platform_width": null,
-  "wall": null,
+  "structure": "underground",
+  "platform_width": "narrow",
+  "wall": {
+   "tile": null,
+   "color": "#ecebe4",
+   "rough": false
+  },
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": null,
+   "border": null,
+   "fg": null,
+   "text": "MAIN STREET",
+   "font": null
+  },
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "small \"M\" tiles",
+   "text": "M",
+   "colors": []
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#e8b820",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#25221c"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#cfc6b4"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
+  "features": [
+   "platform_barriers"
+  ],
+  "note": "Terminal with two narrow islands and three tracks: yellow I-beams along the platform edges, white walls with a dark base, \"MAIN STREET\" mosaics and small \"M\" tiles, light tiled floor, platform barriers.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/Flushing–Main_Street_station_(IRT_Flushing_Line)"
   ],
   "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
+   "wall.tile",
+   "band"
   ]
  },
  "702": {
-  "section": "W P d P x u P W",
-  "express": [],
-  "structure": null,
+  "section": "W P d U P u P W",
+  "express": [
+   "7X"
+  ],
+  "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
@@ -832,40 +984,38 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#b09a90"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#5a5850",
+   "posts": "#566e66",
+   "style": null
+  },
   "windscreen": null,
-  "surroundings": null,
+  "surroundings": [
+   "stadium",
+   "yard",
+   "park"
+  ],
   "art": [],
-  "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null. Platform arrangement is especially uncertain.",
+  "features": [
+   "stadium_view"
+  ],
+  "note": "Two side platforms and an island under long grey-green canopies, wooden mezzanine and ramps below; Citi Field to the north, Corona Yard and the park to the south. North side platform is used only for events.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/Mets–Willets_Point_station_(IRT_Flushing_Line)"
   ],
   "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
+   "windscreen"
   ]
  },
  "705": {
-  "section": "W P d x u P W",
+  "section": "W P d x x u P W",
   "express": [],
-  "structure": null,
+  "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
@@ -874,84 +1024,96 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8a857a"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": {
+   "kind": null,
+   "color": null,
+   "height": "full"
+  },
+  "surroundings": [
+   "yard",
+   "city",
+   "rowhouses",
+   "trees"
+  ],
   "art": [],
   "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
+  "note": "Side platforms; grey iron fencing and low walls at the platform ends, black \"111 Street\" signs. The express track runs overhead on a heavy green steel lattice with two yard leads between the local tracks; low rooftops, trees and the Flushing Meadows stadium beyond.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/111th_Street_station_(IRT_Flushing_Line)",
+   "https://commons.wikimedia.org/wiki/File:111th_Street_Station_View_001.jpg",
+   "https://commons.wikimedia.org/wiki/File:Manhattan-bound_7_train_approaching_111th_Street_June_2026.jpg",
+   "https://commons.wikimedia.org/wiki/File:111_Street_from_Express.jpg",
+   "https://commons.wikimedia.org/wiki/File:111th_St_IRT_td_(2019-08-07)_13.jpg",
+   "https://commons.wikimedia.org/wiki/File:111th_Street_Station_View_005.jpg"
   ],
   "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
+   "canopy.color",
+   "canopy.posts",
+   "windscreen.color",
+   "windscreen.kind"
   ]
  },
  "706": {
   "section": "W P d x u P W",
   "express": [],
-  "structure": null,
+  "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "fg": "#ffffff",
+   "text": "103 St-Corona Plaza",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#a88a78"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#5a4030",
+   "posts": "#2f5e50",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#d8d0bc",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "rowhouses"
+  ],
   "art": [],
   "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
+  "note": "Beige windscreens with dark green frames, brown canopies on green posts in the centre, green waist-high fences at the ends (Flushing side renovated 2026).",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/103rd_Street–Corona_Plaza_station"
   ],
-  "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
-  ]
+  "unverified": []
  },
  "707": {
   "section": "W d P U P u W",
   "express": [
    "7X"
   ],
-  "structure": null,
+  "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
@@ -960,294 +1122,309 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#a89480"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#8f2f33",
+   "posts": "#2f5e50",
+   "style": null
+  },
   "windscreen": null,
-  "surroundings": null,
+  "surroundings": [
+   "city"
+  ],
   "art": [],
   "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
+  "note": "Two island platforms with red canopies on green frames in the centre, narrow ends with twin-head lampposts, blue-green enclosed elevator overpass above.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/Junction_Boulevard_station"
   ],
   "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
+   "windscreen"
   ]
  },
  "708": {
   "section": "W P d x u P W",
   "express": [],
-  "structure": null,
+  "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "fg": "#ffffff",
+   "text": "90 St-Elmhurst Av",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#9a8a76"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#5a4030",
+   "posts": "#7a2f28",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#d8d0bc",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
   "art": [],
   "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
+  "note": "Beige windscreens, brown canopies with red frames and columns in the centre, beige waist-high railings with lampposts at the ends.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/90th_Street–Elmhurst_Avenue_station"
   ],
-  "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
-  ]
+  "unverified": []
  },
  "709": {
   "section": "W P d x u P W",
   "express": [],
-  "structure": null,
+  "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "fg": "#ffffff",
+   "text": "82 St-Jackson Heights",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#b4b0a8"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#5a4030",
+   "posts": "#2f5e50",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#d8d0bc",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "rowhouses"
+  ],
   "art": [],
   "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
+  "note": "Renovated: beige windscreens under brown canopies on green frames; exposed ends now have tall green-framed mesh fencing and black lampposts.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/82nd_Street–Jackson_Heights_station"
   ],
-  "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
-  ]
+  "unverified": []
  },
  "710": {
   "section": "W P d x u P W",
   "express": [],
-  "structure": null,
+  "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "74 St-Broadway",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#46443f"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#8a8578",
+   "posts": "#24483e",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#d9d3c2",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
   "art": [],
   "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null. Platform arrangement is especially uncertain.",
+  "note": "Cream windscreen panels in dark green frames full height, black \"74 St-Broadway\" signs, riveted green canopy posts near the platform edge, grey-brown canopy underside with a red-brown corrugated roof.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/Jackson_Heights–Roosevelt_Avenue/74th_Street_station",
+   "https://commons.wikimedia.org/wiki/File:74_St_-_Broadway_-_TImes_Sq_bound_platform.jpg",
+   "https://commons.wikimedia.org/wiki/File:74_St_Broadway_station_platform.jpg"
   ],
-  "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
-  ]
+  "unverified": []
  },
  "711": {
   "section": "W P d x u P W",
   "express": [],
-  "structure": null,
+  "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "fg": "#ffffff",
+   "text": "69 Street",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#aaa8a4"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#5a4030",
+   "posts": "#2f5e50",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#d8d0bc",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "highway"
+  ],
   "art": [],
   "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
+  "note": "Renovated: beige windscreens, brown canopies on green columns in the centre, tall green-framed mesh fencing at the open ends with black lampposts; BQE and freight tracks pass below.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/69th_Street_station_(IRT_Flushing_Line)"
   ],
-  "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
-  ]
+  "unverified": []
  },
  "712": {
   "section": "W d P U P u W",
   "express": [
    "7X"
   ],
-  "structure": null,
+  "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "fg": "#ffffff",
+   "text": "61 St-Woodside",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#b0aea8"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#d8d0bc",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
   "art": [],
-  "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
+  "features": [
+   "adjacent_railroad"
+  ],
+  "note": "Two island platforms, renovated 2026: free-standing beige panels in green frames, twin black lampposts, grey concrete; LIRR Woodside station directly below.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/61st_Street–Woodside_station"
   ],
   "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
+   "canopy"
   ]
  },
  "713": {
   "section": "W P d x u P W",
   "express": [],
-  "structure": null,
+  "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "fg": "#ffffff",
+   "text": "52 Street",
+   "font": "sans"
+  },
   "caption": null,
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#a8a69e"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#2f5e50",
+   "posts": "#2f5e50",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#d8d0bc",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
   "art": [],
   "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
+  "note": "Renovated: beige panels in green frames along nearly the whole platform, canopies with green roofs and green steel posts, cream underside.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/52nd_Street_station_(IRT_Flushing_Line)"
   ],
-  "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
-  ]
+  "unverified": []
  },
  "714": {
   "section": "W P d x u P W",
   "express": [],
-  "structure": null,
+  "structure": "viaduct",
   "platform_width": null,
   "wall": null,
   "band": null,
@@ -1256,40 +1433,46 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
-  "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#2f5e50",
+   "posts": "#2f5e50",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "concrete",
+   "color": "#d8d0bc",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "highrise"
   ],
-  "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
-  ]
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": null,
+    "desc": "Yumi Heo 'Q is for Queens' stained glass windows",
+    "colors": []
+   }
+  ],
+  "features": [
+   "skyline_view"
+  ],
+  "note": "Concrete viaduct over Queens Boulevard: beige concrete windscreens with stained glass, green canopies in the centre, beige waist-high barriers; Manhattan skyline to the west.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/46th_Street–Bliss_Street_station"
+  ],
+  "unverified": []
  },
  "715": {
   "section": "W P d x u P W",
   "express": [],
-  "structure": null,
+  "structure": "viaduct",
   "platform_width": null,
   "wall": null,
   "band": null,
@@ -1298,40 +1481,46 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
-  "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+  "floor": {
+   "kind": "concrete",
+   "color": "#8a847a"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#2f5e50",
+   "posts": "#2f5e50",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "concrete",
+   "color": "#d8d0bc",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "highrise"
   ],
-  "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
-  ]
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": null,
+    "desc": "Yumi Heo 'Q is for Queens' (1999)",
+    "colors": []
+   }
+  ],
+  "features": [
+   "skyline_view"
+  ],
+  "note": "Concrete viaduct: beige concrete parapets with gooseneck lamps, green canopy in the centre, big Manhattan/Long Island City skyline ahead looking railroad south.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/40th_Street–Lowery_Street_station"
+  ],
+  "unverified": []
  },
  "716": {
   "section": "W P d x u P W",
   "express": [],
-  "structure": null,
+  "structure": "viaduct",
   "platform_width": null,
   "wall": null,
   "band": null,
@@ -1340,41 +1529,37 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#2f5e50",
+   "posts": "#2f5e50",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "concrete",
+   "color": "#e9e7df",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
   "art": [],
   "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
+  "note": "Concrete viaduct over Queens Boulevard: green canopy steel, cream windscreens with green frames, green girders with red-white striped plates beside the centre track.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/33rd_Street–Rawson_Street_station"
   ],
-  "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
-  ]
+  "unverified": []
  },
  "718": {
-  "section": "W d P u W",
+  "section": "W x P b W",
   "express": [],
-  "structure": null,
-  "platform_width": null,
+  "structure": "elevated",
+  "platform_width": "wide",
   "wall": null,
   "band": null,
   "tablet": null,
@@ -1382,40 +1567,37 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8a8a86"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#b8b4a8",
+   "posts": "#7a8578",
+   "style": null
+  },
   "windscreen": null,
-  "surroundings": null,
+  "surroundings": [
+   "highrise",
+   "city"
+  ],
   "art": [],
-  "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null. Platform arrangement is especially uncertain. Real station is double-decked, one direction per level; section is a one-level simplification.",
+  "features": [
+   "lower_level"
+  ],
+  "note": "Upper level (Flushing-bound): island shared with the BMT Astoria line, 7 on the south side; grey-green steel canopy posts, benches down the middle, glass towers all around. Manhattan-bound is on the lower level.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/Queensboro_Plaza_station"
   ],
   "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
+   "windscreen"
   ]
  },
  "719": {
-  "section": "W d P u W",
+  "section": "W P d u P W",
   "express": [],
-  "structure": null,
+  "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
@@ -1424,370 +1606,492 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#55585a"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#8a7250",
+   "posts": "#2f4a42",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#d8d2c0",
+   "height": "full"
+  },
+  "surroundings": [
+   "highrise",
+   "city"
+  ],
   "art": [],
   "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
+  "note": "Cream windscreen panels and windows in dark green frames, tan-brown canopy underside on green steel with posts by the platform edge, dark grey platform floor, wooden benches; towers around.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/Court_Square–23rd_Street_station",
+   "https://commons.wikimedia.org/wiki/File:Court_Square_Flushing_Line_Platform.jpg",
+   "https://commons.wikimedia.org/wiki/File:KernelIMG_20240509_152643_HDR_01.jpg"
   ],
-  "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
-  ]
+  "unverified": []
  },
  "720": {
   "section": "W P d u P W",
   "express": [],
-  "structure": null,
+  "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#f0efea",
+   "rough": false
+  },
+  "band": {
+   "color": "#7a5a3c",
+   "border": "#b89a58",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#6e5438",
+   "border": "#b89a58",
+   "fg": "#e0c878",
+   "text": "HUNTERS PT. AVE.",
+   "font": "serif"
+  },
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "brown \"HP\" tiles on the trim and columns",
+   "text": "HP",
+   "colors": [
+    "#6e5438",
+    "#e8e4d8"
+   ]
+  },
+  "columns": {
+   "kind": "tiled",
+   "color": "#f0efea",
+   "where": "edge",
+   "spacing": "normal",
+   "letter": "HP"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#8a867c"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#4c4a48"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null. Platform arrangement is especially uncertain.",
+  "note": "Italianate brown tilework: square white wall tile, brown trim with \"HP\" tiles, gold serif \"HUNTERS PT. AVE.\" tablets, white tiled square columns with brown \"HP\" plaques and black bases.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/Hunters_Point_Avenue_station"
   ],
   "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
+   "columns.between"
   ]
  },
  "721": {
-  "section": "W P d u P W",
+  "section": "W P d | u P W",
   "express": [],
-  "structure": null,
+  "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#7a5a30",
+   "border": "#c09a40",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#5a4030",
+   "border": "#c09a40",
+   "fg": "#ffffff",
+   "text": "VERNON-JACKSON AVE'S",
+   "font": "serif"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#dca830",
+   "where": "edge",
+   "spacing": "normal",
+   "between": false
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": "#e4dcc0"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#77756c"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null. Platform arrangement is especially uncertain.",
+  "note": "Yellow columns along the platform edges, black wall between the two tracks, cream ceiling with short arches, gold-brown mosaic trim and brown \"VERNON-JACKSON AVE'S\" tablets on square white tile.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/Vernon_Boulevard–Jackson_Avenue_station"
   ],
-  "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
-  ]
+  "unverified": []
  },
  "723": {
   "section": "W d P u W",
   "express": [],
-  "structure": null,
+  "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": null,
+   "color": "#3f2b26",
+   "rough": false
+  },
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "vault",
+   "color": "#cbc3b2"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#a08a70"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
-  "art": [],
-  "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
+  "art": [
+   {
+    "where": "ceiling",
+    "dir": null,
+    "desc": "V-shaped light installation along the vault",
+    "colors": [
+     "#ffffff"
+    ]
+   }
+  ],
+  "features": [
+   "escalators_on_platform",
+   "deep_tube"
+  ],
+  "note": "Deep single-vault island platform: cream-grey arched ceiling, dark red-brown lower track walls with striped no-clearance boards, tan tile floor with yellow edges, no columns, black hanging signs and stairs up from the middle of the platform.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/Grand_Central–42nd_Street_station",
+   "https://commons.wikimedia.org/wiki/File:7_train_platform_at_Grand_Central.gk.jpg",
+   "https://commons.wikimedia.org/wiki/File:Queens-bound_7_express_train_at_Grand_Central-42nd_Street_June_2026.jpg"
   ],
   "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
    "band",
+   "platform_width",
    "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
+   "wall.tile"
   ]
  },
  "724": {
   "section": "W d P u W",
   "express": [],
-  "structure": null,
+  "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
+  "wall": {
+   "tile": null,
+   "color": "#e8e8e4",
+   "rough": false
+  },
+  "band": {
+   "color": "#c09a40",
+   "border": null,
+   "rows": null,
+   "style": "mosaic"
+  },
   "tablet": null,
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "\"5\" tablets on the trim",
+   "text": "5",
+   "colors": [
+    "#c09a40"
+   ]
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#8c2a26",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#8a8460"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#8a8a84"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null. Platform arrangement is especially uncertain.",
+  "features": [
+   "platform_barriers"
+  ],
+  "note": "Island platform with a row of dark red I-beams along each edge, grey square floor tiles, beamed ceiling under the mezzanine, white track walls with golden mosaic trim and \"5\" tablets.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/42nd_Street–Bryant_Park/Fifth_Avenue_station"
   ],
   "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
+   "wall.tile",
+   "tablet"
   ]
  },
  "725": {
   "section": "W d P u W",
   "express": [],
-  "structure": null,
-  "platform_width": null,
-  "wall": null,
-  "band": null,
+  "structure": "underground",
+  "platform_width": "wide",
+  "wall": {
+   "tile": null,
+   "color": "#dcd8d0",
+   "rough": false
+  },
+  "band": {
+   "color": null,
+   "border": null,
+   "rows": null,
+   "style": "mosaic"
+  },
   "tablet": null,
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "framed white \"TS\" tile in the frieze",
+   "text": "TS",
+   "colors": [
+    "#ffffff"
+   ]
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f7048",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#c9c3b4"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#6f6a63"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
+  "features": [
+   "high_ceiling",
+   "escalators_on_platform"
+  ],
+  "note": "Wide island platform with green riveted I-beam columns down it, grey-brown tile floor, beamed ceiling with strip lights, white track walls with a multicolour frieze and \"TS\" plaques.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/Times_Square–42nd_Street_station",
+   "https://commons.wikimedia.org/wiki/File:Times_Square_-_42nd_Street_-_Flushing_Line_Platform.jpg",
+   "https://commons.wikimedia.org/wiki/File:Times_Sq-42nd_St_td_01.jpg"
   ],
   "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
+   "band.color",
+   "tablet"
   ]
  },
  "726": {
-  "section": "W d P u W",
+  "section": "W b P b W",
   "express": [],
-  "structure": null,
-  "platform_width": null,
-  "wall": null,
+  "structure": "underground",
+  "platform_width": "wide",
+  "wall": {
+   "tile": "large_panel",
+   "color": "#e6e4de",
+   "rough": false
+  },
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "fg": "#ffffff",
+   "text": "34 Street Hudson Yards",
+   "font": "sans"
+  },
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "grey squares with white \"34\" on the wall panels",
+   "text": "34",
+   "colors": [
+    "#8a8a8a",
+    "#ffffff"
+   ]
+  },
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": "#e4e0dc"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#cfc8c4"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
+  "features": [
+   "high_ceiling",
+   "deep_tube"
+  ],
+  "note": "Very wide, column-free deep island platform: white porcelain panel walls with grey squares reading \"34\", white panelled ceiling, pale granite tile floor, broad stairs rising from the middle.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/34th_Street–Hudson_Yards_station"
   ],
   "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
+   "band"
   ]
  },
  "901": {
   "section": "W b P b W",
   "express": [],
-  "structure": null,
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "structure": "underground",
+  "platform_width": "wide",
+  "wall": {
+   "tile": "white_square",
+   "color": "#ecebe3",
+   "rough": false
+  },
+  "band": {
+   "color": null,
+   "border": null,
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#b5ac92",
+   "border": "#7d7a5e",
+   "fg": "#1a1a1a",
+   "text": "GRAND CENTRAL",
+   "font": "serif"
+  },
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "dark red mosaic building emblems flanking the name tablet",
+   "text": null,
+   "colors": [
+    "#8a2f28",
+    "#b5ac92"
+   ]
+  },
+  "columns": {
+   "kind": "tiled",
+   "color": "#ecebe6",
+   "where": "both",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#2b2b29"
+  },
+  "floor": {
+   "kind": "terrazzo",
+   "color": "#a9a9a5"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
+  "note": "Very wide rebuilt island with rows of square white-tiled columns on black bases, pale grey terrazzo floor, dark open beamed ceiling; white tile walls with \"GRAND CENTRAL\" mosaic tablets flanked by red building emblems.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/Grand_Central–42nd_Street_station",
+   "https://commons.wikimedia.org/wiki/File:Grand_Central_Station_42nd_Street_Shuttle_001.jpg",
+   "https://commons.wikimedia.org/wiki/File:MTA_Celebrates_Opening_of_Brand_New_42_Street_Shuttle,_Launch_Welcome_Back_Campaign_(51442436227).jpg"
   ],
   "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
+   "band.color"
   ]
  },
  "902": {
   "section": "W b P b W",
   "express": [],
-  "structure": null,
-  "platform_width": null,
-  "wall": null,
+  "structure": "underground",
+  "platform_width": "wide",
+  "wall": {
+   "tile": null,
+   "color": "#e6e6e0",
+   "rough": false
+  },
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#33363c",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#c8c2a8"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#a4a4a2"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
-  "art": [],
-  "features": [],
-  "note": "Not researched (web-fetch budget ran out). All visual fields left null.",
+  "art": [
+   {
+    "where": "platform_wall",
+    "dir": null,
+    "desc": "Nick Cave 'Equal All' on the island platform: figures in Soundsuits",
+    "colors": []
+   }
+  ],
+  "features": [
+   "curved"
+  ],
+  "note": "Wide rebuilt island between shuttle tracks, curved: black-grey steel columns along the edges, grey tile floor, cream beamed ceiling, white track wall with red-and-white stripes; grey round cast columns on the track 1 side and Nick Cave mosaics.",
   "sources": [
-   "NOT RESEARCHED: no page was read; section is from model background knowledge"
+   "https://en.wikipedia.org/wiki/Times_Square–42nd_Street_station",
+   "https://commons.wikimedia.org/wiki/File:NYCS_42nd_Street_Shuttle_at_Times_Square_October_2023.jpg",
+   "https://commons.wikimedia.org/wiki/File:NYCS_42nd_Street_Shuttle_at_Times_Square.jpg",
+   "https://commons.wikimedia.org/wiki/File:MTA_Celebrates_Opening_of_Brand_New_42_Street_Shuttle,_Launch_Welcome_Back_Campaign_(51443193581).jpg"
   ],
   "unverified": [
-   "section",
-   "express",
-   "structure",
-   "platform_width",
-   "wall",
    "band",
+   "columns.between",
    "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "canopy",
-   "windscreen",
-   "surroundings",
-   "art",
-   "features"
+   "wall.tile"
   ]
  }
 }

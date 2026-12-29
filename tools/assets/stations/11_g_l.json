@@ -4,43 +4,52 @@
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e2ded2",
+   "rough": false
+  },
   "band": {
-   "color": "#2f7d4f",
-   "border": null,
+   "color": "#2f6b4a",
+   "border": "#111111",
    "rows": null,
    "style": "solid"
   },
   "tablet": null,
-  "caption": null,
+  "caption": {
+   "text": "21",
+   "style": "white_on_black"
+  },
   "plaque": null,
   "columns": {
-   "kind": null,
-   "color": "#3b2352",
-   "where": null,
+   "kind": "ibeam",
+   "color": "#2f4f45",
+   "where": "edge",
    "spacing": null
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#bdb8a8"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#8d8a84"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "Island platform with the G's green trim and dark purple columns (name often signed '21 Street-Van Alst').",
+  "features": [
+   "curved"
+  ],
+  "note": "Curved island platform with hunter green (formerly violet) I-beams along both edges; green trim with black border and white-on-black '21' captions; wall tile badly water-damaged. Name signed '21 St-Van Alst'.",
   "sources": [
+   "https://en.wikipedia.org/wiki/21st_Street_station_(IND_Crosstown_Line)",
    "https://subwaynut.com/ind/21g/index.php"
   ],
   "unverified": [
    "platform_width",
-   "wall",
-   "tablet",
-   "caption",
-   "plaque",
-   "ceiling",
-   "floor",
-   "art",
-   "features"
+   "tablet"
   ]
  },
  "G26": {
@@ -48,42 +57,57 @@
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece9e0",
+   "rough": false
+  },
   "band": {
-   "color": "#2f7d4f",
+   "color": "#2f6b4a",
    "border": "#111111",
    "rows": null,
    "style": "solid"
   },
-  "tablet": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#111111",
+   "border": "#2f6b4a",
+   "fg": "#ffffff",
+   "text": "GREENPOINT AVE.",
+   "font": "sans"
+  },
   "caption": {
    "text": "GREENPT",
-   "style": null
+   "style": "white_on_black"
   },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#1c1e20",
+   "where": "edge",
+   "spacing": null,
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#c9c2ae"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#77736d"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Green trim line with black border, 'GREENPT' written directly below it; some wall tiles missing; elevators added 2020.",
+  "note": "Green trim with black border, mosaic 'GREENPOINT AVE.' tablets, 'GREENPT' captions; I-beams repainted black (2024); dark columns between the tracks.",
   "sources": [
+   "https://en.wikipedia.org/wiki/Greenpoint_Avenue_station",
    "https://subwaynut.com/ind/greenpointg/index.php"
   ],
   "unverified": [
-   "platform_width",
-   "wall",
-   "tablet",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "section"
+   "platform_width"
   ]
  },
  "G28": {
@@ -91,7 +115,11 @@
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece9e0",
+   "rough": false
+  },
   "band": {
    "color": "#2f7d4f",
    "border": "#111111",
@@ -99,127 +127,160 @@
    "style": "solid"
   },
   "tablet": {
-   "style": null,
+   "style": "mosaic",
    "bg": "#111111",
    "border": "#2f7d4f",
    "fg": "#ffffff",
-   "text": "NASSAU AV."
+   "text": "NASSAU AVE.",
+   "font": "sans"
   },
   "caption": {
    "text": "NASSAU",
-   "style": null
+   "style": "white_on_black"
   },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f7a5c",
+   "where": "edge",
+   "spacing": null,
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#c9c2ae"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#6f665a"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Green trim with black border and 'NASSAU' below it; name tablets are white on black with a green border.",
+  "note": "Green trim with black border and 'NASSAU' captions; green I-beams on the platforms, dark brown-black columns between the tracks.",
   "sources": [
+   "https://en.wikipedia.org/wiki/Nassau_Avenue_station",
    "https://subwaynut.com/ind/nassaug/index.php"
   ],
   "unverified": [
-   "platform_width",
-   "wall",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "tablet.text",
-   "tablet.style"
+   "platform_width"
   ]
  },
  "G29": {
-  "section": "W P d c u P W",
+  "section": "W P d u P W",
   "express": [],
   "structure": "underground",
   "platform_width": "narrow",
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e8e2",
+   "rough": false
+  },
   "band": {
-   "color": "#2f7d4f",
+   "color": "#5f8a6a",
    "border": null,
    "rows": null,
    "style": "solid"
   },
   "tablet": {
-   "style": null,
-   "bg": "#2f7d4f",
-   "border": null,
-   "fg": null,
-   "text": "METROPOLITAN AVE. GRAND STREET"
+   "style": "mosaic",
+   "bg": "#1d1d1b",
+   "border": "#5f8a6a",
+   "fg": "#ffffff",
+   "text": "METROPOLITAN AVE. GRAND STREET",
+   "font": "sans"
   },
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#1f5540",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#d6d4ca"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#b0a898"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Narrow side platforms (especially the southern end) with low ceilings, green trim, green name tablets reading Metropolitan Ave with Grand Street in smaller letters; renovated 1999-2000, platform elevators 2024.",
+  "note": "White square tile with a green trim line, black mosaic tablets \"METROPOLITAN AVE. / GRAND STREET\" framed in green, dark green I-beams near the platform edge, tiled floor. Renovated 1999-2000.",
   "sources": [
-   "https://subwaynut.com/ct/metropolitang/index.php"
+   "https://en.wikipedia.org/wiki/Metropolitan_Avenue/Lorimer_Street_station",
+   "https://subwaynut.com/ct/metropolitang/index.php",
+   "https://commons.wikimedia.org/wiki/File:Metropolitan_Avenue_Southbound_IND_Crosstown_Line_Platform,_November_2024.jpg",
+   "https://commons.wikimedia.org/wiki/File:IND_Crosstown_Metropolitan_Avenue_Northbound_Platform.jpg"
   ],
   "unverified": [
-   "wall",
    "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features"
-  ]
+   "columns.between"
+  ],
+  "bench": "wood"
  },
  "G30": {
   "section": "W P d c u P W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece9e0",
+   "rough": false
+  },
   "band": {
-   "color": "#2f7d4f",
-   "border": null,
+   "color": "#86b58c",
+   "border": "#111111",
    "rows": null,
    "style": "solid"
   },
-  "tablet": null,
-  "caption": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#111111",
+   "border": "#86b58c",
+   "fg": "#ffffff",
+   "text": "BROADWAY",
+   "font": "sans"
+  },
+  "caption": {
+   "text": "BROADWAY",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#3d5665",
+   "where": "edge",
+   "spacing": null,
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#3a3834"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#6e6a64"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Station page not read (fetch budget ran out); green trim per the source that every G station has it. Track layout is from memory.",
+  "note": "Light green trim with black border, 'BROADWAY' captions; all I-beams dark grey-blue on platforms, dark steel columns between tracks. One icon tile misspells 'BRODAWAY'.",
   "sources": [
-   "https://subwaynut.com/subway_lines/g/index.php",
-   "https://subwaynut.com/ind/21g/index.php"
+   "https://en.wikipedia.org/wiki/Broadway_station_(IND_Crosstown_Line)"
   ],
   "unverified": [
-   "platform_width",
-   "wall",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "section",
-   "structure"
+   "platform_width"
   ]
  },
  "G31": {
@@ -227,42 +288,58 @@
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#efece6",
+   "rough": false
+  },
   "band": {
-   "color": "#2f7d4f",
-   "border": null,
+   "color": "#93b89a",
+   "border": "#2f6357",
    "rows": null,
    "style": "solid"
   },
-  "tablet": null,
-  "caption": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#4f8a6c",
+   "border": "#93b89a",
+   "fg": "#ffffff",
+   "text": "FLUSHING AVE.",
+   "font": "sans"
+  },
+  "caption": {
+   "text": "FLUSHING AVE",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#a8853f",
+   "where": "edge",
+   "spacing": null,
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#b5ab90"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#6d6258"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "Station page not read (fetch budget ran out); green trim per the source that every G station has it. Track layout is from memory.",
+  "features": [
+   "curved"
+  ],
+  "note": "Curved platforms; sage-green trim on a dark green border, green mosaic 'FLUSHING AVE.' tablets, mustard-yellow I-beams.",
   "sources": [
-   "https://subwaynut.com/subway_lines/g/index.php",
-   "https://subwaynut.com/ind/21g/index.php"
+   "https://en.wikipedia.org/wiki/Flushing_Avenue_station_(IND_Crosstown_Line)"
   ],
   "unverified": [
-   "platform_width",
-   "wall",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "section",
-   "structure"
+   "platform_width"
   ]
  },
  "G32": {
@@ -270,128 +347,164 @@
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece9e0",
+   "rough": false
+  },
   "band": {
-   "color": "#2f7d4f",
-   "border": null,
+   "color": "#8db894",
+   "border": "#2f6b4a",
    "rows": null,
    "style": "solid"
   },
-  "tablet": null,
-  "caption": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#2f6b4a",
+   "border": "#8db894",
+   "fg": "#ffffff",
+   "text": "MYRTLE - WILLOUGHBY AV.",
+   "font": "sans"
+  },
+  "caption": {
+   "text": "MYRTLE / WILLOUGHBY",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2e3060",
+   "where": "edge",
+   "spacing": null,
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#bfb8a2"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#77736b"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Station page not read (fetch budget ran out); green trim per the source that every G station has it. Track layout is from memory.",
+  "note": "Light green trim on dark green, large two-line 'MYRTLE - WILLOUGHBY AV.' mosaics, navy blue I-beams; stairs down to a crossunder on the platforms.",
   "sources": [
-   "https://subwaynut.com/subway_lines/g/index.php",
-   "https://subwaynut.com/ind/21g/index.php"
+   "https://en.wikipedia.org/wiki/Myrtle–Willoughby_Avenues_station"
   ],
   "unverified": [
-   "platform_width",
-   "wall",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "section",
-   "structure"
+   "platform_width"
   ]
  },
  "G33": {
-  "section": "W P d x u P W",
+  "section": "W d P x P u W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece9e0",
+   "rough": false
+  },
   "band": {
-   "color": "#2f7d4f",
-   "border": null,
+   "color": "#8db894",
+   "border": "#2f6b4a",
    "rows": null,
    "style": "solid"
   },
   "tablet": null,
-  "caption": null,
+  "caption": {
+   "text": "BEDFORD / NOSTRAND",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2c6654",
+   "where": "center",
+   "spacing": null,
+   "between": false
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#26262a"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#6f6d69"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Station page not read (fetch budget ran out); green trim per the source that every G station has it. Track layout is from memory.",
+  "note": "Two island platforms around an unused middle layup track; trim only on the outer track walls (light green, dark green border, black base), captions alternate BEDFORD / NOSTRAND; green I-beams (formerly red), none between tracks.",
   "sources": [
-   "https://subwaynut.com/subway_lines/g/index.php",
-   "https://subwaynut.com/ind/21g/index.php"
+   "https://en.wikipedia.org/wiki/Bedford–Nostrand_Avenues_station"
   ],
   "unverified": [
    "platform_width",
-   "wall",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "section",
-   "structure"
+   "tablet"
   ]
  },
  "G34": {
-  "section": "W P d c u P W",
+  "section": "W P d c o c u P W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece9e0",
+   "rough": false
+  },
   "band": {
-   "color": "#2f7d4f",
-   "border": null,
+   "color": "#8db894",
+   "border": "#1f4d3a",
    "rows": null,
    "style": "solid"
   },
-  "tablet": null,
-  "caption": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#1f4d3a",
+   "border": "#8db894",
+   "fg": "#ffffff",
+   "text": "CLASSON AVE.",
+   "font": "sans"
+  },
+  "caption": {
+   "text": "CLASSON",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#245a4c",
+   "where": "edge",
+   "spacing": null,
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#26262a"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#77726a"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Station page not read (fetch budget ran out); green trim per the source that every G station has it. Track layout is from memory. The G line page says Classon Av was not designed like the others.",
+  "note": "Side platforms with a wide empty trackway for an unbuilt centre track between rows of dark columns; hunter green I-beams (formerly dark blue); green trim and 'CLASSON AVE.' tablets.",
   "sources": [
-   "https://subwaynut.com/subway_lines/g/index.php",
-   "https://subwaynut.com/ind/21g/index.php"
+   "https://en.wikipedia.org/wiki/Classon_Avenue_station"
   ],
   "unverified": [
-   "platform_width",
-   "wall",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "section",
-   "structure"
+   "platform_width"
   ]
  },
  "G35": {
@@ -399,42 +512,56 @@
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece9e0",
+   "rough": false
+  },
   "band": {
-   "color": "#2f7d4f",
-   "border": null,
+   "color": "#8db894",
+   "border": "#1f4d3a",
    "rows": null,
    "style": "solid"
   },
-  "tablet": null,
-  "caption": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#2f6b4a",
+   "border": "#8db894",
+   "fg": "#ffffff",
+   "text": "CLINTON - WASHINGTON AV.",
+   "font": "sans"
+  },
+  "caption": {
+   "text": "CLINTON / WASHINGTON",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2a5f4c",
+   "where": "edge",
+   "spacing": null,
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#c9c2ae"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Station page not read (fetch budget ran out); green trim per the source that every G station has it. Track layout is from memory.",
+  "note": "Two-line 'CLINTON - WASHINGTON AV.' mosaics on dark green, captions alternate CLINTON / WASHINGTON; hunter green I-beams (formerly yellow).",
   "sources": [
-   "https://subwaynut.com/subway_lines/g/index.php",
-   "https://subwaynut.com/ind/21g/index.php"
+   "https://en.wikipedia.org/wiki/Clinton–Washington_Avenues_station_(IND_Crosstown_Line)"
   ],
   "unverified": [
-   "platform_width",
-   "wall",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "section",
-   "structure"
+   "platform_width"
   ]
  },
  "G36": {
@@ -442,909 +569,1296 @@
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece9e0",
+   "rough": false
+  },
   "band": {
-   "color": "#2f7d4f",
-   "border": null,
+   "color": "#8fb884",
+   "border": "#1f4d3a",
    "rows": null,
    "style": "solid"
   },
-  "tablet": null,
-  "caption": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#3f7a5a",
+   "border": "#9cc48a",
+   "fg": "#ffffff",
+   "text": "FULTON ST.",
+   "font": "sans"
+  },
+  "caption": {
+   "text": "FULTON",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2b3742",
+   "where": "edge",
+   "spacing": null,
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#cfccc0"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#77736d"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Station page not read (fetch budget ran out); green trim per the source that every G station has it. Track layout is from memory.",
+  "note": "Lime-to-sage green trim with dark green border, 'FULTON ST.' mosaics and black 'FULTON' captions; columns look dark charcoal-blue in a December 2025 photo (article says blue).",
   "sources": [
-   "https://subwaynut.com/subway_lines/g/index.php",
-   "https://subwaynut.com/ind/21g/index.php"
+   "https://en.wikipedia.org/wiki/Fulton_Street_station_(IND_Crosstown_Line)"
   ],
   "unverified": [
-   "platform_width",
-   "wall",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "section",
-   "structure"
+   "platform_width"
   ]
  },
  "L01": {
   "section": "W d P u W",
   "express": [],
-  "structure": null,
+  "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e8e3d2",
+   "rough": false
+  },
+  "band": {
+   "color": "#a98f55",
+   "border": "#6e2420",
+   "rows": null,
+   "style": "mosaic"
+  },
   "tablet": null,
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
+  "plaque": {
+   "desc": "hexagonal mosaic tablet in the tile band",
+   "text": "8",
+   "colors": [
+    "#2f7f74",
+    "#ffffff"
+   ]
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#8a2a2c",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#c9bfa0"
+  },
   "floor": null,
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "NOT RESEARCHED: fetch budget ran out before any station page was read. Section is an unchecked placeholder from memory.",
+  "features": [
+   "platform_barriers"
+  ],
+  "note": "White tile divided into tall panels by dark red lines, tan/olive quilt mosaic band with hexagonal \"8\" tablets, black base with red-and-white diagonal stripes on the track wall; dark red columns by the stairs. Bumper blocks at the west end.",
   "sources": [
-   "https://subwaynut.com/subway_lines/l/index.php"
+   "https://en.wikipedia.org/wiki/14th_Street/Eighth_Avenue_station",
+   "https://commons.wikimedia.org/wiki/File:8th_Avenue_Station.jpg",
+   "https://commons.wikimedia.org/wiki/File:Eighth_Avenue_wall_vc.jpg"
   ],
   "unverified": [
-   "structure",
    "platform_width",
-   "wall",
-   "band",
    "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
    "floor",
-   "art",
-   "features",
-   "section",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "art"
   ]
  },
  "L02": {
   "section": "W d P u W",
   "express": [],
-  "structure": null,
+  "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece9e0",
+   "rough": false
+  },
+  "band": {
+   "color": "#8a7a4e",
+   "border": "#6f9c94",
+   "rows": null,
+   "style": "mosaic"
+  },
   "tablet": null,
   "caption": null,
-  "plaque": null,
+  "plaque": {
+   "desc": "hexagonal mosaic tablet in the tile band",
+   "text": "6",
+   "colors": [
+    "#5d6f8c",
+    "#e0dcc8",
+    "#8a7a4e"
+   ]
+  },
   "columns": null,
-  "ceiling": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#2a2a2c"
+  },
   "floor": null,
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "NOT RESEARCHED: fetch budget ran out before any station page was read. Section is an unchecked placeholder from memory.",
+  "note": "Both track walls: white square tile panels between exposed dark steel I-beams, earthy olive/ochre/tan mosaic band with light green and blue, '6' tablets.",
   "sources": [
-   "https://subwaynut.com/subway_lines/l/index.php"
+   "https://en.wikipedia.org/wiki/14th_Street/Sixth_Avenue_station"
   ],
   "unverified": [
-   "structure",
    "platform_width",
-   "wall",
-   "band",
    "tablet",
-   "caption",
-   "plaque",
    "columns",
-   "ceiling",
    "floor",
-   "art",
-   "features",
-   "section",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "art"
   ]
  },
  "L03": {
   "section": "W d P u W",
   "express": [],
-  "structure": null,
+  "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece9e0",
+   "rough": false
+  },
+  "band": {
+   "color": "#a98f58",
+   "border": "#3f6b4a",
+   "rows": null,
+   "style": "mosaic"
+  },
   "tablet": null,
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "hexagonal mosaic tablet in the tile band",
+   "text": "U",
+   "colors": [
+    "#6b5a3a",
+    "#c9b27a",
+    "#3f6b4a"
+   ]
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#c89128",
+   "where": "edge",
+   "spacing": "normal",
+   "between": false
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#b8b29c"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#77756f"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "NOT RESEARCHED: fetch budget ran out before any station page was read. Section is an unchecked placeholder from memory.",
+  "note": "Island platform with ochre-yellow riveted I-beams near the edges; track walls are white tile panels framed in narrow green tile between steel I-beams, multicolour frieze with 'U' hexagons.",
   "sources": [
-   "https://subwaynut.com/subway_lines/l/index.php"
+   "https://en.wikipedia.org/wiki/14th_Street–Union_Square_station"
   ],
   "unverified": [
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "section",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "tablet"
   ]
  },
  "L05": {
   "section": "W P d c u P W",
   "express": [],
-  "structure": null,
+  "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece9e0",
+   "rough": false
+  },
+  "band": {
+   "color": "#a3946a",
+   "border": "#6f6a52",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#8c8260",
+   "border": "#b8a878",
+   "fg": "#ffffff",
+   "text": "THIRD AVE",
+   "font": "serif"
+  },
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "hexagonal mosaic tablet in the tile band",
+   "text": "3",
+   "colors": [
+    "#6f6a52",
+    "#e0d8b8"
+   ]
+  },
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null,
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#c9c2ae"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#8a857a"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "NOT RESEARCHED: fetch budget ran out before any station page was read. Section is an unchecked placeholder from memory.",
+  "features": [
+   "platform_barriers"
+  ],
+  "note": "Columnless side platforms with a row of black steel columns between the tracks; earth-tone mosaic band, 'THIRD AVE' serif tablets, '3' tablets.",
   "sources": [
-   "https://subwaynut.com/subway_lines/l/index.php"
+   "https://en.wikipedia.org/wiki/Third_Avenue_station_(BMT_Canarsie_Line)"
   ],
   "unverified": [
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "section",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "platform_width"
   ]
  },
  "L06": {
   "section": "W P d c u P W",
   "express": [],
-  "structure": null,
+  "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece9e0",
+   "rough": false
+  },
+  "band": {
+   "color": "#7f7c62",
+   "border": "#3d5a86",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#3d5a96",
+   "border": "#8a8458",
+   "fg": "#ffffff",
+   "text": "FIRST AVE",
+   "font": "serif"
+  },
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "hexagonal mosaic tablet in the tile band",
+   "text": "1",
+   "colors": [
+    "#3d5a96",
+    "#e0d8b8"
+   ]
+  },
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null,
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#c9c2ae"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#77756f"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
-  "art": [],
-  "features": [],
-  "note": "NOT RESEARCHED: fetch budget ran out before any station page was read. Section is an unchecked placeholder from memory.",
+  "art": [
+   {
+    "where": "platform_wall",
+    "dir": null,
+    "desc": "'Queens of the Night' mosaics of dancing figures on sapphire blue at the platform-level east entrances",
+    "colors": [
+     "#1f3f9a",
+     "#e0b060",
+     "#c0486a"
+    ]
+   }
+  ],
+  "features": [
+   "platform_barriers"
+  ],
+  "note": "Columnless side platforms, black steel columns between tracks; white-on-blue 'FIRST AVE' serif mosaics, olive/blue mosaic band with '1' tablets.",
   "sources": [
-   "https://subwaynut.com/subway_lines/l/index.php"
+   "https://en.wikipedia.org/wiki/First_Avenue_station_(BMT_Canarsie_Line)"
   ],
   "unverified": [
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "section",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "platform_width"
   ]
  },
  "L08": {
   "section": "W d P u W",
   "express": [],
-  "structure": null,
+  "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece9e0",
+   "rough": false
+  },
+  "band": {
+   "color": "#6e5c38",
+   "border": "#3f6b45",
+   "rows": null,
+   "style": "mosaic"
+  },
   "tablet": null,
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "hexagonal mosaic tablet in the tile band",
+   "text": "B",
+   "colors": [
+    "#6e5c38",
+    "#3f6b45",
+    "#e0d8b8"
+   ]
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#3f6e52",
+   "where": "edge",
+   "spacing": "normal",
+   "between": false
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#b9b09a"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#9a958a"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "NOT RESEARCHED: fetch budget ran out before any station page was read. Section is an unchecked placeholder from memory.",
+  "features": [
+   "platform_barriers"
+  ],
+  "note": "Island platform with green I-beams along both edges (some wrapped in art/ad panels); white tiled track walls, brown-and-green geometric mosaic with 'B' ornaments.",
   "sources": [
-   "https://subwaynut.com/subway_lines/l/index.php"
+   "https://en.wikipedia.org/wiki/Bedford_Avenue_station"
   ],
   "unverified": [
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "section",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "tablet"
   ]
  },
  "L10": {
   "section": "W P d c u P W",
   "express": [],
-  "structure": null,
+  "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e8e8e2",
+   "rough": false
+  },
   "band": null,
-  "tablet": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#4f4628",
+   "border": "#8a7a3c",
+   "fg": "#ddd3a8",
+   "text": "LORIMER ST.",
+   "font": "serif"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#62806a",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#77736a"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#8d8a82"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "NOT RESEARCHED: fetch budget ran out before any station page was read. Section is an unchecked placeholder from memory.",
+  "features": [
+   "platform_barriers"
+  ],
+  "note": "White tile side platforms with olive-brown mosaic \"LORIMER ST.\" tablets, sage-green I-beams set back from the yellow edge, dark columns between the tracks, beamed ceiling.",
   "sources": [
-   "https://subwaynut.com/subway_lines/l/index.php"
+   "https://en.wikipedia.org/wiki/Metropolitan_Avenue/Lorimer_Street_station",
+   "https://commons.wikimedia.org/wiki/File:Lorimer_Street_BMT_IMG_9155.JPG"
   ],
   "unverified": [
-   "structure",
    "platform_width",
-   "wall",
    "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
    "art",
-   "features",
-   "section",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "plaque"
   ]
  },
  "L11": {
   "section": "W P d c u P W",
   "express": [],
-  "structure": null,
+  "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece9e0",
+   "rough": false
+  },
+  "band": {
+   "color": "#94785a",
+   "border": "#5a5f7a",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#4f5578",
+   "border": "#94785a",
+   "fg": "#ffffff",
+   "text": "GRAHAM AVE",
+   "font": "serif"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null,
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#26262a"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#837a6e"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "NOT RESEARCHED: fetch budget ran out before any station page was read. Section is an unchecked placeholder from memory.",
+  "note": "Columnless side platforms with black steel columns between the tracks, white tile walls with a mosaic band and serif name mosaics.",
   "sources": [
-   "https://subwaynut.com/subway_lines/l/index.php"
+   "https://en.wikipedia.org/wiki/Graham_Avenue_station"
   ],
   "unverified": [
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
    "features",
-   "section",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "plaque"
   ]
  },
  "L12": {
   "section": "W P d c u P W",
   "express": [],
-  "structure": null,
+  "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece9e0",
+   "rough": false
+  },
+  "band": {
+   "color": "#8a8f8a",
+   "border": "#5fa89c",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#5a3f2a",
+   "border": "#4f7a45",
+   "fg": "#ffffff",
+   "text": "GRAND ST.",
+   "font": "serif"
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null,
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#77756e"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#5f5d5a"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
-  "art": [],
-  "features": [],
-  "note": "NOT RESEARCHED: fetch budget ran out before any station page was read. Section is an unchecked placeholder from memory.",
+  "art": [
+   {
+    "where": "platform_wall",
+    "dir": null,
+    "desc": "'Gratitudes off Grand' 40-foot mosaic-glass panels, one on each platform",
+    "colors": [
+     "#d8602f",
+     "#2f8fa0",
+     "#e0b040",
+     "#6a3f8a"
+    ]
+   }
+  ],
+  "features": [
+   "platform_barriers"
+  ],
+  "note": "Columnless side platforms (columns only near the centre fare control), black columns between tracks; grey mosaic band with aqua, orange and ochre; brown 'GRAND ST.' tablets with yellow and green borders.",
   "sources": [
-   "https://subwaynut.com/subway_lines/l/index.php"
+   "https://en.wikipedia.org/wiki/Grand_Street_station_(BMT_Canarsie_Line)"
   ],
   "unverified": [
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "section",
-   "canopy",
-   "windscreen",
-   "surroundings"
-  ]
+   "plaque"
+  ],
+  "bench": "wood"
  },
  "L13": {
-  "section": "W d P u W",
+  "section": "W P d c u P W",
   "express": [],
-  "structure": null,
+  "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece9e0",
+   "rough": false
+  },
+  "band": {
+   "color": "#6fa8c0",
+   "border": "#2f5f9a",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#4a5590",
+   "border": "#b8925a",
+   "fg": "#ffffff",
+   "text": "MONTROSE AVE",
+   "font": "serif"
+  },
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "hexagonal mosaic tablet in the tile band",
+   "text": "M",
+   "colors": [
+    "#2f5f9a",
+    "#e8d080",
+    "#b05a78"
+   ]
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f62a8",
+   "where": "edge",
+   "spacing": null,
+   "between": true
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": "#a8946a"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#7a6e5c"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "NOT RESEARCHED: fetch budget ran out before any station page was read. Section is an unchecked placeholder from memory.",
+  "features": [
+   "platform_barriers"
+  ],
+  "note": "Blue I-beams along both side platforms and dark columns between tracks; vivid pastel cut-porcelain band with blue edge stripes, 'MONTROSE AVE' blue mosaics, hexagon 'M' tablets.",
   "sources": [
-   "https://subwaynut.com/subway_lines/l/index.php"
+   "https://en.wikipedia.org/wiki/Montrose_Avenue_station"
   ],
   "unverified": [
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "section",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "platform_width"
   ]
  },
  "L14": {
-  "section": "W d P u W",
+  "section": "W P d c u P W",
   "express": [],
-  "structure": null,
+  "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece9e0",
+   "rough": false
+  },
+  "band": {
+   "color": "#8a6e48",
+   "border": "#c0a06a",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#7a5c3c",
+   "border": "#b89a6a",
+   "fg": "#ffffff",
+   "text": "MORGAN AVE",
+   "font": "serif"
+  },
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "hexagonal mosaic tablet in the tile band",
+   "text": "M",
+   "colors": [
+    "#7a5c3c",
+    "#e0d0a8"
+   ]
+  },
+  "columns": {
+   "kind": "tiled",
+   "color": "#ecebe4",
+   "where": "edge",
+   "spacing": null,
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#c9c2ae"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#77756f"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "NOT RESEARCHED: fetch budget ran out before any station page was read. Section is an unchecked placeholder from memory.",
+  "features": [
+   "platform_barriers"
+  ],
+  "note": "Square white-tiled columns with mosaic 'MORGAN AVE' name plates; earth-tone brown/tan/orange band and serif name mosaics; 'M' tablets.",
   "sources": [
-   "https://subwaynut.com/subway_lines/l/index.php"
+   "https://en.wikipedia.org/wiki/Morgan_Avenue_station"
   ],
   "unverified": [
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "section",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "platform_width"
   ]
  },
  "L15": {
-  "section": "W d P u W",
+  "section": "W P d c u P W",
   "express": [],
-  "structure": null,
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "structure": "underground",
+  "platform_width": "narrow",
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece9e0",
+   "rough": false
+  },
+  "band": {
+   "color": "#4f4a72",
+   "border": "#8a5a30",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#453f68",
+   "border": "#c49a3a",
+   "fg": "#ffffff",
+   "text": "JEFFERSON ST",
+   "font": "serif"
+  },
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "hexagonal mosaic tablet in the tile band",
+   "text": "J",
+   "colors": [
+    "#2f4f90",
+    "#e8dcb0"
+   ]
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#24427a",
+   "where": "edge",
+   "spacing": null,
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#c9c2ae"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#6e6258"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "NOT RESEARCHED: fetch budget ran out before any station page was read. Section is an unchecked placeholder from memory.",
-  "sources": [
-   "https://subwaynut.com/subway_lines/l/index.php"
+  "features": [
+   "platform_barriers"
   ],
-  "unverified": [
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "section",
-   "canopy",
-   "windscreen",
-   "surroundings"
-  ]
+  "note": "12-foot side platforms with blue I-beams; blue-and-brown mosaic band with yellow accents, 'JEFFERSON ST' serif mosaic, 'J' tablets on blue.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jefferson_Street_station"
+  ],
+  "unverified": []
  },
  "L16": {
-  "section": "W d P u W",
+  "section": "W P d c u P W",
   "express": [],
-  "structure": null,
+  "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece9e0",
+   "rough": false
+  },
+  "band": {
+   "color": "#6a7a48",
+   "border": "#c4a04a",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": null,
+   "border": null,
+   "fg": null,
+   "text": null
+  },
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "hexagonal mosaic tablet in the tile band",
+   "text": "D",
+   "colors": [
+    "#4a6a5a",
+    "#e0cc80"
+   ]
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#23438a",
+   "where": "edge",
+   "spacing": null,
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#c9c2ae"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#706a60"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "NOT RESEARCHED: fetch budget ran out before any station page was read. Section is an unchecked placeholder from memory.",
+  "features": [
+   "platform_barriers"
+  ],
+  "note": "Blue I-beams on both side platforms, black columns between tracks; mosaic band green/blue with yellow and tan, 'D' tablets; wooden benches.",
   "sources": [
-   "https://subwaynut.com/subway_lines/l/index.php"
+   "https://en.wikipedia.org/wiki/DeKalb_Avenue_station_(BMT_Canarsie_Line)"
   ],
   "unverified": [
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "section",
-   "canopy",
-   "windscreen",
-   "surroundings"
-  ]
+   "tablet.text",
+   "tablet.bg",
+   "tablet.border",
+   "tablet.fg"
+  ],
+  "bench": "wood"
  },
  "L17": {
   "section": "W d P u W",
   "express": [],
-  "structure": null,
+  "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e2ddcc",
+   "rough": false
+  },
+  "band": {
+   "color": "#9a4a38",
+   "border": "#33306a",
+   "rows": null,
+   "style": "mosaic"
+  },
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#566a72",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#d9d4c8"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#8f8b86"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "NOT RESEARCHED: fetch budget ran out before any station page was read. Section is an unchecked placeholder from memory.",
+  "features": [
+   "platform_barriers"
+  ],
+  "note": "Island platform with blue-grey riveted steel columns down the middle and wooden benches; trackside walls are cream tile with a brown-gold mosaic band and a black lower dado; hanging black \"Myrtle-Wyckoff Avs\" signs.",
   "sources": [
-   "https://subwaynut.com/subway_lines/l/index.php"
+   "https://en.wikipedia.org/wiki/Myrtle–Wyckoff_Avenues_station",
+   "https://commons.wikimedia.org/wiki/File:Myrtle–Wyckoff_Avenues_-_Canarsie_Platform.jpg",
+   "https://commons.wikimedia.org/wiki/File:Myrtle_Wyckoff_BMT_Canarsie_Line_platform.JPG"
   ],
   "unverified": [
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
    "art",
-   "features",
-   "section",
-   "canopy",
-   "windscreen",
-   "surroundings"
-  ]
+   "plaque"
+  ],
+  "bench": "wood"
  },
  "L19": {
-  "section": "W d P u W",
+  "section": "W P d c u P W",
   "express": [],
-  "structure": null,
+  "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece9e0",
+   "rough": false
+  },
+  "band": {
+   "color": "#2f6a72",
+   "border": "#5a8a4a",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#263f7a",
+   "border": "#4f8a50",
+   "fg": "#d8b84a",
+   "text": "HALSEY ST.",
+   "font": "serif"
+  },
   "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "plaque": {
+   "desc": "hexagonal mosaic tablet in the tile band",
+   "text": "H",
+   "colors": [
+    "#263f7a",
+    "#c8a848"
+   ]
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#1c1c1e",
+   "where": "edge",
+   "spacing": null,
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#26262a"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "NOT RESEARCHED: fetch budget ran out before any station page was read. Section is an unchecked placeholder from memory.",
+  "features": [
+   "platform_barriers"
+  ],
+  "note": "Offset side platforms; blue-and-green mosaic band with 'H' tablets, gold-on-blue 'HALSEY ST.' mosaics; columns look black in the photo although the article says yellow.",
   "sources": [
-   "https://subwaynut.com/subway_lines/l/index.php"
+   "https://en.wikipedia.org/wiki/Halsey_Street_station_(BMT_Canarsie_Line)"
   ],
   "unverified": [
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
    "floor",
-   "art",
-   "features",
-   "section",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "columns.color"
   ]
  },
  "L20": {
-  "section": "W d P u W",
+  "section": "W P b W",
   "express": [],
-  "structure": null,
+  "structure": "elevated",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "concrete",
+   "color": "#b8ad96",
+   "rough": false
+  },
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null,
+   "between": false
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#77746e"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#3f463c",
+   "posts": "#6f9a86",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "concrete",
+   "color": "#b8ad96",
+   "height": "full"
+  },
+  "surroundings": [
+   "cemetery",
+   "trees"
+  ],
   "art": [],
-  "features": [],
-  "note": "NOT RESEARCHED: fetch budget ran out before any station page was read. Section is an unchecked placeholder from memory.",
+  "features": [
+   "lower_level",
+   "platform_barriers",
+   "adjacent_railroad"
+  ],
+  "note": "Stacked: the upper (Canarsie-bound) platform is outdoors with a full canopy on curved pale green steel brackets from a beige concrete wall, facing a fence and Most Holy Trinity Cemetery. The Manhattan-bound level below is tiled, with a multicolour mosaic band edged in green and a dark bare trackside wall.",
   "sources": [
-   "https://subwaynut.com/subway_lines/l/index.php"
+   "https://en.wikipedia.org/wiki/Wilson_Avenue_station"
   ],
   "unverified": [
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "section",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "platform_width"
   ]
  },
  "L21": {
-  "section": "W d P u W",
+  "section": "W P d c u P W",
   "express": [],
-  "structure": null,
+  "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#efe9da",
+   "rough": false
+  },
+  "band": {
+   "color": "#9a7458",
+   "border": "#c8a868",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#6e5540",
+   "border": "#c0a078",
+   "fg": "#ffffff",
+   "text": null
+  },
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "tiled",
+   "color": "#ece6d4",
+   "where": "edge",
+   "spacing": null,
+   "between": true
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": "#b8a888"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#6a5c4c"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "NOT RESEARCHED: fetch budget ran out before any station page was read. Section is an unchecked placeholder from memory.",
+  "features": [
+   "curved",
+   "platform_barriers",
+   "tile_columns_letters"
+  ],
+  "note": "Curved side platforms with square white-tiled columns carrying brown 'BUSHWICK ABERDEEN' mosaics; tan, peach, mauve and brown porcelain mosaic band.",
   "sources": [
-   "https://subwaynut.com/subway_lines/l/index.php"
+   "https://en.wikipedia.org/wiki/Bushwick_Avenue–Aberdeen_Street_station"
   ],
   "unverified": [
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "section",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "tablet.text"
   ]
  },
  "L22": {
-  "section": "W d P u W",
+  "section": "W P d P u W",
   "express": [],
-  "structure": null,
+  "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#3f6f68",
+   "where": "center",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#77726a"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#2c2e2c",
+   "posts": "#3f6f68",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "iron_fence",
+   "color": "#1c1c1c",
+   "height": "waist"
+  },
+  "surroundings": [
+   "city",
+   "industrial"
+  ],
   "art": [],
   "features": [],
-  "note": "NOT RESEARCHED: fetch budget ran out before any station page was read. Section is an unchecked placeholder from memory.",
+  "note": "High elevated platforms with teal-green steel posts under dark-roofed canopies, and open ends with teal twin-lamp gooseneck lights and black iron railings; 1999 renovation, red-sided crossover house.",
   "sources": [
-   "https://subwaynut.com/subway_lines/l/index.php"
+   "https://en.wikipedia.org/wiki/Broadway_Junction_station",
+   "https://commons.wikimedia.org/wiki/File:Bway_Junction_td_(2019-01-16)_09_-_BMT_Canarsie.jpg",
+   "https://commons.wikimedia.org/wiki/File:Broadway_Junction_Canarsie_2_vc.jpg"
   ],
   "unverified": [
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
+   "canopy.style",
    "art",
-   "features",
-   "section",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "features"
   ]
  },
  "L24": {
-  "section": "W d P u W",
+  "section": "W d P u X W",
   "express": [],
-  "structure": null,
+  "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null,
+   "between": false
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#6e5f50"
+  },
+  "canopy": {
+   "cover": "end",
+   "color": "#9a3028",
+   "posts": "#2f3a36",
+   "style": "flat"
+  },
   "windscreen": null,
-  "surroundings": null,
+  "surroundings": [
+   "city"
+  ],
   "art": [],
-  "features": [],
-  "note": "NOT RESEARCHED: fetch budget ran out before any station page was read. Section is an unchecked placeholder from memory.",
+  "features": [
+   "closed_platform"
+  ],
+  "note": "Island platform in the open with twin-globe lamp posts and a short red-roofed canopy; the disused platforms of the old six-track station remain to the east.",
   "sources": [
-   "https://subwaynut.com/subway_lines/l/index.php"
+   "https://en.wikipedia.org/wiki/Atlantic_Avenue_station_(BMT_Canarsie_Line)"
   ],
   "unverified": [
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "section",
-   "canopy",
    "windscreen",
-   "surroundings"
+   "art",
+   "canopy.style"
   ]
  },
  "L25": {
-  "section": "W P d c u P W",
+  "section": "W P d u P W",
   "express": [],
-  "structure": null,
+  "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null,
+   "between": false
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
-  "features": [],
-  "note": "NOT RESEARCHED: fetch budget ran out before any station page was read. Section is an unchecked placeholder from memory.",
+  "floor": {
+   "kind": "concrete",
+   "color": "#4f4a44"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#8a3a30",
+   "posts": "#2f5a50",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#d8d2bc",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": null,
+    "desc": "'The Habitat for the Yellow Bird' stained-glass flower windows",
+    "colors": [
+     "#c83a2f",
+     "#e0b030",
+     "#2f7a50",
+     "#2f5fa0"
+    ]
+   }
+  ],
+  "features": [
+   "adjacent_railroad"
+  ],
+  "note": "Side platforms with red peaked canopies along nearly the whole length, beige windscreens in green frames, stained-glass flower panels.",
   "sources": [
-   "https://subwaynut.com/subway_lines/l/index.php"
+   "https://en.wikipedia.org/wiki/Sutter_Avenue_station"
   ],
   "unverified": [
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "section",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "platform_width"
   ]
  },
  "L26": {
-  "section": "W d P u W",
+  "section": "W P d u P W",
   "express": [],
-  "structure": null,
+  "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5a48",
+   "where": "edge",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#7d786e"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#9a3028",
+   "posts": "#2f5a48",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#d8d2bc",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "yard"
+  ],
   "art": [],
-  "features": [],
-  "note": "NOT RESEARCHED: fetch budget ran out before any station page was read. Section is an unchecked placeholder from memory.",
+  "features": [
+   "adjacent_railroad"
+  ],
+  "note": "Side platforms with red canopies and beige windscreens at the centre on green frames, barbed-wire fences at both ends; beside the LIRR Bay Ridge Branch. No platform photo.",
   "sources": [
-   "https://subwaynut.com/subway_lines/l/index.php"
+   "https://en.wikipedia.org/wiki/Livonia_Avenue_station",
+   "https://commons.wikimedia.org/wiki/File:Livonia_Av_platforms_vc.jpg",
+   "https://commons.wikimedia.org/wiki/File:Livonia_Avenue_Station_04.jpg"
   ],
   "unverified": [
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "section",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "art"
   ]
  },
  "L27": {
-  "section": "W P d c u P W",
+  "section": "W P d u P W",
   "express": [],
-  "structure": null,
+  "structure": "elevated",
   "platform_width": null,
   "wall": null,
   "band": null,
@@ -1353,115 +1867,157 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
+  "floor": {
+   "kind": "concrete",
+   "color": "#b0aca2"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": null,
+   "posts": "#3a3c40",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "mesh",
+   "color": "#2c2e32",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "trees"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": null,
+    "desc": "'16 Windows' stained glass of morning routines (Manhattan-bound) and evening routines (Canarsie-bound)",
+    "colors": [
+     "#d8a030",
+     "#2f6fb0",
+     "#c04a38"
+    ]
+   }
+  ],
   "features": [],
-  "note": "NOT RESEARCHED: fetch budget ran out before any station page was read. Section is an unchecked placeholder from memory.",
+  "note": "Offset side platforms; centre canopies and windscreens with stained-glass windows, dark-grey-framed woven wire fences at the ends with greenery behind.",
   "sources": [
-   "https://subwaynut.com/subway_lines/l/index.php"
+   "https://en.wikipedia.org/wiki/New_Lots_Avenue_station_(BMT_Canarsie_Line)"
   ],
   "unverified": [
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
    "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "section",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "canopy.color",
+   "canopy.style"
   ]
  },
  "L28": {
-  "section": "W d P u W",
+  "section": "W d P u x W",
   "express": [],
-  "structure": null,
-  "platform_width": null,
+  "structure": "atgrade",
+  "platform_width": "narrow",
   "wall": null,
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null,
+   "between": false
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
+  "floor": {
+   "kind": "concrete",
+   "color": "#b8b4aa"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#aeb3b8",
+   "height": "full"
+  },
+  "surroundings": [
+   "yard",
+   "industrial",
+   "city"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": null,
+    "desc": "'Crescendo' stained-glass windows near the stairs",
+    "colors": [
+     "#2f6fb0",
+     "#e0b040",
+     "#c04a38"
+    ]
+   }
+  ],
   "features": [],
-  "note": "NOT RESEARCHED: fetch budget ran out before any station page was read. Section is an unchecked placeholder from memory.",
+  "note": "At-grade narrow island platform in the open with lamp posts, black mesh screens and a short canopy; station house spans the tracks at the Manhattan end; third stub track leads to Canarsie Yard.",
   "sources": [
-   "https://subwaynut.com/subway_lines/l/index.php"
+   "https://en.wikipedia.org/wiki/East_105th_Street_station"
   ],
   "unverified": [
-   "structure",
-   "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "section",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "canopy.color",
+   "canopy.posts",
+   "canopy.style"
   ]
  },
  "L29": {
-  "section": "W d P u W",
+  "section": "W d P u x W",
   "express": [],
-  "structure": null,
+  "structure": "atgrade",
   "platform_width": null,
   "wall": null,
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#1f2c44",
+   "where": "edge",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#77767a"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#b9b4a6",
+   "posts": "#1f2c44",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "mesh",
+   "color": "#d0d4d6",
+   "height": "full"
+  },
+  "surroundings": [
+   "yard",
+   "city"
+  ],
   "art": [],
   "features": [],
-  "note": "NOT RESEARCHED: fetch budget ran out before any station page was read. Section is an unchecked placeholder from memory.",
+  "note": "At-grade terminal island platform under a flat pale canopy on slim navy-blue posts, grey concrete floor, a tall whitish screen fence along part of one side, bumper blocks and station house at the south end, Canarsie Yard to the east.",
   "sources": [
-   "https://subwaynut.com/subway_lines/l/index.php"
+   "https://en.wikipedia.org/wiki/Canarsie–Rockaway_Parkway_station",
+   "https://commons.wikimedia.org/wiki/File:Rockaway_Pkwy_BMT_td_(2019-01-16)_03.jpg",
+   "https://commons.wikimedia.org/wiki/File:Rockaway_Parkway_vc.jpg"
   ],
   "unverified": [
-   "structure",
    "platform_width",
-   "wall",
-   "band",
-   "tablet",
-   "caption",
-   "plaque",
-   "columns",
-   "ceiling",
-   "floor",
-   "art",
-   "features",
-   "section",
-   "canopy",
-   "windscreen",
-   "surroundings"
+   "art"
   ]
  }
 }

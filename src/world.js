@@ -211,13 +211,14 @@ export class World {
         h = Math.pow(Math.random(), 3) * 110 + 18;
       fk.box(fm, s * rnd(330, 230), h / 2 - 26, z, rnd(26, 12), h, rnd(26, 12));
     }
-    this.far.add(fk.build(false));
+    this.far.add((this.skyline = fk.build(false)));
     const water = new THREE.Mesh(
       new THREE.PlaneGeometry(1200, 1200).rotateX(-Math.PI / 2),
       (this.M.water = S({ color: '#40606b', roughness: 0.22, metalness: 0.3 })),
     );
     this.day0 = {};
     water.position.y = -26;
+    this.sea = water;
     this.far.add(water);
     this.root.add(this.far);
     this.far.visible = false;
@@ -271,7 +272,7 @@ export class World {
   setStation(info) {
     if (this.station) {
       this.root.remove(this.station.g);
-      const mine = new Set([...Object.values(this.M), ...(this.ads || [])]);
+      const mine = new Set([...Object.values(this.M), ...(this.ads || []), ...Object.values(this.other || {})]);
       this.station.g.traverse((o) => {
         if (!o.geometry) return;
         o.geometry.dispose();
@@ -305,6 +306,9 @@ export class World {
     this.road.visible = this.segs.some((g) => g.out === 'open');
     this.road.position.z = -(((s % 6) + 6) % 6);
     this.far.visible = near === 'bridge' || near === 'water' || (view && out > 0) || (near !== 'tunnel' && this.far.visible && out > 5);
+    const low = near === 'water' || (view && !/skyline/.test(st.lay.view) && near !== 'bridge');
+    this.skyline.visible = !low;
+    this.sea.position.y = low && near !== 'open' ? -2.2 : -26;
     if (this.station) this.station.g.position.z = this.station.pos - s;
   }
   // what stands around the track in one 12 m piece
@@ -320,13 +324,13 @@ export class World {
     seg.b2.visible = !near;
     seg.e.visible = up && !near;
     seg.c.visible = t === 'cut' && !near;
-    seg.n.visible = (t === 'grade' || t === 'water') && !near;
+    seg.n.visible = t === 'grade' && !near;
     seg.lamps.visible = t === 'open' && !near;
     seg.city.visible = t !== 'tunnel' && t !== 'bridge' && t !== 'water' && !(near && bare);
     if (!seg.city.visible) return;
     // buildings step back to make room for wide stations, and sit at street level
     const lift = t === 'cut' ? 12.4 : t === 'grade' ? 7.4 : 0,
-      tall = /highrise/.test(v) ? 2.1 : /rowhouses/.test(v) || t === 'grade' ? 0.62 : 1;
+      tall = /highrise/.test(v) ? 2.1 : t === 'grade' ? 0.4 : /rowhouses/.test(v) ? 0.62 : 1;
     for (const b of seg.bl) {
       const ext = near ? st.lay.ext[b.s < 0 ? 0 : 1] - (this.X + (b.s > 0 ? 5 : 1)) : 0;
       b.m.position.x = b.x + b.s * (Math.max(0, ext) + (t === 'open' ? 0 : 6));

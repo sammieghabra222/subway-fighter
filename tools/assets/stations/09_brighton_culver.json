@@ -1,28 +1,2102 @@
 {
-"D24":{"section":"W d P u W","express":[],"structure":"underground","platform_width":null,
-"wall":{"tile":null,"color":"#eeeae0","rough":false},
-"band":{"color":"#3b5ba5","border":null,"rows":null,"style":"mosaic"},
-"tablet":{"style":"mosaic","bg":null,"border":null,"fg":null,"text":"ATLANTIC AVE"},
-"caption":null,"plaque":{"desc":"mosaic letter A in the frieze about every 15 ft","text":"A","colors":[]},
-"columns":{"kind":"tiled","color":null,"where":null,"spacing":null},
-"ceiling":null,"floor":null,"canopy":null,"windscreen":null,"surroundings":null,"art":[],"features":[],
-"note":"White tile walls retiled in 2004, Dual Contracts mosaic trim with blue-and-buff panels and 'A' plaques. Mostly tiled columns, bare blue I-beams toward the ends (column colour of the tiled ones not stated).",
-"sources":["https://www.subwaynut.com/ct/atlanticb/index.php","https://en.wikipedia.org/wiki/Atlantic_Avenue%E2%80%93Barclays_Center_station"],
-"unverified":["platform_width","wall","tablet","columns","ceiling","floor"]},
-"D25":{"section":"W P d c u P W","express":[],"structure":"underground","platform_width":null,
-"wall":null,
-"band":{"color":"#d9a82e","border":null,"rows":null,"style":"mosaic"},
-"tablet":{"style":"mosaic","bg":"#2f4f8f","border":null,"fg":"#ffffff","text":"7TH AVE"},
-"caption":null,"plaque":{"desc":"mosaic 7 at intervals in the trim line","text":"7","colors":[]},
-"columns":null,"ceiling":null,"floor":null,"canopy":null,"windscreen":null,"surroundings":null,"art":[],"features":[],
-"note":"Side platforms on a noticeable slope. Vickers mosaic tablets (white on blue with some red and green) and yellow-gold trim with 7s; extended and southern sections have plain 1950s tiling.",
-"sources":["https://www.subwaynut.com/bmt/7b/index.php"],
-"unverified":["platform_width","wall","tablet","columns","ceiling","floor"]},
-"D26":{"section":"W d P D U P u W","express":["B","Q"],"structure":"opencut","platform_width":null,
-"wall":null,"band":null,"tablet":null,"caption":null,"plaque":null,"columns":null,"ceiling":null,"floor":null,
-"canopy":{"cover":"full","color":"#2e6b45","posts":null,"style":null},
-"windscreen":null,"surroundings":["cut_walls"],"art":[],"features":[],
-"note":"Two island platforms on four tracks in an open cut, with full-length green canopies. B and Q use the centre tracks; tunnel portals at the north end.",
-"sources":["https://www.subwaynut.com/bmt/prospect_parkb/index.php"],
-"unverified":["platform_width","wall","columns","canopy","windscreen","surroundings","floor"]}
+ "D24": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#a89a62",
+   "border": "#3b5ba5",
+   "rows": 2,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#2f4a80",
+   "border": "#b09a4c",
+   "fg": "#eae2c4",
+   "text": "ATLANTIC AVE",
+   "font": "serif"
+  },
+  "caption": null,
+  "plaque": {
+   "desc": "blue mosaic square with the letter A, gold border, set in the trim line",
+   "text": "A",
+   "colors": [
+    "#2f4a80",
+    "#b09a4c",
+    "#eae2c4"
+   ]
+  },
+  "columns": {
+   "kind": "tiled",
+   "color": "#eceae2",
+   "where": "both",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#c6c0ac"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#8b8a82"
+  },
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Island platform with square white-tiled columns carrying black name plates, grey tile floor, wood benches, pipes on a cream ceiling. Outer walls have buff/blue mosaic trim with 'A' squares, blue ATLANTIC AVE tablets and a red-and-white diagonal stripe along the base.",
+  "sources": [
+   "https://www.subwaynut.com/ct/atlanticb/index.php",
+   "https://en.wikipedia.org/wiki/Atlantic_Avenue%E2%80%93Barclays_Center_station",
+   "https://commons.wikimedia.org/wiki/File:Atlantic_Avenue_-_Barclays_Center_(B-Q_Platform).JPG",
+   "https://commons.wikimedia.org/wiki/File:Atlantic%E2%80%93Pacific_td_(2018-10-03)_01_-_BMT_Brighton.jpg",
+   "https://commons.wikimedia.org/wiki/File:Atlantic%E2%80%93Pacific_td_(2018-10-03)_02_-_BMT_Brighton.jpg"
+  ],
+  "unverified": []
+ },
+ "D25": {
+  "section": "W P d c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#ebe7da",
+   "rough": false
+  },
+  "band": {
+   "color": "#b08a3c",
+   "border": "#3f4a52",
+   "rows": 3,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#33508c",
+   "border": "#b08a3c",
+   "fg": "#ece4c8",
+   "text": "7TH AVENUE",
+   "font": "serif"
+  },
+  "caption": {
+   "text": "7TH AV",
+   "style": "black_on_white"
+  },
+  "plaque": {
+   "desc": "white-on-blue mosaic 7 friezes at intervals in the golden trim line",
+   "text": "7",
+   "colors": [
+    "#33508c",
+    "#ece4c8",
+    "#b08a3c"
+   ]
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#c8931c",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#a89c84"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#7d7064"
+  },
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Side platforms with riveted gamboge-yellow I-beams near the edge (black '7 Av' plates), dark steel columns between the two tracks, golden mosaic trim with blue/brown borders and blue 7TH AVENUE tablets.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Seventh_Avenue_station_(BMT_Brighton_Line)",
+   "https://www.subwaynut.com/bmt/7b/index.php",
+   "https://commons.wikimedia.org/wiki/File:7th_Avenue_Brighton_southbound_platform.jpg",
+   "https://commons.wikimedia.org/wiki/File:NYCS_BMT_Brighton_7thAve.jpg",
+   "https://commons.wikimedia.org/wiki/File:7_Av_BMT_Q_SB_plat_jeh.JPG",
+   "https://commons.wikimedia.org/wiki/File:BMT_Brighton_7th_Avenue_Mosaic_Name_Tablet.jpg",
+   "https://commons.wikimedia.org/wiki/File:7_Avenue_BMT_wall_vc.jpg"
+  ],
+  "unverified": []
+ },
+ "D26": {
+  "section": "W x P D U P u W",
+  "express": [
+   "B",
+   "Q"
+  ],
+  "structure": "opencut",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Prospect Park",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2e5e4a",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#8a2f2a",
+   "posts": "#2e5e4a",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "none",
+   "color": null,
+   "height": null
+  },
+  "surroundings": [
+   "cut_walls",
+   "highrise",
+   "city",
+   "trees"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Open cut with two islands: full-length canopies with red roofs on green steel columns, tall buildings above the cut; beige concrete wall splits the platforms at the north end. Tunnel portals north.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Prospect_Park_station_(BMT_lines)"
+  ],
+  "unverified": [
+   "platform_width"
+  ]
+ },
+ "D27": {
+  "section": "W P d D U u P W",
+  "express": [],
+  "structure": "opencut",
+  "platform_width": null,
+  "wall": {
+   "tile": "concrete",
+   "color": "#bdb9ad",
+   "rough": false
+  },
+  "band": {
+   "color": "#8a2f2a",
+   "border": null,
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": null,
+   "border": null,
+   "fg": "#d4af37",
+   "text": "PARKSIDE AVE.",
+   "font": "serif"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#8a2e2e",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#e4dcc6",
+   "posts": "#8a2e2e",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "none",
+   "color": null,
+   "height": null
+  },
+  "surroundings": [
+   "cut_walls",
+   "rowhouses",
+   "trees"
+  ],
+  "art": [],
+  "features": [
+   "curved",
+   "under_street"
+  ],
+  "note": "Southern two-thirds are under cover in tunnel (red trim, gold-serif 'PARKSIDE AVE.' mosaic tablets with diamonds); the open north end has red columns under a cream arched canopy with a red roof edge and curves. Southbound wall is painted concrete, northbound is cut rock.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Parkside_Avenue_station"
+  ],
+  "unverified": [
+   "platform_width",
+   "ceiling"
+  ]
+ },
+ "D28": {
+  "section": "W d P D U P u W",
+  "express": [
+   "B"
+  ],
+  "structure": "opencut",
+  "platform_width": null,
+  "wall": {
+   "tile": "concrete",
+   "color": "#a9a498",
+   "rough": false
+  },
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "round",
+   "color": "#ddd0a4",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "end",
+   "color": "#8a7c62",
+   "posts": "#ddd0a4",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "none",
+   "color": null,
+   "height": null
+  },
+  "surroundings": [
+   "cut_walls",
+   "city",
+   "trees"
+  ],
+  "art": [],
+  "features": [
+   "under_street"
+  ],
+  "note": "Open cut with short tunnels at both ends: round cream columns down the island under a brown-cream ribbed roof, concrete cut walls with white railings above.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Church_Avenue_station_(BMT_Brighton_Line)"
+  ],
+  "unverified": [
+   "platform_width",
+   "tablet",
+   "band"
+  ]
+ },
+ "D29": {
+  "section": "W P d D U u P W",
+  "express": [],
+  "structure": "opencut",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e4dfc8",
+   "rough": false
+  },
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#3f6b55",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#4a4a42",
+   "posts": "#3f6b55",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "none",
+   "color": null,
+   "height": null
+  },
+  "surroundings": [
+   "cut_walls",
+   "rowhouses",
+   "trees"
+  ],
+  "art": [],
+  "features": [
+   "curved",
+   "control_house"
+  ],
+  "note": "Open cut with green steel columns and beige-and-green finishes; white-and-red-roofed station house bridges the tracks at the north end, houses above the walls, curve to the north.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beverley_Road_station"
+  ],
+  "unverified": [
+   "platform_width",
+   "band",
+   "tablet"
+  ]
+ },
+ "D30": {
+  "section": "W P d D U u P W",
+  "express": [],
+  "structure": "opencut",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e8e2c4",
+   "rough": false
+  },
+  "band": {
+   "color": "#3f7a68",
+   "border": null,
+   "rows": 1,
+   "style": "checker"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": null,
+   "border": "#a8622c",
+   "fg": null,
+   "text": null
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#1f5a5a",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#cfc8a8",
+   "posts": "#1f5a5a",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "none",
+   "color": null,
+   "height": null
+  },
+  "surroundings": [
+   "cut_walls",
+   "city",
+   "trees"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Cream square tiles in framed panels, a row of small green tile squares on top, mosaic panels with orange-brown borders, teal-green steel columns under a beige canopy. Signal house copies the station house.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cortelyou_Road_station"
+  ],
+  "unverified": [
+   "platform_width",
+   "tablet"
+  ]
+ },
+ "D31": {
+  "section": "W d P D U P u W",
+  "express": [
+   "B"
+  ],
+  "structure": "opencut",
+  "platform_width": null,
+  "wall": {
+   "tile": "concrete",
+   "color": "#5c4a3c",
+   "rough": false
+  },
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Newkirk Plaza",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#1f5f63",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#b5b0a2",
+   "posts": "#1f5f63",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "none",
+   "color": null,
+   "height": null
+  },
+  "surroundings": [
+   "cut_walls",
+   "city"
+  ],
+  "art": [],
+  "features": [
+   "under_street"
+  ],
+  "note": "Teal-green I-beam columns, wooden benches and large black 'Newkirk Plaza' signs; the local tracks run completely under the shopping plaza, express tracks partly open to the sky between concrete overpasses.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Newkirk_Plaza_station"
+  ],
+  "unverified": [
+   "platform_width"
+  ],
+  "bench": "wood"
+ },
+ "D32": {
+  "section": "W P d D U u P W",
+  "express": [],
+  "structure": "embankment",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Avenue H",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5248",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#8a2f2a",
+   "posts": "#2f5248",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#dcd6c3",
+   "height": "full"
+  },
+  "surroundings": [
+   "trees",
+   "rowhouses"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Embankment with beige windscreens framed in green, red-roofed canopy on green posts and wooden benches; wooden landmark station house beside the northbound side. Trees and houses behind.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Avenue_H_station"
+  ],
+  "unverified": [
+   "platform_width"
+  ],
+  "bench": "wood"
+ },
+ "D33": {
+  "section": "W P d D U u P W",
+  "express": [],
+  "structure": "embankment",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Avenue J",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5248",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#8a2f2a",
+   "posts": "#2f5248",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#dcd6c3",
+   "height": "full"
+  },
+  "surroundings": [
+   "trees",
+   "rowhouses"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Embankment with beige, green-framed windscreens (with gaps) and short dark-red canopies; lamp posts on the open parts, lots of trees.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Avenue_J_station"
+  ],
+  "unverified": [
+   "platform_width"
+  ]
+ },
+ "D34": {
+  "section": "W P d D U u P W",
+  "express": [],
+  "structure": "embankment",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Avenue M",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5248",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#2f4438",
+   "posts": "#2f5248",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#dcd6c3",
+   "height": "full"
+  },
+  "surroundings": [
+   "trees",
+   "city"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Embankment with beige, green-framed windscreens and a dark green-roofed canopy on green posts; trees along both sides.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Avenue_M_station"
+  ],
+  "unverified": [
+   "platform_width"
+  ]
+ },
+ "D37": {
+  "section": "W P d D U u P W",
+  "express": [],
+  "structure": "embankment",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Avenue U",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5248",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#8a2f2a",
+   "posts": "#2f5248",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#dcd6c3",
+   "height": "full"
+  },
+  "surroundings": [
+   "trees",
+   "city",
+   "rowhouses"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Embankment with beige windscreens in green frames the whole length, red canopies with green frames in the centre, lamp posts elsewhere; brick apartment houses and trees.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Avenue_U_station_(BMT_Brighton_Line)"
+  ],
+  "unverified": [
+   "platform_width"
+  ]
+ },
+ "D38": {
+  "section": "W P d D U u P W",
+  "express": [],
+  "structure": "embankment",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Neck Rd",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5248",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#8a2f2a",
+   "posts": "#2f5248",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#dcd6c3",
+   "height": "full"
+  },
+  "surroundings": [
+   "trees",
+   "rowhouses"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Embankment with beige windscreens in green frames, red canopies with green frames in the centre, lamp posts elsewhere; trees, old LIRR platform remains to the east.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Neck_Road_station"
+  ],
+  "unverified": [
+   "platform_width"
+  ]
+ },
+ "D35": {
+  "section": "W d P D U P u W",
+  "express": [
+   "B"
+  ],
+  "structure": "embankment",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Kings Highway",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#4a5a52",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#3a342c",
+   "posts": "#4a5a52",
+   "style": "peaked"
+  },
+  "windscreen": null,
+  "surroundings": [
+   "city",
+   "trees"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Two offset islands on an embankment with long dark canopies on grey-green steel posts and a few square concrete pillars.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kings_Highway_station_(BMT_Brighton_Line)"
+  ],
+  "unverified": [
+   "platform_width",
+   "windscreen"
+  ]
+ },
+ "D39": {
+  "section": "W d P D U P u W",
+  "express": [
+   "B"
+  ],
+  "structure": "embankment",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Sheepshead Bay",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#24503c",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#6a5a40",
+   "posts": "#24503c",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "none",
+   "color": null,
+   "height": null
+  },
+  "surroundings": [
+   "city",
+   "highrise",
+   "trees"
+  ],
+  "art": [],
+  "features": [
+   "curved"
+  ],
+  "note": "Two islands with cream-yellow-edged canopies, brown corrugated undersides and dark green posts, dark benches; platforms curve west at the south end, a glass tower and trees beside.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sheepshead_Bay_station"
+  ],
+  "unverified": [
+   "platform_width"
+  ]
+ },
+ "D40": {
+  "section": "W d P D U P u W",
+  "express": [
+   "B"
+  ],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Brighton Beach",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#372a6a",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#35323a",
+   "posts": "#372a6a",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "none",
+   "color": null,
+   "height": null
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "columns",
+    "desc": "Dan George aluminium sculptures (Mermaid / Dionysus and the Pirates) on the platforms",
+    "colors": [
+     "#c0c4c8"
+    ]
+   }
+  ],
+  "features": [],
+  "note": "Two elevated islands almost wholly canopied: dark roof on deep purple-blue lattice columns, large 'Brighton Beach' signs; aluminium mermaid sculptures on the platforms and office structures over the express tracks.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brighton_Beach_station_(BMT_Brighton_Line)"
+  ],
+  "unverified": [
+   "platform_width"
+  ]
+ },
+ "D41": {
+  "section": "W d P x x P u W",
+  "express": [],
+  "structure": "viaduct",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Ocean Parkway",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#3d4d62",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#6e2c30",
+   "posts": "#3d4d62",
+   "style": "peaked"
+  },
+  "windscreen": null,
+  "surroundings": [
+   "highrise",
+   "city"
+  ],
+  "art": [],
+  "features": [
+   "curved"
+  ],
+  "note": "Curved islands on a concrete viaduct: standing-seam canopies with red edges on blue-grey lattice T columns; unused centre tracks, tall apartment blocks around.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ocean_Parkway_station"
+  ],
+  "unverified": [
+   "platform_width",
+   "windscreen"
+  ]
+ },
+ "D42": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": "normal",
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "West 8 Street",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f645c",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7870"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#6c664c",
+   "posts": "#2f645c",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#4f7d7c",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "highrise",
+   "beach"
+  ],
+  "art": [],
+  "features": [
+   "lower_level"
+  ],
+  "note": "Two-level el: the lower (F) platforms are walled in tall teal panels with a window strip, roofed by the rusty steel of the upper deck; the upper (Q) platforms have teal-green posts with arched brackets, a full canopy and windowed screens.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/West_Eighth_Street–New_York_Aquarium_station",
+   "https://commons.wikimedia.org/wiki/File:West_8th_Street_lower_platform_vc.jpg",
+   "https://commons.wikimedia.org/wiki/File:West_8th_Street_upper_platform_vc.jpg",
+   "https://commons.wikimedia.org/wiki/File:W_8_St_NY_Aquarium_Jul_2019_01.jpg"
+  ],
+  "unverified": [
+   "canopy.style"
+  ]
+ },
+ "D43": {
+  "section": "W b P b b P b b P b b P b W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": "normal",
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Coney Island-Stillwell Av",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#3a586a",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#5c5e5a"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#38524c",
+   "posts": "#3a586a",
+   "style": "trainshed"
+  },
+  "windscreen": null,
+  "surroundings": [
+   "city",
+   "yard",
+   "beach"
+  ],
+  "art": [],
+  "features": [
+   "trainshed"
+  ],
+  "note": "Terminal with four islands and eight tracks under a huge arched solar-panel train shed on dark green steel (southern two-thirds; north end open). Glass-block 'My Coney Island Baby' wall.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coney_Island–Stillwell_Avenue_station",
+   "https://commons.wikimedia.org/wiki/File:NYC_Coney_Island_Stillwell_1.jpg",
+   "https://commons.wikimedia.org/wiki/File:NYC_Coney_Island_Stillwell_3.jpg"
+  ],
+  "unverified": [
+   "windscreen"
+  ]
+ },
+ "F20": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#eceae2",
+   "rough": false
+  },
+  "band": {
+   "color": "#1f5a3a",
+   "border": "#a6d9ae",
+   "rows": 2,
+   "style": "solid"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#1f5a3a",
+   "border": "#2f7a50",
+   "fg": "#ffffff",
+   "text": "BERGEN ST.",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#1d5448",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#b8b4a8"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#8c8a84"
+  },
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Dark green band on a lime border, green mosaic 'BERGEN ST.' tablets, dark green tile wainscot along the bottom of the white wall, dark green I-beams along both platform edges.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bergen_Street_station_(IND_Culver_Line)"
+  ],
+  "unverified": [
+   "platform_width"
+  ]
+ },
+ "F21": {
+  "section": "W P d D U u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#eeece6",
+   "rough": false
+  },
+  "band": {
+   "color": "#3f7d4c",
+   "border": "#1f4a30",
+   "rows": 2,
+   "style": "solid"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#1f4a30",
+   "border": "#3f7d4c",
+   "fg": "#ffffff",
+   "text": "CARROLL ST.",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "concrete",
+   "color": "#1f4f3c",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#d6d0ba"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Wide square hunter-green columns, green trim on a darker green border, white square tiles; express tracks in the middle sit lower at the north end and ramp up.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carroll_Street_station"
+  ],
+  "unverified": [
+   "platform_width"
+  ]
+ },
+ "F22": {
+  "section": "W P d D U u P W",
+  "express": [],
+  "structure": "viaduct",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "concrete",
+   "color": "#b9b6ae",
+   "rough": false
+  },
+  "band": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#1f5a3a",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Smith-9th St",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f6556",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8c867c"
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#2a302c",
+   "posts": "#2f6556",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "concrete",
+   "color": "#c6bcaa",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "water",
+   "industrial"
+  ],
+  "art": [],
+  "features": [
+   "water_view",
+   "skyline_view"
+  ],
+  "note": "Very high concrete station over the Gowanus Canal: cream concrete screens with arched grilled openings, green steel posts under a partial canopy, mesh fencing, open sky and skyline views, green mosaic 'Smith-9th St' signs.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Smith–Ninth_Streets_station",
+   "https://commons.wikimedia.org/wiki/File:Smith-Ninth_Sts_td_(2023-12-02)_01.jpg",
+   "https://commons.wikimedia.org/wiki/File:NYCSub_FG_Smith_9th_platform1.jpg",
+   "https://commons.wikimedia.org/wiki/File:Smith-Ninth_new_platform_vc.jpg"
+  ],
+  "unverified": [
+   "band",
+   "canopy.style"
+  ]
+ },
+ "F23": {
+  "section": "W P d D U u P W",
+  "express": [],
+  "structure": "viaduct",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "brick",
+   "color": "#c2a57a",
+   "rough": false
+  },
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": null,
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#55565a"
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#24403c",
+   "posts": "#35695a",
+   "style": "flat"
+  },
+  "windscreen": {
+   "kind": "brick",
+   "color": "#c2a57a",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [],
+  "features": [
+   "trainshed"
+  ],
+  "note": "Tan brick windscreens with old window openings and column-less cantilevered canopies; the east end crosses Fourth Avenue inside a green steel arch with glazed walls.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fourth_Avenue/Ninth_Street_station",
+   "https://commons.wikimedia.org/wiki/File:4_Avenue_IND_Platform.JPG"
+  ],
+  "unverified": [
+   "tablet.text"
+  ]
+ },
+ "F24": {
+  "section": "W d P D c U P u W",
+  "express": [
+   "FX"
+  ],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#d2a21c",
+   "border": "#5a2c22",
+   "rows": 3,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": {
+   "text": "7TH AV",
+   "style": "white_on_black"
+  },
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#b4822c",
+   "where": "center",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#a29c8e"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#8a857c"
+  },
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Two islands with a single row of mustard-ochre columns down the middle, dark columns between the express tracks, mustard-yellow three-high tile band with sienna-brown border, '7TH AV' captions, grimy white square tile over a black base.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Seventh_Avenue_station_(IND_Culver_Line)",
+   "https://commons.wikimedia.org/wiki/File:7th_Avenue_NYC_Subway_Southbound_IND_Culver_Line_Platform,_March_2024.jpg",
+   "https://commons.wikimedia.org/wiki/File:IND_Culver_7th_Avenue_Southbound_Platform.jpg",
+   "https://commons.wikimedia.org/wiki/File:7_Av_Culver_td_(2019-02-11)_05.jpg",
+   "https://commons.wikimedia.org/wiki/File:7_Av_Culver_td_(2019-02-11)_10.jpg",
+   "https://commons.wikimedia.org/wiki/File:7_Av_Culver_td_(2019-02-11)_20.jpg"
+  ],
+  "unverified": [
+   "tablet"
+  ]
+ },
+ "F25": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#efede6",
+   "rough": false
+  },
+  "band": {
+   "color": "#e8921c",
+   "border": "#5e2a12",
+   "rows": 3,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": {
+   "text": "15TH ST",
+   "style": "white_on_black"
+  },
+  "plaque": null,
+  "columns": {
+   "kind": "tiled",
+   "color": "#efede6",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#d8d2bc"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#4e433c"
+  },
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Island platform with two rows of big white-tiled square columns, orange-yellow three-course band with red-brown border and black '15TH ST' captions.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/15th_Street–Prospect_Park_station"
+  ],
+  "unverified": [
+   "platform_width"
+  ]
+ },
+ "F26": {
+  "section": "W P d c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#efede6",
+   "rough": false
+  },
+  "band": {
+   "color": "#d98a1c",
+   "border": "#6b2a16",
+   "rows": 2,
+   "style": "solid"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#6b2a16",
+   "border": "#d98a1c",
+   "fg": "#ffffff",
+   "text": "FT. HAMILTON PKWAY.",
+   "font": "sans"
+  },
+  "caption": {
+   "text": "FT HAMILTON PKWAY",
+   "style": "white_on_black"
+  },
+  "plaque": null,
+  "columns": {
+   "kind": "tiled",
+   "color": "#efede6",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#cfc4a0"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#6a5a48"
+  },
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [
+   "curved"
+  ],
+  "note": "Orange-yellow band with red-brown border, red-brown 'FT. HAMILTON PKWAY.' mosaics, white-tiled square columns, dark wooden benches, gently curved.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fort_Hamilton_Parkway_station_(IND_Culver_Line)"
+  ],
+  "unverified": [
+   "platform_width"
+  ],
+  "bench": "wood"
+ },
+ "F27": {
+  "section": "W d P D c U P u W",
+  "express": [
+   "FX"
+  ],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e8e4d6",
+   "rough": false
+  },
+  "band": {
+   "color": "#6e1f26",
+   "border": "#8c3a2c",
+   "rows": 2,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": {
+   "text": "CHURCH",
+   "style": "white_on_black"
+  },
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#1c4638",
+   "where": "center",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#d9d0a8"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Two islands with a single row of hunter-green I-beams and wooden benches; white tile walls with a maroon band on Tuscan red, 'CHURCH' captions and a dark lower wall.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Church_Avenue_station_(IND_Culver_Line)"
+  ],
+  "unverified": [
+   "platform_width",
+   "tablet"
+  ],
+  "bench": "wood"
+ },
+ "F29": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Ditmas Avenue",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5248",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#4a362c",
+   "posts": "#2f5248",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#dcd6c3",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "rowhouses"
+  ],
+  "art": [],
+  "features": [],
+  "note": "El with side platforms and unused centre track: beige windscreens, brown canopies on green frames, black railings by the stairs, abandoned shuttle trackbed behind the southbound side.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ditmas_Avenue_station"
+  ],
+  "unverified": [
+   "platform_width"
+  ]
+ },
+ "F30": {
+  "section": "W d P x P u W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "18 Avenue",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5248",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#4a362c",
+   "posts": "#2f5248",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "none",
+   "color": null,
+   "height": null
+  },
+  "surroundings": [
+   "city",
+   "rowhouses"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "desc": "Julien Gardair cut-steel figures built into platform seating ('We are each others')",
+    "colors": [
+     "#3a3f44"
+    ]
+   }
+  ],
+  "features": [],
+  "note": "Renovated el islands with brown-roofed canopies on green truss frames, black gooseneck lamp posts on the open ends.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/18th_Avenue_station_(IND_Culver_Line)"
+  ],
+  "unverified": [
+   "platform_width"
+  ]
+ },
+ "F31": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Avenue I",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5248",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#33483f",
+   "posts": "#2f5248",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#dcd6c3",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "rowhouses"
+  ],
+  "art": [],
+  "features": [],
+  "note": "El with beige windscreens in green frames and green canopies on truss-braced green steel nearly the whole length, metal benches; black waist fences at the north end.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Avenue_I_station"
+  ],
+  "unverified": [
+   "platform_width"
+  ],
+  "bench": "metal"
+ },
+ "F32": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Bay Parkway",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5248",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#4a362c",
+   "posts": "#2f5248",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#dcd6c3",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "rowhouses"
+  ],
+  "art": [],
+  "features": [],
+  "note": "El with beige windscreens, brown canopies with green frames only in the centre, black waist-high steel fences and gooseneck lamps at the ends.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bay_Parkway_station_(IND_Culver_Line)"
+  ],
+  "unverified": [
+   "platform_width"
+  ]
+ },
+ "F33": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Avenue N",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5248",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#2f4a40",
+   "posts": "#2f5248",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#d9d0c4",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "rowhouses"
+  ],
+  "art": [],
+  "features": [],
+  "note": "El with pale pinkish-beige windscreen panels in dark green frames and green canopies with brown roofs almost full length.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Avenue_N_station"
+  ],
+  "unverified": [
+   "platform_width"
+  ]
+ },
+ "F34": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Avenue P",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": null,
+  "windscreen": {
+   "kind": "iron_fence",
+   "color": "#1e2a26",
+   "height": "waist"
+  },
+  "surroundings": [
+   "city",
+   "rowhouses"
+  ],
+  "art": [],
+  "features": [
+   "skyline_view"
+  ],
+  "note": "El with black railings and tall black gooseneck lamps on the open end of the platform, Manhattan skyline on the horizon.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Avenue_P_station"
+  ],
+  "unverified": [
+   "platform_width",
+   "canopy",
+   "columns"
+  ]
+ },
+ "F35": {
+  "section": "W d P x P u W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Kings Highway",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5248",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#1e1e1e",
+   "posts": "#2f5248",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "none",
+   "color": null,
+   "height": null
+  },
+  "surroundings": [
+   "city",
+   "rowhouses"
+  ],
+  "art": [],
+  "features": [],
+  "note": "El islands with three tracks: green-framed canopies with black roofs almost full length, green sign frames; control tower at the north end.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kings_Highway_station_(IND_Culver_Line)"
+  ],
+  "unverified": [
+   "platform_width"
+  ]
+ },
+ "F36": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Avenue U",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5248",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#2e2a26",
+   "posts": "#2f5248",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#dcd6c3",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "rowhouses"
+  ],
+  "art": [],
+  "features": [],
+  "note": "El with beige windscreens, green canopies with dark undersides nearly full length, black waist fences at the north end.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Avenue_U_station_(IND_Culver_Line)"
+  ],
+  "unverified": [
+   "platform_width"
+  ]
+ },
+ "F38": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Avenue X",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5248",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "full",
+   "color": "#33483f",
+   "posts": "#2f5248",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#dcd6c3",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "yard"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "desc": "Derek Lerner ink drawings as laminated glass panels",
+    "colors": [
+     "#ffffff",
+     "#222222"
+    ]
+   }
+  ],
+  "features": [],
+  "note": "El with beige windscreens holding Derek Lerner's ink-drawing glass panels, green canopies; Coney Island yard alongside the southbound side.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Avenue_X_station"
+  ],
+  "unverified": [
+   "platform_width"
+  ]
+ },
+ "F39": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "Neptune Avenue",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#1f4a3a",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": {
+   "kind": "concrete",
+   "color": null
+  },
+  "canopy": {
+   "cover": "center",
+   "color": "#4a362c",
+   "posts": "#1f4a3a",
+   "style": "peaked"
+  },
+  "windscreen": {
+   "kind": "none",
+   "color": null,
+   "height": null
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "desc": "Michael Krondl stained glass 'Looking Up' panels below the station signs",
+    "colors": [
+     "#5f8a3a",
+     "#2a4a8a",
+     "#c8c8b0"
+    ]
+   }
+  ],
+  "features": [],
+  "note": "Single el island with a brown canopy on green frames in the middle, black lamp posts at the ends, stained-glass panels set in the sign frames.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Neptune_Avenue_station"
+  ],
+  "unverified": [
+   "platform_width"
+  ]
+ }
 }

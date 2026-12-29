@@ -3,10 +3,14 @@
   "section": "W d P u W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
-  "wall": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
-   "color": "#c9a13b",
+   "color": "#9c8a45",
    "border": "#e8dfc0",
    "rows": null,
    "style": "mosaic"
@@ -22,39 +26,44 @@
    ]
   },
   "columns": {
-   "kind": null,
+   "kind": "ibeam",
    "color": "#1f4e8c",
-   "where": "edge",
-   "spacing": null
+   "where": "center",
+   "spacing": "normal",
+   "between": false
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#c8c2b0"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#bcb6aa"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Mostly gold mosaic trim with cream borders and P plaques; line of blue columns signed Park Place.",
+  "note": "Narrow-line island with one row of blue I-beams; white square tile track walls under a mostly gold/olive mosaic trim with cream borders and small P tablets.",
   "sources": [
-   "https://subwaynut.com/ct/park_pl_23/index.php"
+   "https://subwaynut.com/ct/park_pl_23/index.php",
+   "https://en.wikipedia.org/wiki/Chambers_Street\u2013World_Trade_Center/Park_Place/Cortlandt_Street_station",
+   "https://commons.wikimedia.org/wiki/File:Park_Place_Station_Platform_20240521.jpg",
+   "https://commons.wikimedia.org/wiki/File:Platform_of_Park_Place_Station_20240521.jpg"
   ],
   "unverified": [
-   "ceiling",
-   "columns",
-   "floor",
-   "platform_width",
-   "tablet",
-   "wall"
+   "tablet"
   ]
  },
  "229": {
   "section": "W d P u W",
   "express": [],
   "structure": "underground",
-  "platform_width": "narrow",
+  "platform_width": "normal",
   "wall": {
-   "tile": null,
-   "color": null,
+   "tile": "white_square",
+   "color": "#eceadf",
    "rough": false
   },
   "band": {
@@ -63,7 +72,14 @@
    "rows": null,
    "style": "mosaic"
   },
-  "tablet": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#3d5560",
+   "border": "#8a6a4a",
+   "fg": "#e8e4d4",
+   "text": "FULTON ST",
+   "font": "serif"
+  },
   "caption": {
    "text": "FULTON STREET",
    "style": "other"
@@ -76,9 +92,20 @@
     "#1f4e8c"
    ]
   },
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#27385c",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#b8ab8c"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#9c9a94"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -89,15 +116,12 @@
   "note": "Very narrow island; gold and blue trim with small F plaques and mini Fulton Street name tablets; platform barriers.",
   "sources": [
    "https://subwaynut.com/ct/fulton_23/index.php",
-   "https://en.wikipedia.org/wiki/Fulton_Street_station_(New_York_City_Subway)"
+   "https://en.wikipedia.org/wiki/Fulton_Street_station_(New_York_City_Subway)",
+   "https://commons.wikimedia.org/wiki/File:Fulton_Street_IRT_Broadway-7th_Avenue_Line_Platform,_December_2024.jpg",
+   "https://commons.wikimedia.org/wiki/File:Fulton_Street_IRT_Broadway-7th_Avenue_Line_Mosaic_Name_Tablet.jpg"
   ],
   "unverified": [
-   "caption",
-   "ceiling",
-   "columns",
-   "floor",
-   "tablet",
-   "wall"
+   "caption"
   ]
  },
  "230": {
@@ -105,14 +129,24 @@
   "express": [],
   "structure": "underground",
   "platform_width": "narrow",
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
    "color": null,
    "border": null,
    "rows": null,
    "style": "mosaic"
   },
-  "tablet": null,
+  "tablet": {
+   "style": "tile_letters",
+   "bg": "#ffffff",
+   "border": "#2f6b47",
+   "fg": "#111111",
+   "text": "WALL ST"
+  },
   "caption": null,
   "plaque": {
    "desc": "mosaic letter W in the trim",
@@ -120,29 +154,32 @@
    "colors": []
   },
   "columns": {
-   "kind": null,
-   "color": "#3aaca4",
+   "kind": "ibeam",
+   "color": "#456a78",
    "where": "edge",
    "spacing": null
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "flat",
+   "color": "#cfcabc"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#4a4a52"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Extremely narrow island that tapers at the north end; Vickers trim with mosaic W's and turquoise columns. North extension has 1950s tile with a lime green line lettered Wall St.",
+  "note": "Extremely narrow island: blue-grey I-beams along both edges, dark blue floor tile, white square-tiled track walls framed in dark steel, W tablets in a mosaic trim. The WALL ST black-on-white tablets over a green line are only at the north extension.",
   "sources": [
-   "https://subwaynut.com/irt/walln2/index.php"
+   "https://subwaynut.com/irt/walln2/index.php",
+   "https://en.wikipedia.org/wiki/Wall_Street_station_(IRT_Broadway\u2013Seventh_Avenue_Line)"
   ],
   "unverified": [
    "band",
-   "ceiling",
-   "columns",
-   "floor",
-   "tablet",
-   "wall"
+   "tablet"
   ]
  },
  "231": {
@@ -150,7 +187,11 @@
   "express": [],
   "structure": "underground",
   "platform_width": "narrow",
-  "wall": null,
+  "wall": {
+   "tile": null,
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
    "color": null,
    "border": null,
@@ -171,16 +212,19 @@
    "colors": []
   },
   "columns": {
-   "kind": null,
-   "color": "#2f6b47",
+   "kind": "ibeam",
+   "color": "#3f6a42",
    "where": "edge",
    "spacing": null
   },
   "ceiling": {
    "kind": "vault",
-   "color": null
+   "color": "#c6b994"
   },
-  "floor": null,
+  "floor": {
+   "kind": "tile",
+   "color": "#8a6a60"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -189,7 +233,7 @@
    "deep_tube",
    "platform_barriers"
   ],
-  "note": "Deep, dimly lit narrow island with rounded walls; mosaic sailing ships in the trim, large Clark Street-Brooklyn Heights name panels, green columns along each edge.",
+  "note": "Deep-bore narrow island with rounded cream walls and ceiling, riveted green I-beams along both edges, reddish-brown floor tile; mosaic sailing ships and Clark Street-Brooklyn Heights panels on the track walls.",
   "sources": [
    "https://subwaynut.com/irt/clarkn2/index.php",
    "https://en.wikipedia.org/wiki/Clark_Street_station",
@@ -197,66 +241,69 @@
   ],
   "unverified": [
    "band",
-   "ceiling",
-   "columns",
-   "floor",
    "tablet",
    "wall"
   ]
  },
  "232": {
-  "section": "W P d | u P W",
+  "section": "W P b W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
-  "wall": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
-   "color": null,
-   "border": null,
+   "color": "#6a5a44",
+   "border": "#2f5a5a",
    "rows": null,
    "style": "mosaic"
   },
   "tablet": {
    "style": "mosaic",
-   "bg": null,
-   "border": null,
-   "fg": null,
+   "bg": "#4a3a38",
+   "border": "#3f6f78",
+   "fg": "#e6e0cc",
    "text": "BOROUGH HALL",
    "font": "serif"
   },
   "caption": null,
   "plaque": {
-   "desc": "mosaic picture of Brooklyn Borough Hall in the trim",
+   "desc": "tablets picturing Brooklyn Borough Hall at intervals on the trim",
    "text": null,
    "colors": []
   },
   "columns": {
    "kind": "ibeam",
-   "color": "#1c2f66",
+   "color": "#2e4866",
    "where": "edge",
-   "spacing": null
+   "spacing": "normal"
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#3c3c40"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#5e5a52"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "Stacked side platforms (northbound above southbound), shown here side by side. BOROUGH HALL serif name tablets, trim with pictures of Borough Hall, dark blue I-beams.",
+  "features": [
+   "lower_level"
+  ],
+  "note": "Stacked side platforms, one track per level (northbound above southbound). BOROUGH HALL serif tablets, trim with pictures of Borough Hall, dark blue I-beams along the edge.",
   "sources": [
    "https://en.wikipedia.org/wiki/Borough_Hall/Court_Street_station",
-   "https://subwaynut.com/ct/borough_halln2/index.php"
+   "https://subwaynut.com/ct/borough_halln2/index.php",
+   "https://commons.wikimedia.org/wiki/File:IRT_Broadway-Seventh_Borough_Hall_Northbound_Platform.jpg",
+   "https://commons.wikimedia.org/wiki/File:IRT_Broadway-Seventh_Borough_Hall_Mosaic_Name_Tablet.jpg"
   ],
-  "unverified": [
-   "band",
-   "ceiling",
-   "floor",
-   "platform_width",
-   "section",
-   "tablet",
-   "wall"
-  ]
+  "unverified": []
  },
  "233": {
   "section": "W P d D U u P W",
@@ -285,12 +332,19 @@
   "plaque": null,
   "columns": {
    "kind": "tiled",
-   "color": "#ffffff",
+   "color": "#e9e7df",
    "where": "edge",
-   "spacing": null
+   "spacing": null,
+   "letter": "HOYT"
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#cdc8ba"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#85735f"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -298,14 +352,13 @@
   "features": [
    "tile_columns_letters"
   ],
-  "note": "Mismatched halves: western 1980s section has brown tile with red horizontal stripes and round red columns; eastern original section has white walls, grey mosaic trim, Hoyt Street-Bridge Street mosaic tablets and white tiled columns lettered HOYT. Express tracks pass in the middle.",
+  "note": "Eastern original section: white brick-shaped tile with a grey line and a tan-brown lower wall, white tiled columns lettered HOYT, brown-grey floor tile. The 1980s western section has brown tile with red stripes and round red columns; express tracks pass in the middle.",
   "sources": [
    "https://subwaynut.com/irt/hoytn2/index.php",
-   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line"
+   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line",
+   "https://en.wikipedia.org/wiki/Hoyt_Street_station"
   ],
   "unverified": [
-   "ceiling",
-   "floor",
    "platform_width",
    "tablet"
   ]
@@ -319,7 +372,7 @@
   "structure": "underground",
   "platform_width": "narrow",
   "wall": {
-   "tile": "white_3x6",
+   "tile": "white_square",
    "color": "#e9e7df",
    "rough": false
   },
@@ -338,10 +391,74 @@
    "colors": []
   },
   "columns": {
-   "kind": null,
-   "color": null,
-   "where": "center",
+   "kind": "ibeam",
+   "color": "#4f6b52",
+   "where": "edge",
    "spacing": null
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#3a3732"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#a29a8c"
+  },
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Two narrow islands with dull green I-beams along both edges, grey-beige floor tile, dark low ceiling; white track walls divided into squares by darker lines, N plaques, red-and-white striping.",
+  "sources": [
+   "https://subwaynut.com/irt/nevinsn2/index.php",
+   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line",
+   "https://en.wikipedia.org/wiki/Nevins_Street_station"
+  ],
+  "unverified": [
+   "band",
+   "tablet"
+  ]
+ },
+ "235": {
+  "section": "W P d c D P U c u P W",
+  "express": [
+   "4",
+   "5"
+  ],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#c08470",
+   "border": "#8c8a48",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#6e3f3c",
+   "border": "#8c8a48",
+   "fg": "#e8e4d8",
+   "text": "ATLANTIC AVENUE",
+   "font": "sans"
+  },
+  "caption": null,
+  "plaque": {
+   "desc": "terra-cotta relief of the letter A ringed with flowers",
+   "text": "A",
+   "colors": []
+  },
+  "columns": {
+   "kind": "castiron",
+   "color": "#2f6b47",
+   "where": "edge",
+   "spacing": null,
+   "between": true
   },
   "ceiling": {
    "kind": "flat",
@@ -352,70 +469,16 @@
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [
-   "lower_level"
-  ],
-  "note": "Two narrow island platforms, very low ceilings at one exit; white track walls divided into squares by lines of darker tile, N plaques, one 1908 name tablet per wall, mix of round and narrow I-beam columns.",
-  "sources": [
-   "https://subwaynut.com/irt/nevinsn2/index.php",
-   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line"
-  ],
-  "unverified": [
-   "band",
-   "ceiling",
-   "columns",
-   "floor",
-   "tablet"
-  ]
- },
- "235": {
-  "section": "W P d D P U u P W",
-  "express": [
-   "4",
-   "5"
-  ],
-  "structure": "underground",
-  "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": {
-   "style": "mosaic",
-   "bg": null,
-   "border": null,
-   "fg": null,
-   "text": "ATLANTIC AVENUE"
-  },
-  "caption": null,
-  "plaque": {
-   "desc": "terra-cotta relief of the letter A ringed with flowers",
-   "text": "A",
-   "colors": []
-  },
-  "columns": {
-   "kind": "ibeam",
-   "color": "#2f6b47",
-   "where": "edge",
-   "spacing": null
-  },
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [],
   "features": [],
-  "note": "Side-track-track-island-track-track-side. 1908 Heins & LaFarge look: restored mosaic Atlantic Avenue tablets, terra-cotta A reliefs with flowers, green round and I-beam columns; translucent glass-block-like wall to the LIRR on one side.",
+  "note": "Side platforms have green cast-iron columns, the express island I-beams (and some glass-block floor). White brick tile over pink marble wainscot, pink mosaic band, maroon Atlantic Avenue mosaic tablets in multicolour frames, faience A plaques with tulips.",
   "sources": [
    "https://subwaynut.com/ct/atlanticn2/index.php",
-   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line"
+   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line",
+   "https://en.wikipedia.org/wiki/Atlantic_Avenue\u2013Barclays_Center_station"
   ],
   "unverified": [
-   "band",
-   "ceiling",
-   "floor",
    "platform_width",
-   "tablet",
-   "wall"
+   "floor"
   ]
  },
  "236": {
@@ -423,19 +486,24 @@
   "express": [],
   "structure": "underground",
   "platform_width": "narrow",
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
-   "color": "#2f6b47",
-   "border": null,
+   "color": "#5d6b3c",
+   "border": "#2f4a35",
    "rows": null,
    "style": "mosaic"
   },
   "tablet": {
    "style": "mosaic",
-   "bg": "#1f4e8c",
-   "border": "#2f6b47",
-   "fg": "#ffffff",
-   "text": "BERGEN ST"
+   "bg": "#1f3f7a",
+   "border": "#5d6b3c",
+   "fg": "#d9c58a",
+   "text": "BERGEN ST.",
+   "font": "serif"
   },
   "caption": null,
   "plaque": {
@@ -452,8 +520,14 @@
    "where": "center",
    "spacing": null
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#a8a294"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#55504a"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -462,21 +536,21 @@
   "note": "Narrow separate side platforms facing fully tiled walls; mostly green Dual Contracts trim with B's on blue; white-on-blue tablets with green borders; green I-beams only at mid-platform fare control.",
   "sources": [
    "https://subwaynut.com/irt/bergenn2/index.php",
-   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line"
+   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line",
+   "https://en.wikipedia.org/wiki/Bergen_Street_station_(IRT_Eastern_Parkway_Line)"
   ],
-  "unverified": [
-   "ceiling",
-   "floor",
-   "tablet",
-   "wall"
-  ]
+  "unverified": []
  },
  "237": {
   "section": "W d P u W",
   "express": [],
   "structure": "underground",
   "platform_width": "wide",
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": null,
   "tablet": null,
   "caption": null,
@@ -487,36 +561,45 @@
   },
   "columns": {
    "kind": "ibeam",
-   "color": "#e3b21f",
+   "color": "#c48a2c",
    "where": "both",
-   "spacing": null
+   "spacing": "normal"
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#8a7a5c"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#a8a49a"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Extremely wide island (widest on the IRT) with three rows of yellow I-beam columns; dimly lit trim with small mosaic P's.",
+  "note": "Extremely wide island with three rows of ochre-yellow I-beams and light tile floor; trim with small mosaic P's. The IRT wings artwork is on the mezzanine only.",
   "sources": [
    "https://subwaynut.com/irt/grand_army_plazan2/index.php",
-   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line"
+   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line",
+   "https://en.wikipedia.org/wiki/Grand_Army_Plaza_station",
+   "https://commons.wikimedia.org/wiki/File:Grand_army_plaza_station_feb_2026.jpg"
   ],
   "unverified": [
    "band",
-   "ceiling",
-   "floor",
-   "tablet",
-   "wall"
+   "tablet"
   ]
  },
  "238": {
-  "section": "W P d u P W",
+  "section": "W P d c u P W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
    "color": "#2f6b47",
    "border": "#c9a13b",
@@ -542,29 +625,32 @@
   },
   "columns": {
    "kind": "ibeam",
-   "color": "#2f6b47",
+   "color": "#3f5a48",
    "where": "edge",
-   "spacing": null
+   "spacing": null,
+   "between": true
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "flat",
+   "color": "#c9c5b8"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#a8a294"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [
-   "lower_level"
-  ],
+  "features": [],
   "note": "Mostly green trim with gold inner line and B and M plaques; large two-line white-on-blue Eastern Parkway / Brooklyn Museum tablets with green, gold and brown borders; green I-beams.",
   "sources": [
    "https://subwaynut.com/irt/eastern_bklyn_museumn2/index.php",
-   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line"
+   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line",
+   "https://en.wikipedia.org/wiki/Eastern_Parkway\u2013Brooklyn_Museum_station"
   ],
   "unverified": [
-   "ceiling",
-   "floor",
-   "platform_width",
-   "wall"
+   "platform_width"
   ]
  },
  "239": {
@@ -575,7 +661,11 @@
   ],
   "structure": "underground",
   "platform_width": "normal",
-  "wall": null,
+  "wall": {
+   "tile": null,
+   "color": "#e8e2cc",
+   "rough": false
+  },
   "band": {
    "color": "#7a5234",
    "border": null,
@@ -598,33 +688,45 @@
    "kind": "ibeam",
    "color": "#e3b21f",
    "where": "edge",
-   "spacing": null
+   "spacing": "normal",
+   "between": true
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#7a6a36"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#8a8070"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Two island platforms with yellow I-beams along each track; mostly brown Vickers trim with F's; east end has 1950s tile with a wide blue band lettered Franklin Ave.",
+  "note": "Island platforms with two rows of bright yellow I-beams and black name signs; original trim with \"F\" tablets, plus a blue \"FRANKLIN AVE\" tile band on the 1950s extension at the north end.",
   "sources": [
    "https://subwaynut.com/ct/franklinn2/index.php",
-   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line"
+   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line",
+   "https://en.wikipedia.org/wiki/Franklin_Avenue/Botanic_Garden_station",
+   "https://commons.wikimedia.org/wiki/File:Franklin_Av_IRT_WB_plat_east_jeh.JPG",
+   "https://commons.wikimedia.org/wiki/File:Franklin_Avenue_IRT_Eastern_Parkway_0703.JPG",
+   "https://commons.wikimedia.org/wiki/File:Franklin_Avenue_Medgar_Evers_College_Station.jpg"
   ],
   "unverified": [
-   "ceiling",
-   "floor",
-   "tablet",
-   "wall"
+   "tablet"
   ]
  },
  "241": {
   "section": "W d P u W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
-  "wall": null,
+  "platform_width": "normal",
+  "wall": {
+   "tile": null,
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
    "color": "#7a5234",
    "border": null,
@@ -645,12 +747,18 @@
   },
   "columns": {
    "kind": "ibeam",
-   "color": "#7fb2d9",
+   "color": "#1f4690",
    "where": "edge",
    "spacing": null
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#4c4842"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#6f6a64"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -659,26 +767,28 @@
    "platform_barriers",
    "deep_tube"
   ],
-  "note": "Deep island with extra-wide light blue I-beams along both edges; mostly brown trim with P's; 1950s large-block tile with PRESIDENT ST in white on blue toward the south end.",
+  "note": "Deep island with wide cobalt-blue riveted I-beams along both edges, grey floor, dark ceiling; white track walls framed by black steel, brown trim with P's; PRESIDENT ST blue-bordered signs toward the south end.",
   "sources": [
    "https://subwaynut.com/irt/presidentn2/index.php",
    "https://en.wikipedia.org/wiki/President_Street%E2%80%93Medgar_Evers_College_station",
-   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line"
+   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line",
+   "https://en.wikipedia.org/wiki/President_Street\u2013Medgar_Evers_College_station"
   ],
   "unverified": [
-   "ceiling",
-   "floor",
-   "platform_width",
    "tablet",
    "wall"
   ]
  },
  "242": {
-  "section": "W P d u P W",
+  "section": "W P d c u P W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": null,
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
    "color": "#a57c52",
    "border": "#2c3f6e",
@@ -696,12 +806,19 @@
   "plaque": null,
   "columns": {
    "kind": "ibeam",
-   "color": "#8ab8dc",
+   "color": "#1f56a5",
    "where": "edge",
-   "spacing": null
+   "spacing": null,
+   "between": true
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#45423d"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#6b665f"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -709,27 +826,29 @@
   "features": [
    "platform_barriers"
   ],
-  "note": "Light brown trim with dark blue/brown border and a green line between; STERLING ST. white-on-brown tablets; light blue I-beams.",
+  "note": "Cobalt-blue I-beams on the side platforms, rows of black steel columns between the tracks, dark ceiling; light brown trim with dark blue/brown border, STERLING ST. white-on-brown tablets.",
   "sources": [
    "https://subwaynut.com/irt/sterlingn2/index.php",
    "https://en.wikipedia.org/wiki/Sterling_Street_station"
   ],
   "unverified": [
-   "ceiling",
-   "floor",
    "platform_width",
    "wall"
   ]
  },
  "243": {
-  "section": "W P d u P W",
+  "section": "W P d c u P W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
-   "color": "#a57c52",
-   "border": "#7a5234",
+   "color": "#a08448",
+   "border": "#5f6a3c",
    "rows": null,
    "style": "mosaic"
   },
@@ -744,36 +863,44 @@
   "plaque": null,
   "columns": {
    "kind": "ibeam",
-   "color": "#2f6b47",
+   "color": "#6fa68e",
    "where": "edge",
-   "spacing": null
+   "spacing": null,
+   "between": true
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#b9bdb4"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#5c5248"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Light brown trim edged in darker brown with a green line; WINTHROP ST. tablets on blue with green and brown borders; green I-beams; 1950s white-on-blue tile at the extensions.",
+  "note": "Light mint-green I-beams, white square tile, olive-brown trim with W plaques, dark concrete floor; black steel columns between the tracks. WINTHROP ST. blue tablets.",
   "sources": [
    "https://subwaynut.com/irt/winthropn2/index.php",
-   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line"
+   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line",
+   "https://en.wikipedia.org/wiki/Winthrop_Street_station"
   ],
   "unverified": [
-   "ceiling",
-   "floor",
-   "platform_width",
-   "tablet",
-   "wall"
+   "platform_width"
   ]
  },
  "244": {
-  "section": "W P d u P W",
+  "section": "W P d c u P W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": null,
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
    "color": "#b89a55",
    "border": "#2f6b47",
@@ -798,47 +925,54 @@
   },
   "columns": {
    "kind": "ibeam",
-   "color": null,
-   "where": "center",
-   "spacing": null
+   "color": "#557388",
+   "where": "edge",
+   "spacing": null,
+   "between": true
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#cfccc0"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#c6c0b4"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [
    {
     "where": "platform_wall",
-    "desc": "Louis Delsarte, Transitions (2001): four glass mosaic murals",
+    "desc": "Louis Delsarte, Transitions (2001): stained glass and glass mosaic neighbourhood scenes",
     "colors": []
    }
   ],
   "features": [],
-  "note": "Replica 1920 tiling (1997): green tile for about two feet above the floor topped by a yellow line; yellowish-brown trim with green border and C's; blue tablets with green borders.",
+  "note": "Replica 1920 tiling: green tile about two feet up topped by a yellow line, light brown trim with green border and C's, slate-blue I-beams, light floor tile with grey bands.",
   "sources": [
    "https://subwaynut.com/irt/churchn2/index.php",
-   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line"
+   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line",
+   "https://en.wikipedia.org/wiki/Church_Avenue_station_(IRT_Nostrand_Avenue_Line)"
   ],
   "unverified": [
-   "art",
-   "ceiling",
-   "columns",
-   "floor",
    "platform_width",
-   "tablet",
    "wall"
   ]
  },
  "245": {
-  "section": "W P d u P W",
+  "section": "W P d c u P W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
-   "color": "#d9a0a0",
-   "border": "#7a5234",
+   "color": "#b88a82",
+   "border": "#5f463a",
    "rows": null,
    "style": "mosaic"
   },
@@ -860,32 +994,37 @@
   },
   "columns": {
    "kind": "ibeam",
-   "color": "#c99a1a",
-   "where": "center",
-   "spacing": null
+   "color": "#a9782a",
+   "where": "edge",
+   "spacing": null,
+   "between": true
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#8d877b"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#6b5f54"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Unusually pink: pink trim with brown border and B's; BEVERLY ROAD tablets on brown with pink border; dark yellow I-beams down the middle of each platform; white-on-grey 1960s tile at the ends.",
+  "note": "Mustard-brown I-beams, white square tile, dusty pink trim with brown border and B plaques, dark floor; black steel columns between the tracks.",
   "sources": [
    "https://subwaynut.com/irt/beverlyn2/index.php",
-   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line"
+   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line",
+   "https://en.wikipedia.org/wiki/Beverly_Road_station"
   ],
   "unverified": [
-   "ceiling",
-   "floor",
    "platform_width",
-   "tablet",
-   "wall"
+   "tablet"
   ]
  },
  "246": {
-  "section": "W P d u P W",
+  "section": "W P d c u P W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
@@ -913,37 +1052,43 @@
   },
   "columns": {
    "kind": "ibeam",
-   "color": "#2f6b47",
-   "where": "center",
-   "spacing": null
+   "color": "#3f6148",
+   "where": "edge",
+   "spacing": null,
+   "between": true
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#6e6c66"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#8c877e"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Almost all-green trim with N's, blue tablets with green borders, green I-beams down the middle; 1960s white-on-blue tile toward the ends.",
+  "note": "Dark green I-beams near the platform edge, rows of black columns between the tracks, grey concrete floor; all-green trim with N's, blue tablets with green borders.",
   "sources": [
    "https://subwaynut.com/irt/newkirkn2/index.php",
-   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line"
+   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line",
+   "https://en.wikipedia.org/wiki/Newkirk_Avenue\u2013Little_Haiti_station"
   ],
   "unverified": [
-   "ceiling",
-   "floor",
    "platform_width",
    "tablet",
    "wall"
   ]
  },
  "247": {
-  "section": "W P d u P W",
+  "section": "W P d c u P W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
   "wall": {
-   "tile": "white_3x6",
+   "tile": "white_square",
    "color": "#e9e7df",
    "rough": false
   },
@@ -970,58 +1115,66 @@
   },
   "columns": {
    "kind": "ibeam",
-   "color": "#7fb2d9",
+   "color": "#55737e",
    "where": "edge",
-   "spacing": null
+   "spacing": null,
+   "between": true
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#d3d0c6"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#bab5a9"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [
    {
     "where": "platform_wall",
-    "desc": "Muriel Castanis, Flatbush Floogies (1996): bronze reliefs",
-    "colors": []
+    "desc": "Muriel Castanis, Flatbush Floogies (1996): cast bronze relief panels",
+    "colors": [
+     "#5f6b52"
+    ]
    }
   ],
   "features": [],
   "note": "Terminal with bumper blocks, platforms wrapping around the end; white walls with a wavy mostly-blue tile dado that rises under each F; blue trim with colourful border; restored red tablets with blue borders; light blue I-beams.",
   "sources": [
    "https://subwaynut.com/irt/flatbushn2/index.php",
-   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line"
+   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line",
+   "https://en.wikipedia.org/wiki/Flatbush_Avenue\u2013Brooklyn_College_station"
   ],
   "unverified": [
-   "art",
-   "ceiling",
-   "floor",
    "platform_width",
    "tablet"
   ]
  },
  "248": {
-  "section": "W P d | u P W",
+  "section": "W P b c x W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
   "wall": {
-   "tile": "white_3x6",
+   "tile": "white_square",
    "color": "#e9e7df",
    "rough": false
   },
   "band": {
-   "color": "#c9a85a",
-   "border": "#7a5234",
+   "color": "#a89468",
+   "border": "#5f4a34",
    "rows": null,
    "style": "mosaic"
   },
   "tablet": {
    "style": "mosaic",
-   "bg": "#1f4e8c",
-   "border": "#7a5234",
-   "fg": "#ffffff",
-   "text": "NOSTRAND AVE"
+   "bg": "#8a7a5c",
+   "border": "#5f4a34",
+   "fg": "#d8cfae",
+   "text": "NOSTRAND AVE.",
+   "font": "serif"
   },
   "caption": null,
   "plaque": {
@@ -1034,36 +1187,47 @@
   },
   "columns": {
    "kind": "ibeam",
-   "color": "#2f6b47",
-   "where": "center",
-   "spacing": null
+   "color": "#4f7a62",
+   "where": "edge",
+   "spacing": null,
+   "between": true
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#4a3c30"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#64503f"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "Stacked side platforms, shown side by side. Tan-yellow trim with narrow blue and wide dark brown borders and N's; blue-and-brown tablets; green I-beams near the exit; platforms widen mid-length.",
+  "features": [
+   "lower_level"
+  ],
+  "note": "Stacked side platforms; on each level a local track and a bypass express track. White square tile, tan-and-brown mosaic trim and name tablets, green I-beams, brown floor tile.",
   "sources": [
    "https://subwaynut.com/irt/nostrandn3/index.php",
-   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line"
+   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line",
+   "https://en.wikipedia.org/wiki/Nostrand_Avenue_station_(IRT_Eastern_Parkway_Line)"
   ],
   "unverified": [
-   "ceiling",
-   "floor",
    "platform_width",
-   "section",
    "tablet"
   ]
  },
  "249": {
-  "section": "W P d | u P W",
+  "section": "W P b c x W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
    "color": "#d9ab2b",
    "border": "#8fbf3f",
@@ -1088,33 +1252,39 @@
   },
   "columns": {
    "kind": "ibeam",
-   "color": "#e3b21f",
-   "where": "center",
-   "spacing": null
+   "color": "#d4961f",
+   "where": "edge",
+   "spacing": null,
+   "between": true
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#c8c0aa"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#57493c"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "Stacked side platforms, shown side by side. Golden-yellow trim with narrow blue and wide lime green borders and K's; speckled blue tablets; yellow I-beams mid-platform; white-on-black 1950s tile at the ends.",
+  "features": [
+   "lower_level"
+  ],
+  "note": "Stacked side platforms with a bypass express track on each level. Golden-yellow I-beams, white square tile, golden trim with lime border and K's, dark floor, cream ceiling.",
   "sources": [
    "https://subwaynut.com/irt/kingstonn3/index.php",
-   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line"
+   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line",
+   "https://en.wikipedia.org/wiki/Kingston_Avenue_station"
   ],
   "unverified": [
-   "ceiling",
-   "floor",
    "platform_width",
-   "section",
-   "tablet",
-   "wall"
+   "tablet"
   ]
  },
  "250": {
-  "section": "W d P D | u P U W",
+  "section": "W u P U W",
   "express": [
    "4"
   ],
@@ -1138,13 +1308,13 @@
   },
   "columns": {
    "kind": "ibeam",
-   "color": "#1f4fa0",
+   "color": "#e3b21f",
    "where": "edge",
    "spacing": null,
    "by_dir": {
     "d": {
      "kind": "ibeam",
-     "color": "#1f4fa0"
+     "color": "#2c3a68"
     },
     "u": {
      "kind": "ibeam",
@@ -1152,8 +1322,14 @@
     }
    }
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#7a6434"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#b3a78e"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -1164,18 +1340,18 @@
     "colors": []
    }
   ],
-  "features": [],
-  "note": "Two stacked islands, shown side by side. Golden trim with U's; yellow-orange tile under it on the upper (southbound) level with park blue I-beams, dark blue tile on the lower (Manhattan) level with golden yellow I-beams. Good Morning, Good Night art.",
+  "features": [
+   "lower_level"
+  ],
+  "note": "Two stacked islands (southbound above, northbound below), shown here as the northbound level with golden-yellow steel and dark blue tile under the trim; the upper level has dark blue I-beams and yellow-orange tile. Beige floor with grey squares, golden U trim, sun and moon tiles.",
   "sources": [
    "https://subwaynut.com/irt/utican3/index.php",
-   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line"
+   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line",
+   "https://en.wikipedia.org/wiki/Crown_Heights\u2013Utica_Avenue_station"
   ],
   "unverified": [
    "art",
-   "ceiling",
-   "floor",
    "platform_width",
-   "section",
    "tablet",
    "wall"
   ]
@@ -1192,16 +1368,19 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#b3ab9c"
+  },
   "canopy": {
-   "cover": "full",
-   "color": null,
-   "posts": "#2f6b47",
-   "style": null
+   "cover": "center",
+   "color": "#5a4636",
+   "posts": "#2f5248",
+   "style": "flat"
   },
   "windscreen": {
    "kind": "metal_panel",
-   "color": "#e8dfc0",
+   "color": "#e6dfc8",
    "height": "full"
   },
   "surroundings": [
@@ -1215,20 +1394,19 @@
    }
   ],
   "features": [],
-  "note": "Elevated; cream metal windscreens and canopy almost full length on green cantilevered beams; low black fence and lampposts at the bare ends; daylight through the gap between tracks.",
+  "note": "Elevated: cream windscreens and brown canopy with green framing only on the middle third; the rest has black waist-high fences and lampposts. Open gap between the tracks.",
   "sources": [
    "https://subwaynut.com/irt/sutter_rutlandn3/index.php",
-   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line"
+   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line",
+   "https://en.wikipedia.org/wiki/Sutter_Avenue\u2013Rutland_Road_station"
   ],
   "unverified": [
-   "art",
-   "canopy",
-   "floor",
-   "platform_width"
+   "platform_width",
+   "art"
   ]
  },
  "252": {
-  "section": "W P d u P W",
+  "section": "W P d o u P W",
   "express": [],
   "structure": "elevated",
   "platform_width": null,
@@ -1239,16 +1417,19 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#b0a48c"
+  },
   "canopy": {
-   "cover": "end",
-   "color": null,
-   "posts": "#2f6b47",
-   "style": null
+   "cover": "full",
+   "color": "#5a3a2e",
+   "posts": "#1f4a40",
+   "style": "flat"
   },
   "windscreen": {
    "kind": "metal_panel",
-   "color": "#e8dfc0",
+   "color": "#e6dfc8",
    "height": "full"
   },
   "surroundings": [
@@ -1264,16 +1445,15 @@
    }
   ],
   "features": [],
-  "note": "Elevated; canopy from partway along to the exit end, green cantilever steelwork, cream windscreens, low black fence on open ends.",
+  "note": "Elevated: canopy almost full length (bare west end), cream windscreen panels in dark green frames, open gap between the tracks.",
   "sources": [
    "https://subwaynut.com/irt/saratogan3/index.php",
-   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line"
+   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line",
+   "https://en.wikipedia.org/wiki/Saratoga_Avenue_station_(IRT_New_Lots_Line)"
   ],
   "unverified": [
-   "art",
-   "canopy",
-   "floor",
-   "platform_width"
+   "platform_width",
+   "art"
   ]
  },
  "253": {
@@ -1288,16 +1468,19 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8f8a80"
+  },
   "canopy": {
    "cover": "full",
-   "color": null,
-   "posts": "#2f6b47",
-   "style": null
+   "color": "#453a2c",
+   "posts": "#24403a",
+   "style": "flat"
   },
   "windscreen": {
    "kind": "metal_panel",
-   "color": "#e8dfc0",
+   "color": "#e6dfc8",
    "height": "full"
   },
   "surroundings": [
@@ -1315,13 +1498,12 @@
   "note": "Elevated with an empty centre-track space (small shed at the east end); green-and-cream windscreens, green canopy beams, brick housing towers behind the platform ends.",
   "sources": [
    "https://subwaynut.com/irt/rockawayn3/index.php",
-   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line"
+   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line",
+   "https://en.wikipedia.org/wiki/Rockaway_Avenue_station_(IRT_New_Lots_Line)"
   ],
   "unverified": [
-   "art",
-   "canopy",
-   "floor",
-   "platform_width"
+   "platform_width",
+   "art"
   ]
  },
  "254": {
@@ -1336,20 +1518,24 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#cfc6b0"
+  },
   "canopy": {
    "cover": "full",
-   "color": null,
-   "posts": "#2f6b47",
-   "style": null
+   "color": "#3f4a3a",
+   "posts": "#2f5248",
+   "style": "flat"
   },
   "windscreen": {
-   "kind": null,
-   "color": null,
+   "kind": "metal_panel",
+   "color": "#e6dfc8",
    "height": "full"
   },
   "surroundings": [
-   "city"
+   "city",
+   "trees"
   ],
   "art": [
    {
@@ -1364,14 +1550,12 @@
   "note": "Elevated, canopied and windscreened end to end; unpowered third track in the middle; footbridge transfer over the L tracks.",
   "sources": [
    "https://subwaynut.com/irt/juniusn3/index.php",
-   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line"
+   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line",
+   "https://en.wikipedia.org/wiki/Junius_Street_station"
   ],
   "unverified": [
-   "art",
-   "canopy",
-   "floor",
    "platform_width",
-   "windscreen"
+   "art"
   ]
  },
  "255": {
@@ -1386,16 +1570,19 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#b59e86"
+  },
   "canopy": {
    "cover": "full",
-   "color": null,
-   "posts": "#2f6b47",
-   "style": null
+   "color": "#4a3a2c",
+   "posts": "#24403a",
+   "style": "flat"
   },
   "windscreen": {
    "kind": "metal_panel",
-   "color": "#e8dfc0",
+   "color": "#e6dfc8",
    "height": "full"
   },
   "surroundings": [
@@ -1412,13 +1599,12 @@
   "note": "Simple Livonia Avenue el: green-and-cream windscreens, green cantilever supports, low black fence on the exposed ends.",
   "sources": [
    "https://subwaynut.com/irt/pennsylvanian3/index.php",
-   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line"
+   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line",
+   "https://en.wikipedia.org/wiki/Pennsylvania_Avenue_station_(IRT_New_Lots_Line)"
   ],
   "unverified": [
-   "art",
-   "canopy",
-   "floor",
-   "platform_width"
+   "platform_width",
+   "art"
   ]
  },
  "256": {
@@ -1435,14 +1621,14 @@
   "ceiling": null,
   "floor": null,
   "canopy": {
-   "cover": null,
-   "color": null,
-   "posts": "#2f6b47",
-   "style": null
+   "cover": "full",
+   "color": "#4a3a2c",
+   "posts": "#24403a",
+   "style": "flat"
   },
   "windscreen": {
    "kind": "metal_panel",
-   "color": "#e8dfc0",
+   "color": "#e6dfc8",
    "height": "full"
   },
   "surroundings": [
@@ -1459,13 +1645,13 @@
   "note": "Sun-swept el with cream metal windscreens, green trim and small mesh view openings; green cantilever beams.",
   "sources": [
    "https://subwaynut.com/irt/van_siclenn3/index.php",
-   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line"
+   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line",
+   "https://en.wikipedia.org/wiki/Van_Siclen_Avenue_station_(IRT_New_Lots_Line)"
   ],
   "unverified": [
-   "art",
-   "canopy",
    "floor",
-   "platform_width"
+   "platform_width",
+   "art"
   ]
  },
  "257": {
@@ -1480,91 +1666,96 @@
   "plaque": null,
   "columns": null,
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#9a9184"
+  },
   "canopy": {
    "cover": "full",
-   "color": null,
-   "posts": null,
-   "style": null
+   "color": "#5f8a78",
+   "posts": "#4a7a6c",
+   "style": "peaked"
   },
-  "windscreen": null,
+  "windscreen": {
+   "kind": "none",
+   "color": null,
+   "height": null
+  },
   "surroundings": [
    "city",
-   "yard"
+   "yard",
+   "trees"
   ],
   "art": [],
   "features": [],
-  "note": "Narrow elevated island terminal, canopied for most of its length; tracks continue past the end into Livonia Yard.",
+  "note": "Narrow elevated island terminal with a green peaked canopy on lattice steel for most of its length, black lampposts on the bare end; tracks run on into Livonia Yard.",
   "sources": [
    "https://subwaynut.com/irt/new_lotsn3/index.php",
-   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line"
+   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line",
+   "https://en.wikipedia.org/wiki/New_Lots_Avenue_station_(IRT_New_Lots_Line)"
   ],
-  "unverified": [
-   "canopy",
-   "floor",
-   "windscreen"
-  ]
+  "unverified": []
  },
  "423": {
-  "section": "W P d u P W",
+  "section": "W P d c u P W",
   "express": [],
   "structure": "underground",
-  "platform_width": null,
+  "platform_width": "normal",
   "wall": {
-   "tile": null,
-   "color": "#eae8e2",
+   "tile": "white_3x6",
+   "color": "#e8e0cc",
    "rough": false
   },
   "band": {
-   "color": "#2f6b47",
-   "border": "#c9807a",
+   "color": "#b08a44",
+   "border": "#6a4a24",
    "rows": null,
    "style": "relief"
   },
   "tablet": {
    "style": "ceramic",
-   "bg": "#2f6b47",
-   "border": "#7a5a9e",
-   "fg": "#ffffff",
-   "text": "Borough Hall"
+   "bg": "#5a3c24",
+   "border": "#b08a44",
+   "fg": "#f0e6c8",
+   "text": "BOROUGH HALL",
+   "font": "sans"
   },
   "caption": null,
   "plaque": {
-   "desc": "BH faience plaque",
+   "desc": "round BH monogram medallion above a brown pilaster",
    "text": "BH",
    "colors": [
-    "#1f4e8c",
-    "#2f6b47",
-    "#e3b21f"
+    "#b08a44",
+    "#5a3c24"
    ]
   },
   "columns": {
    "kind": "ibeam",
-   "color": "#2f6b47",
+   "color": "#4a5a3a",
    "where": "edge",
-   "spacing": null
+   "spacing": "normal",
+   "between": true
   },
   "ceiling": {
    "kind": "jackarch",
    "color": null
   },
-  "floor": null,
+  "floor": {
+   "kind": "tile",
+   "color": "#6a4e3c"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Pink marble wainscot under white glass tile; green and rose pilasters with brown/buff swags and blue-green-yellow BH faience plaques; green I-beams and jack-arch ceiling.",
+  "note": "Cream brick tile over a brown marble-like wainscot, ochre Greek-key frieze with BH medallions, BOROUGH HALL tablets, riveted green I-beams and a brown tile floor.",
   "sources": [
    "https://en.wikipedia.org/wiki/Borough_Hall/Court_Street_station",
-   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line"
+   "https://www.nycsubway.org/wiki/IRT_Brooklyn_Line",
+   "https://commons.wikimedia.org/wiki/File:IRT_Eastern_Parkway_Borough_Hall_Northbound_Platform.jpg",
+   "https://commons.wikimedia.org/wiki/File:Boro_Hall_45_wall_jeh.JPG"
   ],
-  "unverified": [
-   "band",
-   "ceiling",
-   "floor",
-   "platform_width",
-   "wall"
-  ]
+  "unverified": []
  }
 }

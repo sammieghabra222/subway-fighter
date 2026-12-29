@@ -16,38 +16,46 @@
   "plaque": null,
   "columns": {
    "kind": "ibeam",
-   "color": "#8e1f2f",
-   "where": null,
-   "spacing": null
+   "color": "#17181f",
+   "where": "center",
+   "spacing": "normal"
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#cfcabb"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#85827e"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Terminal island platform: claret/maroon band of half-size tiles with a faint grey border, maroon (cherry red) I-beams; renovated 1998-99.",
+  "note": "Terminal island platform with a single centre row of near-black columns, grey speckled tile floor and a beamed cream ceiling; maroon tile colour (renovated 1998-99).",
   "sources": [
    "https://subwaynut.com/ind/207a/index.php",
    "https://en.wikipedia.org/wiki/Inwood%E2%80%93207th_Street_station",
-   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
+   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line",
+   "https://en.wikipedia.org/wiki/Inwood–207th_Street_station"
   ],
   "unverified": [
-   "art",
-   "ceiling",
-   "floor",
    "platform_width",
-   "tablet",
    "wall"
-  ]
+  ],
+  "bench": "wood"
  },
  "A03": {
   "section": "W P d x x u P W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": null,
+   "color": "#e9e6db",
+   "rough": false
+  },
   "band": null,
   "tablet": {
    "style": "mosaic",
@@ -64,12 +72,18 @@
   "plaque": null,
   "columns": {
    "kind": "ibeam",
-   "color": "#e0b320",
+   "color": "#c08a2c",
    "where": "edge",
    "spacing": "normal"
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#bdb6a4"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#6f665a"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -82,10 +96,8 @@
    "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
   ],
   "unverified": [
-   "ceiling",
-   "floor",
    "platform_width",
-   "wall"
+   "wall.tile"
   ]
  },
  "A05": {
@@ -94,9 +106,9 @@
   "structure": "underground",
   "platform_width": null,
   "wall": {
-   "tile": null,
-   "color": "#e9e7df",
-   "rough": null
+   "tile": "white_square",
+   "color": "#e9e6db",
+   "rough": false
   },
   "band": null,
   "tablet": {
@@ -114,15 +126,19 @@
   "plaque": null,
   "columns": {
    "kind": "concrete",
-   "color": "#e9e7df",
+   "color": "#35332c",
    "where": "center",
-   "spacing": null
+   "spacing": "normal",
+   "between": true
   },
   "ceiling": {
    "kind": "vault",
-   "color": null
+   "color": "#b5b0a2"
   },
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#6e6a63"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -130,16 +146,13 @@
   "features": [
    "deep_tube"
   ],
-  "note": "Deep station: double barrel vault with a row of white arches between the tracks; narrow white tiled panels and alcoves, maroon \"190\" mosaics.",
+  "note": "Deep station: low double barrel vault with a dark arcade between the tracks, white tiled arched alcoves and maroon \"190\" mosaics; grey concrete floor.",
   "sources": [
    "https://subwaynut.com/ind/190a/index.php",
    "https://en.wikipedia.org/wiki/190th_Street_station",
    "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
   ],
   "unverified": [
-   "ceiling.color",
-   "columns.kind",
-   "floor",
    "platform_width"
   ]
  },
@@ -149,9 +162,9 @@
   "structure": "underground",
   "platform_width": null,
   "wall": {
-   "tile": null,
-   "color": "#e9e7df",
-   "rough": null
+   "tile": "white_square",
+   "color": "#eeece6",
+   "rough": false
   },
   "band": null,
   "tablet": {
@@ -170,13 +183,17 @@
    "kind": "none",
    "color": null,
    "where": "none",
-   "spacing": null
+   "spacing": null,
+   "between": false
   },
   "ceiling": {
    "kind": "vault",
-   "color": null
+   "color": "#e8e6e0"
   },
-  "floor": null,
+  "floor": {
+   "kind": "concrete",
+   "color": "#8b8781"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -194,16 +211,14 @@
   "note": "One giant white vaulted tube with a mezzanine bridging above, no columns; white arches frame tiled panels, every third with a purple \"181\" mosaic.",
   "sources": [
    "https://subwaynut.com/ind/181a/index.php",
-   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
+   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line",
+   "https://en.wikipedia.org/wiki/181st_Street_station_(IND_Eighth_Avenue_Line)"
   ],
   "unverified": [
-   "art",
-   "band",
-   "ceiling.color",
-   "floor",
-   "platform_width",
-   "wall.tile"
-  ]
+   "art.colors",
+   "platform_width"
+  ],
+  "bench": "wood"
  },
  "A07": {
   "section": "W d P u W",
@@ -211,48 +226,57 @@
   "structure": "underground",
   "platform_width": null,
   "wall": {
-   "tile": null,
-   "color": "#e9e7df",
-   "rough": null
+   "tile": "white_3x6",
+   "color": "#e4e2da",
+   "rough": false
   },
   "band": null,
   "tablet": null,
   "caption": null,
   "plaque": null,
   "columns": {
-   "kind": null,
-   "color": "#2f6b45",
+   "kind": "ibeam",
+   "color": "#1f5c3f",
    "where": "center",
-   "spacing": null
+   "spacing": "normal"
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#c4bca8"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#6d6a66"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Single island platform with plain white tile walls, no trim line or name mosaic, and one row of green centre columns.",
+  "note": "Single island platform with one row of green centre columns; plain white brick-shaped wall tile over a dark olive-green lower wall, no trim band or name mosaic.",
   "sources": [
    "https://subwaynut.com/ind/175a/index.php",
-   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
+   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line",
+   "https://en.wikipedia.org/wiki/175th_Street_station_(IND_Eighth_Avenue_Line)"
   ],
   "unverified": [
-   "ceiling",
-   "columns.kind",
-   "floor",
-   "platform_width",
-   "wall.tile"
+   "platform_width"
   ]
  },
  "A09": {
-  "section": "W d P b b P u W",
-  "express": [],
+  "section": "W D P d u P U W",
+  "express": [
+   "A"
+  ],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e6e2d0",
+   "rough": false
+  },
   "band": {
-   "color": "#7b2450",
+   "color": "#6e1f2c",
    "border": "#111111",
    "rows": null,
    "style": "solid"
@@ -260,34 +284,39 @@
   "tablet": null,
   "caption": {
    "text": "168",
-   "style": "other"
+   "style": "white_on_black"
   },
   "plaque": null,
   "columns": {
-   "kind": null,
-   "color": "#111111",
-   "where": null,
-   "spacing": null
+   "kind": "ibeam",
+   "color": "#15161c",
+   "where": "center",
+   "spacing": "normal"
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#8d8468"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#77736b"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Two island platforms: A trains on the outer wall tracks, C trains terminate on the middle pair. Maroon trim with black border and \"168\" tiles below, black columns, no name tablets.",
+  "note": "Two island platforms: A express on the outer wall tracks, C trains terminate on the inner pair. Maroon trim with black border, \"168\" tiles below, black I-beams.",
   "sources": [
    "https://subwaynut.com/ct/168a/index.php",
-   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
+   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line",
+   "https://en.wikipedia.org/wiki/168th_Street_station_(New_York_City_Subway)",
+   "https://commons.wikimedia.org/wiki/File:168_Street_wall_vc.jpg",
+   "https://commons.wikimedia.org/wiki/File:Downtown_A_and_C_trains_at_168th_Street_June_2026_1.jpg",
+   "https://commons.wikimedia.org/wiki/File:168th_Street_A_C_Station_-_55178649381.jpg"
   ],
   "unverified": [
-   "ceiling",
-   "columns.kind",
-   "columns.where",
-   "floor",
-   "platform_width",
-   "wall"
+   "platform_width"
   ]
  },
  "A10": {
@@ -295,25 +324,39 @@
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": {
-   "color": "#d4a017",
-   "border": "#111111",
-   "rows": null,
-   "style": "solid"
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e6db",
+   "rough": false
   },
+  "band": null,
   "tablet": {
-   "style": null,
-   "bg": "#111111",
-   "border": "#d4a017",
+   "style": "mosaic",
+   "bg": "#a86a1c",
+   "border": "#111111",
    "fg": "#ffffff",
-   "text": "163RD ST.-AMSTERDAM AV."
+   "text": "163RD STREET AMSTERDAM AVE.",
+   "font": "sans"
   },
-  "caption": null,
+  "caption": {
+   "text": "163",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#202224",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#c9bda4"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#b0aca4"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -325,84 +368,109 @@
    }
   ],
   "features": [],
-  "note": "Two wall platforms; gold band with black border and a reversed-colour name tablet.",
+  "note": "Renovated side platforms: white square tile, two-line ochre-yellow name mosaics with black border, no trim band, dark grey I-beams, pale floor and wooden leaning benches.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
+   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line",
+   "https://en.wikipedia.org/wiki/163rd_Street–Amsterdam_Avenue_station"
   ],
   "unverified": [
-   "art",
-   "ceiling",
-   "columns",
-   "floor",
-   "platform_width",
-   "tablet.bg",
-   "tablet.fg",
-   "tablet.text",
-   "wall"
-  ]
+   "art.colors",
+   "platform_width"
+  ],
+  "bench": "wood"
  },
  "A11": {
-  "section": "W P d u P W",
+  "section": "W P d c u P W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e6db",
+   "rough": false
+  },
   "band": null,
   "tablet": {
-   "style": null,
-   "bg": "#d4a017",
+   "style": "mosaic",
+   "bg": "#b8761c",
    "border": "#111111",
    "fg": "#ffffff",
-   "text": "155TH ST."
+   "text": "155TH ST.",
+   "font": "sans"
   },
-  "caption": null,
+  "caption": {
+   "text": "155",
+   "style": "white_on_black"
+  },
   "plaque": null,
   "columns": {
    "kind": "ibeam",
-   "color": "#d4a017",
-   "where": null,
-   "spacing": null
+   "color": "#a9762f",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#a9a596"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#6f6c68"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Two wall platforms with gold, black-bordered name tablets, no trim band, gold I-beams.",
+  "note": "Side platforms with white square tile, ochre name mosaics with black border, no trim band, gold-brown I-beams near the edge and columns between the tracks.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
+   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line",
+   "https://en.wikipedia.org/wiki/155th_Street_station_(IND_Eighth_Avenue_Line)"
   ],
   "unverified": [
-   "ceiling",
-   "floor",
-   "platform_width",
-   "tablet.fg",
-   "tablet.text",
-   "wall"
+   "platform_width"
   ]
  },
  "A12": {
-  "section": "W d P D U P u W",
+  "section": "W d c P D c U P c u W",
   "express": [
    "A"
   ],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e6db",
+   "rough": false
+  },
   "band": {
-   "color": "#d4a017",
+   "color": "#c8961e",
    "border": "#111111",
-   "rows": null,
+   "rows": 2,
    "style": "solid"
   },
   "tablet": null,
-  "caption": null,
+  "caption": {
+   "text": "145",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#d0a04a",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#d5ccb4"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#6b6864"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -410,57 +478,68 @@
   "features": [
    "lower_level"
   ],
-  "note": "Upper level: two island platforms, four tracks, gold band with black border; a lower level lies beneath.",
+  "note": "Upper level: two island platforms, four tracks with dark columns between them; golden-yellow I-beams, two-tile yellow band with black border and \"145\" tiles.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
+   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line",
+   "https://en.wikipedia.org/wiki/145th_Street_station_(IND_lines)"
   ],
   "unverified": [
-   "ceiling",
-   "columns",
-   "floor",
-   "platform_width",
-   "section",
-   "tablet",
-   "wall"
+   "platform_width"
   ]
  },
  "A14": {
-  "section": "W P d x x x x u P W",
+  "section": "W P d c x c D c U c x c u P W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e6db",
+   "rough": false
+  },
   "band": null,
   "tablet": {
-   "style": null,
-   "bg": "#1f5c3a",
+   "style": "mosaic",
+   "bg": "#1d4a40",
    "border": "#111111",
    "fg": "#ffffff",
-   "text": "135TH ST."
+   "text": "135TH ST.",
+   "font": "sans"
   },
-  "caption": null,
+  "caption": {
+   "text": "135",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#245247",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#d2cec0"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#77736d"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Local side platforms beside six tracks; dark green black-bordered name tablets and no trim band.",
+  "note": "Local side platforms beside six tracks; white square tile, Prussian green black-bordered name mosaics, hunter green I-beams, no trim band.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
+   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line",
+   "https://en.wikipedia.org/wiki/135th_Street_station_(IND_Eighth_Avenue_Line)"
   ],
   "unverified": [
-   "ceiling",
-   "columns",
-   "floor",
-   "platform_width",
-   "section",
-   "tablet.text",
-   "wall"
-  ]
+   "platform_width"
+  ],
+  "bench": "wood"
  },
  "A15": {
   "section": "W d P D U P u W",
@@ -471,76 +550,105 @@
   "structure": "underground",
   "platform_width": null,
   "wall": {
-   "tile": "brick",
-   "color": "#d8c59a",
-   "rough": null
+   "tile": null,
+   "color": "#e8e4d4",
+   "rough": false
   },
   "band": {
-   "color": "#2e7d6b",
+   "color": "#1f4f3c",
    "border": "#111111",
    "rows": null,
    "style": "solid"
   },
   "tablet": null,
-  "caption": null,
+  "caption": {
+   "text": "125",
+   "style": "white_on_black"
+  },
   "plaque": null,
   "columns": {
    "kind": "ibeam",
-   "color": "#1f5c3a",
-   "where": null,
-   "spacing": null
+   "color": "#1f4a38",
+   "where": "center",
+   "spacing": "normal"
   },
-  "ceiling": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": null
+  },
   "floor": {
    "kind": "tile",
-   "color": "#8a4a38"
+   "color": "#7d4a36"
   },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
-  "features": [],
-  "note": "Express stop: marine green band with black border, no name tablets, green I-beams, buff brick walls and reddish-brown brick floor.",
+  "features": [
+   "curved"
+  ],
+  "note": "Express stop: dark green band with black border over white track walls with a dark lower dado, one row of green I-beams per island, reddish-brown brick floor, buff-tiled stair piers; curved.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
+   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line",
+   "https://en.wikipedia.org/wiki/125th_Street_station_(IND_Eighth_Avenue_Line)"
   ],
   "unverified": [
-   "ceiling",
+   "ceiling.color",
    "platform_width",
-   "section",
-   "wall"
+   "wall.tile"
   ]
  },
  "A16": {
-  "section": "W P d D U u P W",
+  "section": "W P d c D U c u P W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece7d6",
+   "rough": false
+  },
   "band": null,
-  "tablet": null,
-  "caption": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#1c2350",
+   "border": "#111111",
+   "fg": "#ffffff",
+   "text": "116TH ST.",
+   "font": "sans"
+  },
+  "caption": {
+   "text": "116",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2c4a70",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#d0c9b4"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#8d887d"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Plain local stop with no colour band; express trains run through the middle tracks.",
+  "note": "Local side platforms with blue riveted I-beams, white square tile, midnight blue name mosaics and no trim band; express tracks run through the middle.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
+   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line",
+   "https://en.wikipedia.org/wiki/116th_Street_station_(IND_Eighth_Avenue_Line)"
   ],
   "unverified": [
-   "ceiling",
-   "columns",
-   "floor",
-   "platform_width",
-   "section",
-   "tablet",
-   "wall"
+   "platform_width"
   ]
  },
  "A17": {
@@ -548,20 +656,39 @@
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e6db",
+   "rough": false
+  },
   "band": null,
   "tablet": {
-   "style": "ceramic",
-   "bg": null,
-   "border": null,
+   "style": "mosaic",
+   "bg": "#1c2350",
+   "border": "#111111",
    "fg": "#ffffff",
-   "text": "110TH ST. CATHEDRAL PKWY"
+   "text": "110TH STREET CATHEDRAL P'KWAY.",
+   "font": "sans"
   },
-  "caption": null,
+  "caption": {
+   "text": "110",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#343b42",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#b9b4a6"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#a19d95"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -573,31 +700,30 @@
    }
   ],
   "features": [],
-  "note": "Local stop like 116 St (no colour band) with newer tile name tablets.",
+  "note": "Renovated local side platforms: white square tile, two-line midnight blue name mosaics, dark grey I-beams, pale concrete floor, no trim band.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
+   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line",
+   "https://en.wikipedia.org/wiki/Cathedral_Parkway–110th_Street_station_(IND_Eighth_Avenue_Line)"
   ],
   "unverified": [
-   "art",
-   "ceiling",
-   "columns",
-   "floor",
-   "platform_width",
-   "section",
-   "tablet",
-   "wall"
+   "art.colors",
+   "platform_width"
   ]
  },
  "A18": {
-  "section": "W P b x W",
+  "section": "W P b c x W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece3c8",
+   "rough": false
+  },
   "band": null,
   "tablet": {
-   "style": null,
-   "bg": "#1c2a5e",
+   "style": "mosaic",
+   "bg": "#1c2350",
    "border": "#111111",
    "fg": "#ffffff",
    "text": "103RD ST.",
@@ -610,12 +736,19 @@
   "plaque": null,
   "columns": {
    "kind": "ibeam",
-   "color": "#2050a0",
+   "color": "#2a62a8",
    "where": "edge",
-   "spacing": "normal"
+   "spacing": "normal",
+   "between": true
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#d8cfb4"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#857a6a"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -629,25 +762,48 @@
    "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
   ],
   "unverified": [
-   "ceiling",
-   "floor",
-   "platform_width",
-   "wall"
+   "platform_width"
   ]
  },
  "A19": {
-  "section": "W P b x W",
+  "section": "W P b c x W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece7d6",
+   "rough": false
+  },
   "band": null,
-  "tablet": null,
-  "caption": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#1c2350",
+   "border": "#111111",
+   "fg": "#ffffff",
+   "text": "96TH ST.",
+   "font": "sans"
+  },
+  "caption": {
+   "text": "96",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#37507c",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#d0cab8"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#76726b"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -655,35 +811,55 @@
   "features": [
    "lower_level"
   ],
-  "note": "Two-level station: each direction has its own level with one side platform on the west (park) side and two tracks. Fare control sits a few steps below the platform.",
+  "note": "Stacked station, one side platform per level: white square tile, midnight blue \"96TH ST.\" mosaics, blue I-beams, dark wooden benches, no trim band.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
+   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line",
+   "https://en.wikipedia.org/wiki/96th_Street_station_(IND_Eighth_Avenue_Line)"
   ],
   "unverified": [
-   "art",
-   "band",
-   "ceiling",
-   "columns",
-   "floor",
-   "platform_width",
-   "section",
-   "tablet",
-   "wall"
-  ]
+   "platform_width"
+  ],
+  "bench": "wood"
  },
  "A20": {
-  "section": "W P b x W",
+  "section": "W P b c x W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece7d6",
+   "rough": false
+  },
   "band": null,
-  "tablet": null,
-  "caption": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#1c2350",
+   "border": "#111111",
+   "fg": "#ffffff",
+   "text": "86TH ST.",
+   "font": "sans"
+  },
+  "caption": {
+   "text": "86",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#4a5050",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#cfc8b4"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#948c7c"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -697,28 +873,28 @@
   "features": [
    "lower_level"
   ],
-  "note": "Two-level station: each direction has its own level with one side platform on the west (park) side and two tracks. Fare control is at platform level.",
+  "note": "Stacked station: white square tile, midnight blue name mosaics, grey I-beams with yellow-painted bases, black \"86 Street\" signs, no trim band.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
+   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line",
+   "https://en.wikipedia.org/wiki/86th_Street_station_(IND_Eighth_Avenue_Line)"
   ],
   "unverified": [
    "art",
-   "band",
-   "ceiling",
-   "columns",
-   "floor",
-   "platform_width",
-   "section",
-   "tablet",
-   "wall"
-  ]
+   "art.colors",
+   "platform_width"
+  ],
+  "bench": "wood"
  },
  "A21": {
   "section": "W P b x W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": null,
+   "color": "#e9e6db",
+   "rough": false
+  },
   "band": {
    "color": "#1c2a5e",
    "border": "#111111",
@@ -737,16 +913,24 @@
    "style": "white_on_black"
   },
   "plaque": null,
-  "columns": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#3f74b8",
+   "where": "edge",
+   "spacing": "normal"
+  },
   "ceiling": null,
-  "floor": null,
+  "floor": {
+   "kind": "tile",
+   "color": "#5f574c"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [
    {
     "where": "platform_wall",
-    "desc": "\"For Want of a Nail\" (1999) Museum of Natural History artwork; colours not described",
+    "desc": "\"For Want of a Nail\": tile and mosaic creatures, fossil casts emerging from the white wall tile, floor inlays",
     "colors": []
    }
   ],
@@ -755,17 +939,17 @@
   ],
   "note": "Two-level station: each direction has its own level with one side platform on the west (park) side and two tracks. Midnight blue band with black border, restored original tablets, black \"81\" tiles.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
+   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line",
+   "https://en.wikipedia.org/wiki/81st_Street–Museum_of_Natural_History_station",
+   "https://commons.wikimedia.org/wiki/File:81st_Street-Museum_of_Natural_History_Station.jpg",
+   "https://commons.wikimedia.org/wiki/File:R211_C_Train_050.jpg",
+   "https://commons.wikimedia.org/wiki/File:81st_Street_Museum_of_Natural_History_Station.jpg"
   ],
   "unverified": [
-   "art",
+   "art.colors",
    "ceiling",
-   "columns",
-   "floor",
    "platform_width",
-   "section",
-   "tablet.text",
-   "wall"
+   "wall.tile"
   ]
  },
  "A22": {
@@ -773,48 +957,64 @@
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#efebe0",
+   "rough": false
+  },
   "band": null,
   "tablet": {
-   "style": null,
-   "bg": "#2050a0",
+   "style": "mosaic",
+   "bg": "#1c2350",
    "border": "#111111",
    "fg": "#ffffff",
-   "text": "72ND ST."
+   "text": "72ND ST.",
+   "font": "sans"
   },
-  "caption": null,
+  "caption": {
+   "text": "72",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#565c5e",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": "#948a78"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#aaa59c"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [
    {
     "where": "platform_wall",
-    "desc": "\"Sky\" mosaics (2018)",
-    "colors": []
+    "desc": "Yoko Ono \"SKY\": ceramic mosaics of white clouds on blue",
+    "colors": [
+     "#5a90d0",
+     "#ffffff"
+    ]
    }
   ],
   "features": [
    "lower_level"
   ],
-  "note": "Two-level station: each direction has its own level with one side platform on the west (park) side and two tracks. Blue name tablets with black border; SKY mosaics.",
+  "note": "Renovated stacked station: glossy white square tile, midnight blue name mosaics, grey I-beams, long wooden benches, pale floor, SKY cloud mosaics.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
+   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line",
+   "https://en.wikipedia.org/wiki/72nd_Street_station_(IND_Eighth_Avenue_Line)"
   ],
   "unverified": [
-   "art",
-   "band",
-   "ceiling",
-   "columns",
-   "floor",
-   "platform_width",
-   "section",
-   "tablet.text",
-   "wall"
-  ]
+   "platform_width"
+  ],
+  "bench": "wood"
  },
  "A24": {
   "section": "W d P D X U P u W",
@@ -824,98 +1024,118 @@
   ],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
-  "band": null,
-  "tablet": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece8da",
+   "rough": false
+  },
+  "band": {
+   "color": "#1f4a9a",
+   "border": "#111111",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "59 Street Columbus Circle",
+   "font": "sans"
+  },
   "caption": {
    "text": "59",
    "style": "other"
   },
   "plaque": null,
   "columns": {
-   "kind": null,
-   "color": "#2050a0",
-   "where": null,
-   "spacing": null
+   "kind": "ibeam",
+   "color": "#35507c",
+   "where": "center",
+   "spacing": "normal"
   },
-  "ceiling": null,
-  "floor": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": "#2a2723"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#bcb8ae"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
-  "art": [
-   {
-    "where": "platform_wall",
-    "desc": "\"Hello Columbus\" and \"Whirls and Twirls\" artworks; placement not verified",
-    "colors": []
-   }
-  ],
+  "art": [],
   "features": [
    "closed_platform"
   ],
-  "note": "Big express stop with three island platforms (middle one a former exit platform, partly a passageway), blue columns and a dark trim line with \"59\" lettering.",
+  "note": "Two side platforms and a disused middle platform between the express tracks; blue riveted I-beam columns, white tile with a dark blue band carrying large white \"59\"s and small black \"59\"s below, pale tile floor, wooden benches.",
   "sources": [
    "https://subwaynut.com/ct/59a/index.php",
-   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
+   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line",
+   "https://en.wikipedia.org/wiki/59th_Street–Columbus_Circle_station",
+   "https://commons.wikimedia.org/wiki/File:2026-11-18_10_55_26_View_across_the_platforms_of_the_59th_Street-Columbus_Circle_stop_on_the_IND_Eighth_Avenue_Line_in_Manhattan,_New_York_City,_New_York.jpg",
+   "https://commons.wikimedia.org/wiki/File:59th_Street_-_Columbus_Circle_Southbound_IND_8th_Avenue_Line_Platform,_August_2025.jpg",
+   "https://commons.wikimedia.org/wiki/File:59th_Street_NYC_subway_tilework.jpg"
   ],
   "unverified": [
-   "art",
-   "band",
-   "ceiling",
-   "columns.kind",
-   "columns.where",
-   "floor",
-   "platform_width",
-   "section",
-   "tablet",
-   "wall"
-  ]
+   "platform_width"
+  ],
+  "bench": "wood"
  },
  "A25": {
-  "section": "W P d u P W",
+  "section": "W P d c D U c u P W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece8da",
+   "rough": false
+  },
   "band": null,
   "tablet": {
-   "style": null,
-   "bg": "#4b2a63",
+   "style": "mosaic",
+   "bg": "#5a2a58",
    "border": "#111111",
    "fg": "#ffffff",
-   "text": "50TH ST."
+   "text": "50TH ST.",
+   "font": "sans"
   },
-  "caption": null,
+  "caption": {
+   "text": "50",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#3c4448",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#cdc6b2"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#75716b"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
-  "art": [
-   {
-    "where": "platform_wall",
-    "desc": "untitled artwork (1989); not described",
-    "colors": []
-   }
-  ],
+  "art": [],
   "features": [
    "lower_level"
   ],
-  "note": "Side platforms on two levels; dark purple black-bordered name tablets, no trim band.",
+  "note": "C platform (upper level, four tracks): white square tile, purple-red black-bordered name mosaics, dark blue-grey I-beams, no trim band; E uses a separate lower level.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
+   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line",
+   "https://en.wikipedia.org/wiki/50th_Street_station_(IND_lines)"
   ],
   "unverified": [
-   "art",
-   "ceiling",
-   "columns",
-   "floor",
-   "platform_width",
-   "section",
-   "tablet.text",
-   "wall"
+   "platform_width"
   ]
  },
  "A27": {
@@ -925,9 +1145,13 @@
   ],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#eef0ee",
+   "rough": false
+  },
   "band": {
-   "color": "#4b2a63",
+   "color": "#1f3f82",
    "border": "#111111",
    "rows": null,
    "style": "solid"
@@ -935,15 +1159,10 @@
   "tablet": null,
   "caption": {
    "text": "42",
-   "style": "other"
+   "style": "black_on_white"
   },
   "plaque": null,
-  "columns": {
-   "kind": null,
-   "color": "#4b2a63",
-   "where": null,
-   "spacing": null
-  },
+  "columns": null,
   "ceiling": null,
   "floor": null,
   "canopy": null,
@@ -954,28 +1173,31 @@
    "curved",
    "lower_level"
   ],
-  "note": "Offset island platforms curving inward at mid-length; dark purple band with black borders, white \"42\" inside and small 42s beneath, purple columns.",
+  "note": "Express stop with offset island platforms: white square tile, wide blue band with black borders and large white \"42\" inside, small black 42s beneath.",
   "sources": [
    "https://subwaynut.com/ct/42a/index.php",
-   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
+   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line",
+   "https://en.wikipedia.org/wiki/42nd_Street–Port_Authority_Bus_Terminal_station"
   ],
   "unverified": [
    "ceiling",
-   "columns.kind",
+   "columns",
    "floor",
-   "platform_width",
-   "section",
-   "wall"
+   "platform_width"
   ]
  },
  "A28": {
-  "section": "W P d | D P U | u P W",
+  "section": "W P d c D P U c u P W",
   "express": [
    "A"
   ],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": null,
+   "color": "#e9e7df",
+   "rough": false
+  },
   "band": {
    "color": "#7a1f2b",
    "border": "#111111",
@@ -983,159 +1205,179 @@
    "style": "solid"
   },
   "tablet": {
-   "style": null,
-   "bg": "#7a1f2b",
-   "border": "#111111",
+   "style": "mosaic",
+   "bg": "#6e1f2c",
+   "border": "#6e1f2c",
    "fg": "#ffffff",
-   "text": "34th Street-Penn Station"
+   "text": "34TH STREET PENN. STATION",
+   "font": "sans"
   },
-  "caption": null,
+  "caption": {
+   "text": "34",
+   "style": "other"
+  },
   "plaque": null,
   "columns": {
    "kind": "ibeam",
-   "color": "#7a1f2b",
+   "color": "#7a2e28",
    "where": "edge",
-   "spacing": null
+   "spacing": "normal",
+   "between": true
   },
-  "ceiling": null,
-  "floor": null,
-  "canopy": null,
-  "windscreen": null,
-  "surroundings": null,
-  "art": [
-   {
-    "where": "platform_wall",
-    "desc": "\"The Garden of Circus Delights\" mosaics by Eric Fischl; mainly off-platform, placement unverified",
-    "colors": []
-   }
-  ],
-  "features": [],
-  "note": "Three platforms: local side platforms and an express island; two-tile maroon band with black border, maroon name tablets, maroon columns.",
-  "sources": [
-   "https://subwaynut.com/ind/34a/index.php",
-   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
-  ],
-  "unverified": [
-   "art",
-   "ceiling",
-   "floor",
-   "platform_width",
-   "section",
-   "wall"
-  ]
- },
- "A30": {
-  "section": "W P d D U u P W",
-  "express": [],
-  "structure": "underground",
-  "platform_width": null,
-  "wall": null,
-  "band": {
-   "color": "#d4a017",
-   "border": "#111111",
-   "rows": null,
-   "style": "solid"
+  "ceiling": {
+   "kind": "beams",
+   "color": "#b8b2a2"
   },
-  "tablet": {
-   "style": null,
-   "bg": "#d4a017",
-   "border": "#111111",
-   "fg": "#ffffff",
-   "text": "23RD ST."
+  "floor": {
+   "kind": "tile",
+   "color": "#a7a298"
   },
-  "caption": null,
-  "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [],
   "features": [],
-  "note": "Local side platforms with gold tile band and gold name tablets.",
+  "note": "Local side platforms plus express island: red band with black border, deep red I-beams, light grey tiled floor with darker stripes, black columns between tracks.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
+   "https://subwaynut.com/ind/34a/index.php",
+   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line",
+   "https://en.wikipedia.org/wiki/34th_Street–Penn_Station_(IND_Eighth_Avenue_Line)"
   ],
   "unverified": [
-   "band.border",
-   "ceiling",
-   "columns",
-   "floor",
    "platform_width",
-   "section",
-   "tablet.border",
-   "tablet.text",
-   "wall"
+   "wall.tile"
+  ]
+ },
+ "A30": {
+  "section": "W P d c D U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece8da",
+   "rough": false
+  },
+  "band": null,
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#c8961e",
+   "border": "#c8961e",
+   "fg": "#ffffff",
+   "text": "23RD ST.",
+   "font": "sans"
+  },
+  "caption": {
+   "text": "23",
+   "style": "white_on_black"
+  },
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#3c4246",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#d0cab8"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#76726b"
+  },
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Local side platforms: white square tile, ochre-yellow name mosaics, no trim band, I-beams now dark grey (formerly yellow).",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line",
+   "https://en.wikipedia.org/wiki/23rd_Street_station_(IND_Eighth_Avenue_Line)"
+  ],
+  "unverified": [
+   "platform_width"
   ]
  },
  "A31": {
-  "section": "W d P D U P u W",
+  "section": "W d P D c U P u W",
   "express": [
    "A"
   ],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": null,
+   "color": "#e9e6db",
+   "rough": false
+  },
   "band": {
    "color": "#d4a017",
-   "border": "#6b4423",
+   "border": "#a87810",
    "rows": null,
    "style": "solid"
   },
-  "tablet": {
-   "style": null,
-   "bg": "#d4a017",
-   "border": null,
-   "fg": "#ffffff",
-   "text": "14TH ST."
+  "tablet": null,
+  "caption": {
+   "text": "14th",
+   "style": "black_on_white"
   },
-  "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#c39c3c",
+   "where": "center",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#4a463c"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#a9a9a4"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
   "art": [
    {
     "where": "columns",
-    "desc": "\"Life Underground\" bronze figures by Tom Otterness",
+    "desc": "Tom Otterness \"Life Underground\": small bronze figures scattered about the station",
     "colors": [
      "#8a6a3a"
     ]
-   },
-   {
-    "where": "platform_wall",
-    "desc": "\"Parallel Motion\" artwork; not described",
-    "colors": []
    }
   ],
   "features": [],
-  "note": "Express stop with gold band and tablets; a newer brown edge tops the gold stripe.",
+  "note": "Express stop: yellow band with darker yellow border, black \"14th\" on the white tiles below, yellow I-beams along the centre of each island.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
+   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line",
+   "https://en.wikipedia.org/wiki/14th_Street/Eighth_Avenue_station",
+   "https://commons.wikimedia.org/wiki/File:14th_St%E2%80%938th_Av_td_(2023-07-28)_03.jpg",
+   "https://commons.wikimedia.org/wiki/File:14th_Street_(Eighth_Avenue_Line).jpg"
   ],
   "unverified": [
-   "art",
-   "ceiling",
-   "columns",
-   "floor",
    "platform_width",
-   "section",
-   "tablet.text",
-   "wall"
+   "tablet",
+   "wall.tile"
   ]
  },
  "A32": {
-  "section": "W d P D U P u W",
+  "section": "W d P D c U P u W",
   "express": [
    "A"
   ],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": null,
+   "color": "#e9e6db",
+   "rough": false
+  },
   "band": {
    "color": "#1f5c3a",
    "border": "#10361f",
@@ -1143,11 +1385,26 @@
    "style": "solid"
   },
   "tablet": null,
-  "caption": null,
+  "caption": {
+   "text": "WEST 4",
+   "style": "other"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#1f4d36",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#3a342a"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#4c4946"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
@@ -1155,78 +1412,88 @@
   "features": [
    "lower_level"
   ],
-  "note": "Upper of two four-track levels with two island platforms; dark green stripes with darker green border.",
+  "note": "Upper of two four-track levels with two island platforms; wide dark green band with darker green border, \"WEST 4\" captions, hunter green I-beams.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
+   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line",
+   "https://en.wikipedia.org/wiki/West_Fourth_Street–Washington_Square_station",
+   "https://commons.wikimedia.org/wiki/File:IND_West_4th_Street_Upper_Level_Southbound_Platform.jpg",
+   "https://commons.wikimedia.org/wiki/File:R211_A_train_at_West_Fourth_Street_August_2025_1.jpg"
   ],
   "unverified": [
-   "ceiling",
-   "columns",
-   "floor",
    "platform_width",
-   "section",
-   "tablet",
-   "wall"
+   "wall.tile"
   ]
  },
  "A33": {
-  "section": "W P d D U u P W",
+  "section": "W P d c D U c u P W",
   "express": [],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#ece8da",
+   "rough": false
+  },
   "band": {
-   "color": "#1f3a7a",
-   "border": "#101f45",
-   "rows": null,
+   "color": "#1f2f8a",
+   "border": "#101f55",
+   "rows": 2,
    "style": "solid"
   },
   "tablet": {
    "style": "mosaic",
-   "bg": null,
-   "border": null,
+   "bg": "#1c2a6e",
+   "border": "#3f5ab0",
    "fg": "#ffffff",
-   "text": "SPRING STREET"
+   "text": "SPRING ST",
+   "font": "sans"
   },
-  "caption": null,
+  "caption": {
+   "text": "SPRING",
+   "style": "white_on_black"
+  },
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#252c30",
+   "where": "edge",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#d0c8b0"
+  },
+  "floor": {
+   "kind": "concrete",
+   "color": "#7c7263"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
-  "art": [
-   {
-    "where": "platform_wall",
-    "desc": "\"New York Subway Station\" artwork (1994); not described",
-    "colors": []
-   }
-  ],
+  "art": [],
   "features": [],
-  "note": "Local side platforms; dark blue band with darker blue border, reversed-colour tablets and \"Spring Street\" mosaics.",
+  "note": "Local side platforms: white square tile, ultramarine band with darker border, blue \"SPRING ST\" mosaics, very dark blue-grey I-beams.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
+   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line",
+   "https://en.wikipedia.org/wiki/Spring_Street_station_(IND_Eighth_Avenue_Line)"
   ],
   "unverified": [
-   "art",
-   "ceiling",
-   "columns",
-   "floor",
-   "platform_width",
-   "section",
-   "tablet",
-   "wall"
+   "platform_width"
   ]
  },
  "A34": {
-  "section": "W d P D U P u W",
+  "section": "W d P D c U P u W",
   "express": [
    "A"
   ],
   "structure": "underground",
   "platform_width": null,
-  "wall": null,
+  "wall": {
+   "tile": null,
+   "color": "#e6e3da",
+   "rough": false
+  },
   "band": {
    "color": "#1f3a7a",
    "border": "#101f45",
@@ -1242,33 +1509,36 @@
   },
   "caption": null,
   "plaque": null,
-  "columns": null,
-  "ceiling": null,
-  "floor": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#1f3f7a",
+   "where": "center",
+   "spacing": "normal",
+   "between": true
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": "#c9c6bc"
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#c4c2ba"
+  },
   "canopy": null,
   "windscreen": null,
   "surroundings": null,
-  "art": [
-   {
-    "where": "platform_wall",
-    "desc": "\"A Gathering\" (2001) bronze birds and figures; colours not verified",
-    "colors": []
-   }
-  ],
+  "art": [],
   "features": [],
-  "note": "Two island platforms; dark blue band with darker blue border like Spring St and \"Canal Street\" mosaics.",
+  "note": "Two offset island platforms: cobalt band with darker border, blue riveted I-beams, light tiled floor with grey stripes, black columns between the express tracks.",
   "sources": [
-   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line"
+   "https://www.nycsubway.org/wiki/IND_8th_Avenue_Line",
+   "https://en.wikipedia.org/wiki/Canal_Street_station_(IND_Eighth_Avenue_Line)"
   ],
   "unverified": [
-   "art",
-   "ceiling",
-   "columns",
-   "floor",
    "platform_width",
-   "section",
-   "tablet",
-   "wall"
+   "tablet.bg",
+   "tablet.border",
+   "wall.tile"
   ]
  }
 }
