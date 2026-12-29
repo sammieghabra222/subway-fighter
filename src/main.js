@@ -488,7 +488,8 @@ function tick(dt) {
   }
   $('hp').style.transform = `scaleX(${clamp(P.hp / 100)})`;
   $('st').style.transform = `scaleX(${clamp(P.st / 100)})`;
-  $('hurt').style.opacity = clamp((P.hp < 30 ? 0.4 : 0) + P.shake * 0.85);
+  $('hurt').style.opacity = clamp((P.hp < 30 ? 0.4 : 0) + Math.max(P.shake * 0.85, (P.sore?.k || 0) * 1.1));
+  $('hurt').className = P.sore?.kind || '';
   const gt = !P.act && P.grabTarget();
   const near = D.hot.some((q) => q.state === 'fight' || q.state === 'approach'),
     st = !near && P.seatTarget();

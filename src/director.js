@@ -4,6 +4,7 @@ import { land, react, reel, guardDrop, FOE_KIT, foePose, foeLanded } from './mov
 import { Manic } from './manic.js';
 import { Visitors } from './visitors.js';
 import { Fear } from './fear.js';
+import { Armed } from './armed.js';
 const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z),
   R = (a, b) => b + Math.random() * (a - b),
   pick = (a) => a[(Math.random() * a.length) | 0];
@@ -25,6 +26,7 @@ export class Director {
     this.manic = new Manic(this);
     this.visitors = new Visitors(this);
     this.fear = new Fear(this);
+    this.armed = new Armed(this);
   }
   // How often riders who rant at the world turn up, 0 (never) to 1 (late at night: usually one, often two). Set it before
   // the first spawn. spawn(place, { manic: true }) forces one on, { manic: false } forces an ordinary passenger.
@@ -143,6 +145,7 @@ export class Director {
   }
   remove(p) {
     if (p.gone) return;
+    this.armed.gone(p);
     p.dispose(this.scene);
     this.people.splice(this.people.indexOf(p), 1);
     if (p.seat) p.seat.free = true;
@@ -243,7 +246,9 @@ export class Director {
         curl(p.bn, fist ? 0.95 : 0);
         p.fist = fist;
       }
+      if (p.weapon) this.armed.hold(p, dt);
     }
+    this.armed.tick(dt);
     this.fear.tick(dt, P);
     this.manic.tick(dt, P);
     this.crowd?.parties.tick(dt, P, eye);
@@ -251,6 +256,7 @@ export class Director {
     this.tension += (Math.min(1, threat) - this.tension) * dt * 2;
   }
   cool(p) {
+    this.armed.away(p);
     p.state = 'calm';
     p.twitch = 0;
     p.slam = null;
@@ -304,6 +310,7 @@ export class Director {
   }
   go(p, s) {
     if (p.state === 'manic') this.manic.drop(p, s);
+    this.armed.settle(p, s);
     p.state = s;
     p.t = 0;
     this.hooks.state?.(p, s);
@@ -442,14 +449,15 @@ export class Director {
     } else if (p.state === 'approach') {
       p.look = eye;
       const sp = 1.25 + this.stage * 0.16 + (p.style === 'wild' ? 0.6 : 0);
-      if (d > 1.35) {
+      if (d > this.armed.near(p)) {
         p.moveTo(P.p, sp, dt, this);
       } else {
         this.go(p, 'fight');
         p.cd = R(0.5, 0.15);
       }
       p.lean = 0.12;
-    } else if (p.state === 'fight') this.fight(p, dt, d, P, eye, slot);
+    } else if (p.state === 'fight' && !(p.weapon && this.armed.fight(p, dt, d, P, eye, slot))) this.fight(p, dt, d, P, eye, slot);
+    if (p.weapon) this.armed.step(p, dt);
   }
   fight(p, dt, d, P, eye, slot) {
     p.look = eye;
@@ -631,6 +639,7 @@ export class Director {
     p.recoil = Math.min(0.7, 0.22 + o.dmg * 0.015);
     p.recoilS = R(0.5, -0.5);
     if (o.move) react(p, o, d, P);
+    this.armed.struck(p, o);
     if (o.dmg > 16 || Math.random() < 0.35) {
       p.atk = null;
       p.leanS = 0;
@@ -640,6 +649,7 @@ export class Director {
     if (Math.random() < 0.6) this.bark(p, 'hu', 0.9);
     this.hooks.hit?.(o.dmg, o.fin);
     if (p.hp <= 0) {
+      this.armed.drop(p);
       p.state = 'down';
       p.atk = null;
       p.leanS = 0;

@@ -263,6 +263,7 @@ export function wrap(bones, s, kind, k = 1) {
       x.quaternion.copy((x.userData.rest ||= x.quaternion.clone())).multiply(q.setFromAxisAngle(zAxis, F[f][i] * k));
     });
 }
+GRIP.open = { fingers: [[0.1, 0.15, 0.1], [0.12, 0.25, 0.15], [0.2, 0.32, 0.2], [0.28, 0.38, 0.25], [0.34, 0.42, 0.25]] }; // a free hand held out
 const a = V(),
   b = V(),
   c = V(),
