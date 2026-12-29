@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import { makeModel, limb, curl, clamp, ease, worldTurn } from './people.js';
+import { MOVES, throwPunch, throwKick, tickMoves, pose, blow } from './moves.js';
 const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z);
 const EYE = 1.64,
   R = 0.24;
@@ -62,13 +63,16 @@ export class Body {
     this.legW = 0;
     this.q = new THREE.Quaternion();
     this.grip = 1;
+    this.form = null;
+    this.hip = bones.Bip01_R_Thigh.userData.hip ||= bones.Bip01_R_Thigh.position.clone(); // the model outlives this ride
   }
   // hands and feet are placed in camera space, so they always sit where the player expects
   update(cam, hands, feet, legW, seat) {
     for (const [k, x] of Object.entries(this.b))
       if (/Arm|Forearm|Hand|Thigh|Calf|Foot|Clavicle|Spine/.test(k)) x.quaternion.copy(this.rest[k]);
     const yaw = seat ? seat.yaw + Math.PI : cam.rotation.y;
-    this.rig.rotation.y = yaw + Math.PI;
+    const F = this.form;
+    this.rig.rotation.y = yaw + Math.PI + (F ? F.turn : 0);
     const back = 0.1 + legW * 0.1;
     this.rig.position.set(
       cam.position.x + Math.sin(yaw) * back,
@@ -77,23 +81,52 @@ export class Body {
     );
     this.rig.updateWorldMatrix(true, true);
     this.legs.forEach((m) => (m.visible = legW > 0.02));
+    this.setHip(F, yaw);
     curl(this.b, this.grip);
     const t = V(),
-      h = V();
+      h = V(),
+      e = V();
     for (const s of 'LR') {
       const k = s === 'L' ? -1 : 1;
       t.copy(hands[s]).applyMatrix4(cam.matrixWorld);
       h.set(k * 0.75, -0.8, 0.1).transformDirection(cam.matrixWorld);
+      if (F?.m.elbow && F.s === s) {
+        const [x, y, z] = F.m.elbow;
+        h.lerp(e.set(k * x, y, z).transformDirection(cam.matrixWorld), F.w).normalize();
+      }
       limb(this.b[`Bip01_${s}_UpperArm`], this.b[`Bip01_${s}_Forearm`], this.b[`Bip01_${s}_Hand`], t, h, 1);
+      if (F?.m.twist && F.s === s) {
+        // palm turned toward you on the way up
+        const A = this.b[`Bip01_${s}_Forearm`],
+          B = this.b[`Bip01_${s}_Hand`],
+          q = new THREE.Quaternion().setFromAxisAngle(
+            e.setFromMatrixPosition(B.matrixWorld).sub(h.setFromMatrixPosition(A.matrixWorld)).normalize(),
+            -k * F.m.twist * 0.5 * F.w,
+          );
+        worldTurn(A, q);
+        worldTurn(B, q);
+      }
     }
     if (legW > 0.02)
       for (const s of 'LR') {
         t.copy(feet[s]).applyMatrix4(cam.matrixWorld);
         seat
           ? h.set(Math.sin(seat.yaw) * 0.8, 1, Math.cos(seat.yaw) * 0.8)
-          : h.set(0, 1, -0.4).transformDirection(cam.matrixWorld);
+          : h.set(...((s === 'R' && F?.m.knee) || [0, 1, -0.4])).transformDirection(cam.matrixWorld);
         limb(this.b[`Bip01_${s}_Thigh`], this.b[`Bip01_${s}_Calf`], this.b[`Bip01_${s}_Foot`], t, h, legW);
       }
+  }
+  setHip(F, yaw) {
+    // a high kick lifts the hip; without this the leg is too short to reach head height
+    const T = this.b.Bip01_R_Thigh;
+    T.position.copy(this.hip);
+    if (F?.m.hip) {
+      const [x, y, z] = F.m.hip,
+        o = V(x, y, -z).applyAxisAngle(V(0, 1, 0), yaw).multiplyScalar(F.w);
+      T.getWorldPosition(this.F.R).add(o);
+      T.position.copy(T.parent.worldToLocal(this.F.R));
+    }
+    T.updateWorldMatrix(false, true);
   }
 }
 
@@ -112,7 +145,6 @@ export class Player {
     this.y = 0;
     this.vy = 0;
     this.act = null;
-    this.side = 'R';
     this.bob = 0;
     this.shake = 0;
     this.kick = V();
@@ -184,18 +216,11 @@ export class Player {
   }
   punch() {
     if (this.seat) this.stand();
-    if (this.act || this.st < 6) return;
-    this.side = this.side === 'L' ? 'R' : 'L';
-    this.st -= 7;
-    this.start('punch', 0.36, { side: this.side });
-    this.audio.whoosh(0.5);
+    throwPunch(this);
   }
   kickOut() {
     if (this.seat) this.stand();
-    if (this.act || this.st < 18) return;
-    this.st -= 20;
-    this.start('kick', 0.62);
-    this.audio.whoosh(0.8);
+    throwKick(this);
   }
   grabTarget() {
     const f = this.forward(),
@@ -292,13 +317,15 @@ export class Player {
       }
   }
   update(dt, keys, push, sway, strike) {
+    this.keys = keys;
+    tickMoves(this, dt);
     const A = this.act,
       c = Math.cos(this.yaw),
       s = Math.sin(this.yaw);
     let ix = (keys.KeyD ? 1 : 0) - (keys.KeyA ? 1 : 0),
       iz = (keys.KeyS ? 1 : 0) - (keys.KeyW ? 1 : 0);
     const l = Math.hypot(ix, iz) || 1,
-      sp = this.block ? 1.1 : 2.5;
+      sp = (this.block ? 1.1 : 2.5) * (A?.plant ?? 1);
     const swinging = A && (A.type === 'pole' || A.type === 'bar'),
       k = 1 - Math.exp(-(this.dodge > 0 ? 3 : 9) * dt);
     this.dodge -= dt;
@@ -341,27 +368,16 @@ export class Player {
       roll = 0,
       dp = 0,
       dy = 0,
-      dyaw = 0;
+      dyaw = 0,
+      fwd = 0;
+    this.body.form = null;
     if (A) {
       A.t += dt;
       const t = clamp(A.t / A.dur);
-      if (A.type === 'punch') {
-        const x = t < 0.3 ? ease(t / 0.3) : 1 - ease((t - 0.3) / 0.7),
-          o = A.side,
-          sg = o === 'L' ? -1 : 1;
-        h[o].lerp(V(sg * 0.015, -0.07, -0.79), x);
-        h[o === 'L' ? 'R' : 'L'].z += 0.05 * x;
-        roll = -sg * 0.022 * x;
-        dyaw = sg * 0.035 * x;
-        if (t > 0.2 && t < 0.55)
-          strike(A, { dmg: (o === 'L' ? 10 : 14) * (this.y > 0.1 ? 1.4 : 1), reach: 1.45, cone: 0.8, knock: 1.1, n: 1 });
-      }
-      if (A.type === 'kick') {
-        const x = t < 0.4 ? ease(t / 0.4) : 1 - ease((t - 0.4) / 0.6);
-        legW = Math.min(1, x * 3);
-        ft.R.set(0.12, -1.1, -0.35).lerp(V(0.05, -0.36, -1.02), x);
-        dp = -0.1 * x;
-        if (t > 0.3 && t < 0.6) strike(A, { dmg: this.y > 0.1 ? 28 : 20, reach: 1.75, cone: 0.78, knock: 3.6, n: 2 });
+      if (A.move) {
+        ({ legW, roll, dp, dy, dyaw, fwd } = pose(A, t, h, ft, this.body));
+        const [a, b] = MOVES[A.move].hit;
+        if (t > a && t < b) strike(A, blow(A, this));
       }
       if (A.type === 'pole') {
         const u = ease(t),
@@ -414,9 +430,9 @@ export class Player {
     this.tilt += (-ix * 0.012 + roll - this.tilt) * (1 - Math.exp(-14 * dt));
     const C = this.camera;
     C.position.set(
-      this.p.x + (this.rise ? (this.rise.x - this.p.x) * rk : 0) + sway.x * 0.5 + n(),
+      this.p.x + (this.rise ? (this.rise.x - this.p.x) * rk : 0) + sway.x * 0.5 + n() - Math.sin(this.yaw) * fwd,
       EYE - 0.45 * this.low + this.y + by * 0.8 + dy + n(),
-      this.p.z + (this.rise ? (this.rise.z - this.p.z) * rk : 0),
+      this.p.z + (this.rise ? (this.rise.z - this.p.z) * rk : 0) - Math.cos(this.yaw) * fwd,
     );
     C.rotation.set(
       this.pitch + dp + this.kick.y + sway.p + n(),

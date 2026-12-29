@@ -282,14 +282,17 @@ export class Sound {
   brake() {
     this.noise(1.3, 'highpass', 3500, 1800, 0.16, 0.4);
   }
-  whoosh(v = 0.6) {
-    this.noise(0.2, 'bandpass', 500, 1500, 0.24 * v, 1.3);
+  whoosh(v = 0.6, f = 1) {
+    // lower and longer for the heavier strikes
+    this.noise(0.2 / f, 'bandpass', 500 * f, 1500 * f, 0.24 * v, 1.3);
   }
-  thud(v = 1, pos) {
+  thud(v = 1, pos, zone) {
+    // a crack for the head, a duller thump for the body
+    const h = zone === 'head' ? 1 : zone === 'body' ? -1 : 0;
     const d = this.at(pos, 1.3 * v);
-    this.noise(0.1, 'lowpass', 1700, 240, 0.95, 0.8, d);
-    this.tone(150, 46, 0.19, 0.85, 'sine', d);
-    this.noise(0.035, 'highpass', 2200, 1800, 0.28, 0.7, d);
+    this.noise(0.1, 'lowpass', 1700 + h * 700, 240, 0.95, 0.8, d);
+    this.tone(150 + h * 30, 46, 0.19 - h * 0.03, 0.85, 'sine', d);
+    this.noise(0.035, 'highpass', 2200, 1800, 0.28 + h * 0.16, 0.7, d);
   }
   clang(v = 1, pos) {
     const d = this.at(pos, v);
