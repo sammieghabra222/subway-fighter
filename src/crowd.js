@@ -6,6 +6,7 @@ import { CAST, Person, clamp } from './people.js';
 import { flow, squeeze, entries } from './ridership.js';
 import { dress, outfit, setLevel, bake, uTime } from './lod.js';
 import { PLAT } from './world.js';
+import { Solo, onShift, platformPhones, outfitted, soloPose, soloPre, workwear } from './solo.js';
 
 // extra passengers, office clothes mostly, so a rush-hour car has more faces in it
 CAST.push(
@@ -15,6 +16,8 @@ CAST.push(
   ['female_adult_14', 3],
   ['male_adult_15', 0],
   ['male_adult_16', 2],
+  ['medical_female_01', 4],
+  ['construction_male_04', 1],
 );
 const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z),
   R = (a, b = 0) => b + Math.random() * (a - b),
@@ -34,6 +37,7 @@ export class Crowd {
     this.extra = 0;
     this.cars = car.doorZ;
     this.makeSpots();
+    this.solo = new Solo(this);
   }
   // -- numbers
   plan(i) {
@@ -115,7 +119,7 @@ export class Crowd {
     if (this.next) return this.next.cast;
     const n = {};
     for (const p of this.dir.people) n[p.name] = (n[p.name] || 0) + 1;
-    return CAST.filter((c) => c[0] !== 'male_adult_06').reduce(
+    return CAST.filter((c) => c[0] !== 'male_adult_06' && Math.random() < onShift(c[0], this.clock.h, this.clock.weekend) && !(n[c[0]] && onShift(c[0], 12, false) < 1)).reduce(
       (b, c) => {
         const s = (n[c[0]] || 0) + Math.random() * 0.9;
         return s < b.s ? { s, c } : b;
@@ -210,7 +214,7 @@ export class Crowd {
         if (Math.random() < 0.34 ? at(R(pw - 1.1, 1.9), R(car.L / 2, -car.L / 2)) : at(R(pw - 1.1, 0.55), z)) break;
       }
     // a handful of bodies in a handful of poses, drawn as instances
-    const kinds = CAST.filter((c) => c[0] !== 'male_adult_06')
+    const kinds = CAST.filter((c) => c[0] !== 'male_adult_06' && Math.random() < onShift(c[0], this.clock.h, this.clock.weekend))
         .sort(() => Math.random() - 0.5)
         .slice(0, 13),
       sets = new Map();
@@ -230,7 +234,7 @@ export class Crowd {
       if (!sets.has(key))
         sets.set(key, { b: bake(key, (fem ? 'f_' : 'm_') + (w.kind % 2 ? 'cell_phone_textmessage' : 'idle_neutral_01'), 1.5 + (w.kind % 5)), l: [] });
       const l = sets.get(key).l;
-      w.look = outfit(l.length);
+      w.look = workwear(key) || outfit(l.length);
       l.push(w);
       w.yaw = (-side * Math.PI) / 2 + (w.near !== undefined ? R(0.7, -0.7) : R(1.9, -1.9));
       w.k = R(1.04, 0.95);
@@ -251,7 +255,9 @@ export class Crowd {
       });
       m.receiveShadow = true;
       st.g.add(m);
+      if (l[0].kind % 2) for (const w of l) w.hand = b.hand;
     }
+    this.phones = platformPhones(st.g, this.wait.filter((w) => w.hand));
     if (this.wait.length) {
       const b = new THREE.InstancedMesh(new THREE.CircleGeometry(0.3, 14).rotateX(-Math.PI / 2), blob, this.wait.length);
       this.wait.forEach((w, i) => b.setMatrixAt(i, M.makeTranslation(side * (e + w.x), -0.034, w.z)));
@@ -265,6 +271,11 @@ export class Crowd {
     const z = new THREE.Matrix4().makeScale(0, 0, 0);
     w.m?.setMatrixAt(w.i, z);
     if (w.m) w.m.instanceMatrix.needsUpdate = true;
+    if (w.hand)
+      for (const o of this.phones) {
+        o.setMatrixAt(w.pi, z);
+        o.instanceMatrix.needsUpdate = true;
+      }
     const i = this.wait.indexOf(w);
     this.blobs?.setMatrixAt(i, z);
     if (this.blobs) this.blobs.instanceMatrix.needsUpdate = true;
@@ -322,6 +333,7 @@ export class Crowd {
     if (!p) return;
     if (w) {
       p.look3 = w.look;
+      p.wasTexting = w.kind % 2;
       p.size = w.k;
       p.pos.set(side * (H + 0.14 + w.x), -0.03, w.z);
       p.yaw = w.yaw;
@@ -378,6 +390,7 @@ export class Crowd {
     const { ride: r, dir } = this,
       P = g.player;
     this.pp = P;
+    this.dt = dt;
     uTime.value += dt;
     this.mad();
     const dwell = r.phase === 'dwell';
@@ -406,9 +419,10 @@ export class Crowd {
   }
   dress(p) {
     const twins = this.dir.people.filter((q) => q !== p && q.name === p.name && q.lv).length;
-    dress(p, p.look3 || outfit(twins));
+    dress(p, p.look3 || workwear(p.name) || outfit(twins));
     p.root.scale.setScalar(p.size || R(1.035, 0.955));
     p.settled = false;
+    outfitted(p, this);
     const o = p.root,
       base = THREE.Object3D.prototype.updateMatrixWorld;
     // Person.update leaves calm people's bones finished, so the renderer need not walk 80 of them again
@@ -630,6 +644,7 @@ export class Crowd {
       p.rate = p.bad || p.d < 2.2 ? 0 : p.d < 4 ? 0.03 : p.d < 7.5 ? 0.05 : 0.085;
       if (p.path.length || p.slide || p.step) p.rate = Math.min(p.rate, 0.034);
     }
+    this.solo.tick(this.dt, g);
   }
 }
 const frus = new THREE.Frustum(),
@@ -695,7 +710,9 @@ Person.prototype.update = function (dt, sway, eye) {
     } else if (held || this.held) this.arm.L = this.arm.R = 0;
     this.held = !!h;
   } else this.holdW = 0;
+  soloPre(this);
   base.call(this, dt, sway, eye);
+  soloPose(this, dt, this.holdW > 0 ? h : null);
   if (h && this.holdW > 0.4)
     for (let f = 0; f < 5; f++)
       for (const j of ['', '1', '2']) {

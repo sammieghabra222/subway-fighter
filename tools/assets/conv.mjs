@@ -20,9 +20,9 @@ for (const c of process.argv.slice(2)) {
   const T = `${R}${c}/Textures/`,
     files = fs.readdirSync(T);
   for (const a of d.getRoot().listAnimations()) a.dispose();
-  // glasses share the hair material slot but not its texture, so leave them off
+  // glasses share the hair material slot but not its texture, so leave them off. Tool belts stay at work
   for (const m of d.getRoot().listMeshes())
-    for (const q of m.listPrimitives()) if (/glasses/.test(q.getMaterial()?.getName())) q.dispose();
+    for (const q of m.listPrimitives()) if (/glasses|tools/.test(q.getMaterial()?.getName())) q.dispose();
   const tex = async (f, size, q) => {
     if (!f) return null;
     const p = `/tmp/w/tx_${b}_${f}.png`;
@@ -34,7 +34,7 @@ for (const c of process.argv.slice(2)) {
   };
   for (const m of d.getRoot().listMaterials()) {
     const n = m.getName();
-    const k = /head/.test(n) ? 'head' : /body/.test(n) ? 'body' : 'opacity';
+    const k = /head/.test(n) ? 'head' : /body/.test(n) ? 'body' : /helmet/.test(n) ? 'helmet' : 'opacity';
     const pre = n.replace(/_(head|body|opacity).*/, '');
     const col = files.find((f) => f.includes(k + '_color') && f.startsWith(pre)) || files.find((f) => f.includes(k + '_color'));
     const nor = files.find((f) => f.includes(k + '_normal'));
@@ -47,7 +47,7 @@ for (const c of process.argv.slice(2)) {
       .setEmissiveFactor([0, 0, 0])
       .setEmissiveTexture(null)
       .setOcclusionTexture(null)
-      .setName(k);
+      .setName(k == 'helmet' ? 'opacity' : k); // the game knows three kinds of part: body, head, opacity
     if (k == 'opacity') m.setAlphaMode('MASK').setAlphaCutoff(0.4).setDoubleSided(true);
     else m.setAlphaMode('OPAQUE');
   }

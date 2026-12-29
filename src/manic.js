@@ -381,7 +381,7 @@ export class Manic {
     }
     p.lk ||= V();
     if (p.peek) p.look = n.headPos(p.lk);
-    else if (d < 3.2) {
+    else if (d < 3.2 && !p.solo?.strip) {
       // somewhere else to look: down, and off to the side they are not on
       const s = Math.sign(p.pos.z - n.pos.z) || 1;
       p.look = p.lk.set(p.pos.x * 0.2, 0.75, p.pos.z + s * 1.6);

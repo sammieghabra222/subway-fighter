@@ -151,13 +151,19 @@ export function outfit(k) {
   return { top: C(TOPS[t], 0.88), leg: C(LEGS[(Math.random() * LEGS.length) | 0], 0.8) };
 }
 const VERT = 'varying float vHi;attribute float aHand;varying float vHand;\n#ifdef USE_INSTANCING\nattribute vec4 aTop;attribute vec4 aLeg;varying vec4 vTop;varying vec4 vLeg;\n#endif\n';
+// reaches what is above the phone and facing it, which is mostly a chin and a nose
+const GLOW = `#include <emissivemap_fragment>
+#ifndef USE_INSTANCING
+if(uGlow.w>.01){vec3 gl=(viewMatrix*vec4(uGlow.xyz,1.)).xyz+vViewPosition;float d2=dot(gl,gl);
+totalEmissiveRadiance+=diffuseColor.rgb*vec3(.72,.88,1.15)*uGlow.w*max(0.,dot(normal,normalize(gl)))*smoothstep(-.02,.14,-dot(gl,(viewMatrix*vec4(0.,1.,0.,0.)).xyz))/(d2*9.+.55);}
+#endif`;
 const FRAG = `varying float vHi;varying float vHand;uniform vec4 uSkin;
 #ifdef USE_INSTANCING
 varying vec4 vTop;varying vec4 vLeg;
 #define CTOP vTop
 #define CLEG vLeg
 #else
-uniform vec4 uTop;uniform vec4 uLeg;
+uniform vec4 uTop;uniform vec4 uLeg;uniform vec4 uGlow;
 #define CTOP uTop
 #define CLEG uLeg
 #endif
@@ -187,6 +193,7 @@ vec4 t=vHi>.02?CTOP:CLEG;if(vHi<-.9)t.a*=.3;
 float L=dot(c,vec3(.3,.59,.11)),T=dot(t.rgb,vec3(.3,.59,.11));
 diffuseColor.rgb=mix(c,t.rgb*(.25*L/max(T,.02)+.9*sqrt(L)+.06),t.a*cloth);}`,
       );
+    s.fragmentShader = s.fragmentShader.replace('#include <emissivemap_fragment>', GLOW);
   };
   return m;
 }
@@ -199,10 +206,18 @@ export function dress(p, look) {
   p.model.traverse((m) => m.isSkinnedMesh && full.push(m));
   p.look2 = look;
   p.own = [];
-  const u = { uTop: { value: look.top }, uLeg: { value: look.leg }, uSkin: { value: r?.skin || new THREE.Vector4(0.55, 0.28, 0.55, 0.28) } };
+  p.glow = new THREE.Vector4(); // light from a phone: where it is, and how strong
+  const u = { uGlow: { value: p.glow }, uTop: { value: look.top }, uLeg: { value: look.leg }, uSkin: { value: r?.skin || new THREE.Vector4(0.55, 0.28, 0.55, 0.28) } };
   for (const m of full)
     if (m.material.name === 'body') {
       m.material = tintable(m.material.clone(), u);
+      p.own.push(m.material);
+    } else if (m.material.name === 'head') {
+      m.material = m.material.clone();
+      m.material.onBeforeCompile = (s) => {
+        s.uniforms.uGlow = u.uGlow;
+        s.fragmentShader = 'uniform vec4 uGlow;\n' + s.fragmentShader.replace('#include <emissivemap_fragment>', GLOW);
+      };
       p.own.push(m.material);
     }
   p.lv = [full];
@@ -287,11 +302,12 @@ export function bake(name, clip, at) {
   o.setAttribute('aHand', g.attributes.aHand);
   o.setAttribute('uv2h', new THREE.BufferAttribute(H, 1));
   o.setIndex(g.index);
+  const hand = src.getObjectByName('Bip01_R_Hand').matrixWorld.clone();
   sk.dispose();
   const mat = tintable(
     new THREE.MeshStandardMaterial({ map: r.map, roughness: 0.8, alphaTest: 0.45, side: THREE.DoubleSide, envMapIntensity: 0.55 }),
     { uSkin: { value: r.skin }, uTime },
   );
   mat.defines = { ...mat.defines, CROWD_ATLAS: 1 };
-  return (baked[key] = { geo: o, mat });
+  return (baked[key] = { geo: o, mat, hand });
 }
