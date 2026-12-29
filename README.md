@@ -17,6 +17,7 @@ To run it yourself: `npm install`, then `npm run dev` and open the address it pr
 - `src/director.js`: passengers and attackers. Stages are muttering, erratic, fixated, approach, fight
 - `src/manic.js`: the riders who rant at the world: their routines, moods, voices, belongings (`src/manic-props.js`) and how bystanders react. `src/rants.json` holds everything they say
 - `src/parties.js`: people who ride together, visitors, their talk and how they react as a group; what they wear and hold is in `src/party-props.js`. `src/talk.json` holds every line with its translation (voices: `tools/assets/talk_say.py`)
+- `src/fear.js`: how ordinary riders take fright, from looking away to getting down on the floor, and who runs for the doors (voices: `tools/assets/fear_say.py`)
 - `src/visitors.js`: sellers, people asking for change, musicians and dancers, and what the G key does with them (`src/visitor-props.js`, lines in `src/visits.json`; made by `tools/assets/visitors.py`, `visitors.mjs` and `visitors_say.py`). `dir.visitors.spawn("candy")` brings one in
 - `src/weapons.js`: the knives and the pistol, their damage, and how a hand holds them. `src/armed.js`: attackers who carry one. `dir.armed.arm(person, 'gun')` hands one over
 - `src/player.js`: movement, punches, kicks, pole and bar swings

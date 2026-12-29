@@ -211,7 +211,7 @@ export class Director {
     if (!inStation && !this.over) {
       this.next -= dt;
       if (this.next < 0 && hot.length < max) {
-        const c = this.people.filter((p) => p.state === 'calm' && !p.leaving && !p.boarding && Math.abs(p.pos.z - P.p.z) > 1.6);
+        const c = this.people.filter((p) => p.state === 'calm' && !p.leaving && !p.boarding && !this.fear.shaken(p) && Math.abs(p.pos.z - P.p.z) > 1.6);
         if (c.length) {
           this.provoke(pick(c));
           this.wave++;
@@ -274,6 +274,7 @@ export class Director {
   calm(p, dt, loud, P, eye) {
     // bystanders notice, look, then give the person room
     if (p.leaving || p.boarding) return;
+    if (this.fear.calm(p, dt, P)) return;
     let n = null,
       d = 99;
     for (const q of loud) {
