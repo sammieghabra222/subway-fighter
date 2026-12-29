@@ -142,9 +142,11 @@ export class World {
       sl.box(this.M.street, x - Math.sign(x) * 1.15, -0.82, z, 0.55, 0.08, 0.2);
     }
     const st = new Kit(); // the street far below the elevated tracks
-    st.tbox(M.road, 1.7, -9.6, 0, 60, 0.2, SEG, 5);
-    st.box(M.cut, -X - 5.6, -9.45, 0, 2.6, 0.16, SEG);
-    st.box(M.cut, X + 8.4, -9.45, 0, 2.6, 0.16, SEG);
+    st.tbox(M.road, 1.7, -9.6, 0, 60, 0.2, SEG * NSEG, 6);
+    st.box(M.cut, -X - 5.6, -9.45, 0, 2.6, 0.16, SEG * NSEG);
+    st.box(M.cut, X + 8.4, -9.45, 0, 2.6, 0.16, SEG * NSEG);
+    this.road = st.build(false);
+    this.root.add(this.road);
     this.segs = Array.from({ length: NSEG }, (_, i) => {
       const g = new THREE.Group(),
         t = tun.build(false),
@@ -154,10 +156,9 @@ export class World {
         c = cut.build(false),
         n = gnd.build(false),
         lamps = sl.build(false),
-        road = st.build(false),
         city = new THREE.Group(),
         bl = [];
-      g.add(t, b, b2, e, c, n, lamps, road, city);
+      g.add(t, b, b2, e, c, n, lamps, city);
       this.root.add(g);
       for (const s of [-1, 1]) {
         const h = rnd(13, 5),
@@ -174,7 +175,7 @@ export class World {
         city.add(m);
         bl.push({ m, s, x: m.position.x, y: m.position.y });
       }
-      return { g, t, b2, e, c, n, lamps, road, city, bl, k: null };
+      return { g, t, b2, e, c, n, lamps, city, bl, k: null };
     });
     // far skyline and river for the bridges
     this.sky = new THREE.Mesh(
@@ -301,6 +302,8 @@ export class World {
       view = st && Math.abs(st.pos - s) < 120 && /water|skyline|beach/.test(st.lay.view);
     this.out = out / 7;
     this.sky.visible = out > 0;
+    this.road.visible = this.segs.some((g) => g.out === 'open');
+    this.road.position.z = -(((s % 6) + 6) % 6);
     this.far.visible = near === 'bridge' || near === 'water' || (view && out > 0) || (near !== 'tunnel' && this.far.visible && out > 5);
     if (this.station) this.station.g.position.z = this.station.pos - s;
   }
@@ -319,7 +322,6 @@ export class World {
     seg.c.visible = t === 'cut' && !near;
     seg.n.visible = (t === 'grade' || t === 'water') && !near;
     seg.lamps.visible = t === 'open' && !near;
-    seg.road.visible = t === 'open';
     seg.city.visible = t !== 'tunnel' && t !== 'bridge' && t !== 'water' && !(near && bare);
     if (!seg.city.visible) return;
     // buildings step back to make room for wide stations, and sit at street level

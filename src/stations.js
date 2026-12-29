@@ -127,7 +127,7 @@ function tesserae(g, x, y, w, h, s = 5) {
   for (let j = 0; j <= h; j += s) g.fillRect(x, y + j, w, 0.8);
 }
 // painted concrete overhead: mottled, sooty, a few flaked patches
-const soffit = (c) => speckle(c, ['#5f5b53', '#a8a397', '#8a857a', '#77726a'], 2600);
+const soffit = (c) => speckle(c, [c, '#8d877a', '#b3ad9f', '#9c968a'], 1500);
 // platform floors: speckled concrete, or foot-square tiles
 const floorTex = (c, kind) =>
   kind === 'tile' || kind === 'terrazzo'
@@ -383,6 +383,7 @@ function screenTex(kind, color) {
 
 // ---- the station itself
 export function buildStation(world, info) {
+  barMats.clear();
   const { id, name, routes, lay } = info,
     { st, out, e, els, me } = lay,
     g = new THREE.Group(),
@@ -460,7 +461,7 @@ export function buildStation(world, info) {
     if (kind === 'tiled') {
       k.box(M.base, x, y0 + 0.14, z, 0.53, 0.28, 0.53);
       if (letter) for (const s of [-1, 1]) k.add(new THREE.PlaneGeometry(0.22, 0.22), letter, [x + s * 0.262, 1.62, z + 0.001], [0, (s * Math.PI) / 2, 0]);
-    } else if (kind === 'ibeam' && !out && Math.abs(z) < 34) for (const s of [-1, 1]) for (const t of [-1, 1]) for (let y = y0 + 0.1; y < y1; y += 0.17) k.add(RIVET, m, [x + s * 0.13, y, z + t * 0.08], [0, 0, 0]);
+    } else if (kind === 'ibeam' && !out && Math.abs(z) < 14) for (const s of [-1, 1]) for (const t of [-1, 1]) for (let y = y0 + 0.1; y < y1; y += 0.26) k.add(RIVET, m, [x + s * 0.13, y, z + t * 0.08], [0, 0, 0]);
     return r;
   };
   const wallM = out ? null : S({ map: wallTex(st, name), roughness: st.wall?.tile === 'concrete' || st.wall?.tile === 'brick' ? 0.9 : 0.28 });
@@ -594,10 +595,27 @@ export function buildStation(world, info) {
           if (wk === 'iron_fence' || !tall) bars(k, tall ? M.post : M.steel, bx, z, 2.5, h);
           else k.tbox(screenM, bx, FLOOR + h / 2, z, 0.05, h, 2.42, 1.25);
           k.box(M.post, bx, FLOOR + (tall ? 1.55 : 0.6), z + 1.25, 0.1, tall ? 3.1 : 1.2, 0.1);
+          if (tall && wk !== 'iron_fence') {
+            // panels sit in a painted steel frame
+            for (const y of [0.05, 0.82, 2.35]) k.box(M.post, bx - inner * 0.03, FLOOR + y, z, 0.07, 0.08, 2.5);
+            k.box(M.post, bx - inner * 0.03, FLOOR + 1.2, z, 0.06, 2.3, 0.06);
+          }
         }
       } else if (bx !== null) for (let z = -HL + 1.25; z < HL; z += 2.5) bars(k, M.steel, bx, z, 2.5, 1.15);
       if (o.isl && st.windscreen && wk !== 'none') for (const z of [-34, -12, 12, 34]) if (under(z)) k.tbox(screenM, o.x, FLOOR + 1.1, z + 3, 0.05, 2.2, 3.4, 1.25);
     }
+    // gooseneck lamps where the canopy stops
+    if (out && !shed)
+      for (let z = -HL + 6; z < HL; z += 11.5) {
+        if (under(z)) continue;
+        const x = o.isl ? o.x : (inner > 0 ? o.x1 : o.x0) - inner * 0.25;
+        k.box(M.dark, x, 1.75, z, 0.08, 3.6, 0.08);
+        for (const q of o.isl ? [-1, 1] : [-inner]) {
+          k.box(M.dark, x + q * 0.35, 3.5, z, 0.7, 0.05, 0.05);
+          k.add(new THREE.CylinderGeometry(0.06, 0.2, 0.18, 10), M.dark, [x + q * 0.68, 3.4, z]);
+          k.add(new THREE.CylinderGeometry(0.13, 0.13, 0.03, 10), world.M.street, [x + q * 0.68, 3.31, z]);
+        }
+      }
     // stairs: up through the roof underground, down through the floor of an elevated platform
     if (o.w > 3.1) {
       const w = Math.min(o.isl ? 1.9 : 1.7, o.w - 2.6),
@@ -649,7 +667,7 @@ export function buildStation(world, info) {
     if (!o.isl) {
       const bx = inner > 0 ? o.x1 : o.x0,
         ry = (-inner * Math.PI) / 2;
-      if (out) for (let z = -HL + 9; z < HL; z += 9.2) if (wk !== 'none' && (under(z) || cover === 0)) k.add(new THREE.PlaneGeometry(1.7, 0.425), sign, [bx - inner * 0.12, 1.62, z], [0, ry, 0]);
+      if (out) for (let z = -HL + 9; z < HL; z += 9.2) if (wk !== 'none' && (under(z) || cover === 0)) k.add(new THREE.PlaneGeometry(1.7, 0.425), sign, [bx - inner * 0.12, 1.9, z], [0, ry, 0]);
       const m = world.ads || (world.ads = [0, 1, 2, 3, 4, 5, 6, 7].map((q) => S({ map: ad(q), roughness: 0.3 })));
       const art = arts.filter((a) => (a.where === 'platform_wall' || a.where === 'windscreen') && (!a.dir || a.dir === d));
       if (!out) for (let j = 0, z = -HL + 2.4; z < HL; z += 10, j++) if (j % 2 || !art.length) k.add(new THREE.PlaneGeometry(1.7, 0.85), m[(seed + j) % 8], [bx - inner * 0.05, 1.02, z], [0, ry, 0]);
@@ -694,15 +712,34 @@ export function buildStation(world, info) {
     }
   }
   g.add(k.build(false));
-  g.dim = [M.plat, M.ceil, M.post, M.steel, ...(out ? [roofM, screenM] : []), ...colMat.values()];
+  g.dim = [M.plat, M.ceil, M.post, M.steel, ...(out ? [roofM, screenM] : []), ...colMat.values(), ...barMats.values()];
   return g;
 }
-// upright bars with a top and bottom rail
+// upright bars with a top and bottom rail; the bars themselves are a cut-out texture
+const barMats = new Map();
 function bars(k, m, x, z, len, h = 1.15, y0 = FLOOR) {
   k.box(m, x, y0 + h, z, 0.05, 0.05, len);
   k.box(m, x, y0 + 0.12, z, 0.04, 0.04, len);
-  const n = Math.min(300, Math.round(len / 0.28));
-  for (let i = 0; i <= n; i++) k.box(m, x, y0 + h / 2, z - len / 2 + (i * len) / n, 0.02, h, 0.02);
+  if (!barMats.has(m)) {
+    const b = m.clone();
+    b.map = canvas(
+      64,
+      8,
+      (g) => {
+        g.clearRect(0, 0, 64, 8);
+        g.fillStyle = '#fff';
+        for (const q of [0, 32]) g.fillRect(q + 12, 0, 8, 8);
+      },
+      { repeat: [1, 1] },
+    );
+    b.alphaTest = 0.4;
+    b.side = THREE.DoubleSide;
+    barMats.set(m, b);
+  }
+  const g = new THREE.PlaneGeometry(len, h),
+    u = g.attributes.uv;
+  for (let i = 0; i < 4; i++) u.setX(i, (u.getX(i) * len) / 0.28);
+  k.add(g, barMats.get(m), [x, y0 + h / 2, z], [0, Math.PI / 2, 0]);
 }
 function canopyOn(k, style, roof, post, o, inner, near, z, half) {
   const w = o.w + 0.3,

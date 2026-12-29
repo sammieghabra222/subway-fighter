@@ -214,11 +214,19 @@ export class Crowd {
         const d = pick(car.doorZ);
         if (at(R(0.75 + t * 0.12, 0.5), d + pick([-1, 1]) * R(1.5 + t * 0.05, 0.85), d)) break;
       }
-    for (let i = 0; i < rest; i++)
+    const { els, m, e: ed } = st.lay,
+      over = els.filter((o, i) => o.c === 'P' && i !== m + side); // other platforms in view get some of them
+    for (let i = 0; i < rest; i++) {
+      if (over.length && Math.random() < 0.3) {
+        const o = pick(over);
+        this.wait.push({ x: side * R(o.x1 - 0.6, o.x0 + 0.6) - ed, z: R(30, -30), yaw: Math.sign(o.x) * -Math.PI / 2 + R(0.8, -0.8) });
+        continue;
+      }
       for (let t = 0; t < 6; t++) {
         const z = (car.L / 2 + 0.6 + 26 * Math.random() ** 1.5) * pick([-1, 1]);
         if (Math.random() < 0.34 ? at(R(pw - 1.1, 1.9), R(car.L / 2, -car.L / 2)) : at(R(pw - 1.1, 0.55), z)) break;
       }
+    }
     // a handful of bodies in a handful of poses, drawn as instances
     const kinds = CAST.filter((c) => c[0] !== 'male_adult_06' && Math.random() < onShift(c[0], this.clock.h, this.clock.weekend))
         .sort(() => Math.random() - 0.5)
@@ -243,7 +251,7 @@ export class Crowd {
       const l = sets.get(key).l;
       w.look = workwear(key) || outfit(l.length);
       l.push(w);
-      w.yaw = w.to ? Math.atan2(side * (w.to[0] - w.x), w.to[1] - w.z) : (-side * Math.PI) / 2 + (w.near !== undefined ? R(0.7, -0.7) : R(1.9, -1.9));
+      if (w.yaw === undefined) w.yaw = w.to ? Math.atan2(side * (w.to[0] - w.x), w.to[1] - w.z) : (-side * Math.PI) / 2 + (w.near !== undefined ? R(0.7, -0.7) : R(1.9, -1.9));
       w.k = R(1.04, 0.95);
     });
     const M = new THREE.Matrix4(),
