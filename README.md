@@ -11,6 +11,7 @@ A first-person fighting game set on the New York City subway. Pick a line, get o
 - `src/fleet.js`: which cars run on each line, seat colors and layout, and which stations are above ground (the above-ground list was written by hand)
 - `src/car.js`: car interiors. `src/world.js`: tunnels, elevated track, stations
 - `src/director.js`: passengers and attackers. Stages are muttering, erratic, fixated, approach, fight
+- `src/manic.js`: the riders who rant at the world: their routines, moods, voices, belongings (`src/manic-props.js`) and how bystanders react. `src/rants.json` holds everything they say
 - `src/player.js`: movement, punches, kicks, pole and bar swings
 - `src/audio.js`: recorded and synthesised train sounds, and the announcement speakers
 - `tools/assets/`: scripts that produced `public/assets` (they expect source files under `/tmp`)
@@ -18,7 +19,7 @@ A first-person fighting game set on the New York City subway. Pick a line, get o
 ## Sources
 
 - Stations, stop order and line colors: MTA static GTFS feed, fall 2026
-- People and body motion: Microsoft Rocketbox (MIT License, Copyright (c) 2020 Microsoft)
+- People and body motion: Microsoft Rocketbox (MIT License, Copyright (c) 2020 Microsoft). The ranting riders are Rocketbox avatars with repainted textures and added clothing, hair and beards (`tools/assets/riders.py`, `riders.mjs`)
 - Voices: generated with Kokoro TTS (Apache 2.0). They are not recordings of MTA announcers
 - Train ride, departure, arrival, door and chime recordings (all Creative Commons 0, from freesound.org): "Inside NYC Subway Train 2" by georgisound (466175), "NYC Subway Train Approach Doors Announce Depart" by 8ahpu (238303), "NYC_Subway, ding dong door opening sound" by carroll27 (187314)
 - Other train sounds, and all fight sounds: synthesised in the browser

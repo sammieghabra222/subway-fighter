@@ -1,0 +1,312 @@
+{
+  "prophet": {
+    "voice": "am_onyx*0.5+am_santa*0.5",
+    "pitch": 0.95,
+    "rants": [
+      {
+        "act": "preach",
+        "lines": [
+          ["t", "Ladies and gentlemen. I got bad news, and I got worse news."],
+          ["t", "The bad news is, this whole city is built on a hole. A hole!"],
+          ["y", "And the hole is hungry!"],
+          ["y", "It ate the Second Avenue subway for fifty goddamn years!"],
+          ["y", "And you're all sitting there on your little phones like it ain't chewing!"]
+        ]
+      },
+      {
+        "act": "ceiling",
+        "lines": [
+          ["m", "He's up there. He's right up there."],
+          ["y", "I hear you! I hear you walking around up there!"],
+          ["y", "You promised me Fourteenth Street!"],
+          ["y", "Don't you close the fucking doors when I'm talking to you!"],
+          ["m", "He promised me. He looked me in the eye and he promised me."]
+        ]
+      },
+      {
+        "act": "pace",
+        "lines": [
+          ["m", "Seven days. No. Six days. Six days and a Tuesday."],
+          ["t", "Alternate side parking is suspended, because the end is fucking near!"],
+          ["y", "Move your cars! Move your cars!"],
+          ["y", "The tow truck comes for everybody!"]
+        ]
+      },
+      {
+        "act": "beg",
+        "lines": [
+          ["t", "Spare some change? Anything helps. A quarter. A sandwich. A boat."],
+          ["t", "Nobody? You're gonna want that boat, pal."],
+          ["y", "When the East River comes up through the toilets, don't you come knocking on my box!"],
+          ["y", "It's a one man box!"]
+        ]
+      }
+    ],
+    "th": ["You! You're the one from the dream!", "You smell like the hole! You smell just like it!", "You've been sent! Who sent you?"],
+    "at": ["Back in the hole!", "Not today, devil!"],
+    "hu": ["Agh!", "Ow! My goddamn ribs!", "Ugh!"],
+    "ou": ["Okay. Okay. The hole can have me.", "You'll see. Six days. You'll see."]
+  },
+  "maestro": {
+    "voice": "am_puck*0.5+bm_fable*0.5",
+    "pitch": 1.0,
+    "rants": [
+      {
+        "act": "conduct",
+        "lines": [
+          ["m", "Strings. Strings. Wait for me."],
+          ["t", "Violins, you are late. You are late every goddamn night."],
+          ["y", "And now the brakes! Give me the brakes!"],
+          ["y", "Louder! I can't hear the third rail!"],
+          ["y", "Yes! Yes! That's the fucking symphony!"]
+        ]
+      },
+      {
+        "act": "window",
+        "lines": [
+          ["t", "Look at you. Look at you, in my coat."],
+          ["y", "That's my coat! Where did you get my coat?"],
+          ["y", "Don't you move when I move!"],
+          ["m", "Every time. He does it every single time."],
+          ["y", "Stop copying me, you son of a bitch!"]
+        ]
+      },
+      {
+        "act": "laugh",
+        "lines": [
+          ["l", "Ha ha ha ha! They fired the whole orchestra!"],
+          ["l", "The whole orchestra! Ha ha ha! Even the triangle!"],
+          ["s", "Even the triangle."],
+          ["s", "He had a family. The triangle had a family."]
+        ]
+      },
+      {
+        "act": "pace",
+        "lines": [
+          ["t", "Somebody in this car is breathing in B flat."],
+          ["y", "Who is it? Who's breathing in B flat?"],
+          ["y", "We breathe in D minor on this train, you animals!"],
+          ["m", "Shh. Shh. This is the quiet part."]
+        ]
+      }
+    ],
+    "th": ["You! You were flat all night!", "You came in early! Nobody comes in early!", "Don't you clap at me!"],
+    "at": ["From the top!", "Crescendo!"],
+    "hu": ["Ah!", "Ow! Not the hands!", "Oof!"],
+    "ou": ["Fine. Fine. No encore.", "Everybody is a goddamn critic."]
+  },
+  "dispatcher": {
+    "voice": "am_michael*0.45+am_adam*0.55",
+    "pitch": 0.97,
+    "rants": [
+      {
+        "act": "preach",
+        "lines": [
+          ["t", "Attention passengers. This is your real conductor speaking."],
+          ["t", "There is no train directly behind us. There was never a train directly behind us."],
+          ["y", "They been lying to you since nineteen seventy four!"],
+          ["y", "I seen the train behind us! It's a guy with a flashlight!"],
+          ["y", "Now stand clear of my doors! Those are my fucking doors!"]
+        ]
+      },
+      {
+        "act": "argue",
+        "lines": [
+          ["t", "No, Gary. No. You listen to me, Gary."],
+          ["y", "I gave you the keys to Queens, and you lost them, Gary!"],
+          ["t", "Don't you cry. Don't you cry on the express track."],
+          ["y", "You owe me forty dollars, Gary, and you're not even real!"],
+          ["m", "Unbelievable. Fucking Gary."]
+        ]
+      },
+      {
+        "act": "pole",
+        "lines": [
+          ["m", "This pole knows. This pole knows what it did."],
+          ["y", "Tell them! Tell them what you did at Canal Street!"],
+          ["y", "You cold, skinny bastard!"],
+          ["t", "Okay. Okay. We're good. Me and the pole are good."]
+        ]
+      },
+      {
+        "act": "ceiling",
+        "lines": [
+          ["y", "Signal problems? I'll show you signal problems!"],
+          ["y", "Green! Red! Yellow! Red! Green! Nobody knows!"],
+          ["y", "I been delayed since birth!"],
+          ["l", "Ha ha ha ha! Good service on all lines, they said!"]
+        ]
+      }
+    ],
+    "th": ["Gary? Gary, is that you?", "You're holding up my whole railroad!", "You! Step away from the platform edge!"],
+    "at": ["Last stop!", "Clear the goddamn track!"],
+    "hu": ["Ow!", "Agh! Son of a bitch!", "Ugh!"],
+    "ou": ["Out of service. I'm going out of service.", "That's going in the report. That's going in the report."]
+  },
+  "king": {
+    "voice": "am_liam*0.6+am_fenrir*0.4",
+    "pitch": 1.04,
+    "rants": [
+      {
+        "act": "dance",
+        "lines": [
+          ["y", "Showtime! Showtime! What time is it? Nobody fucking knows!"],
+          ["y", "I danced with the rats at Chambers Street, and the rats let me lead!"],
+          ["l", "Ha ha ha ha! Look at these feet! These are union feet!"],
+          ["y", "Don't clap! The clapping feeds them!"]
+        ]
+      },
+      {
+        "act": "punch",
+        "lines": [
+          ["y", "Come on! Come on, July! I'll fight the whole month of July!"],
+          ["y", "Left! Right! That's for the air conditioning!"],
+          ["y", "You want some too, August? I'm right here!"],
+          ["m", "Yeah. That's what I thought. That's what I thought."]
+        ]
+      },
+      {
+        "act": "preach",
+        "lines": [
+          ["t", "I am the king of this car, and I got some announcements."],
+          ["t", "One. Shoes are a scam."],
+          ["t", "Two. Whoever took my other blanket, I know you're a pigeon."],
+          ["y", "Three! Nobody gets off until somebody says I look good!"],
+          ["y", "I look fucking incredible!"]
+        ]
+      },
+      {
+        "act": "sleep",
+        "lines": [
+          ["y", "What? What? I'm up! Is this Coney Island?"],
+          ["y", "Who turned the lights on? I was winning!"],
+          ["t", "I had a whole house in there. It had a door and everything."],
+          ["s", "It had a door and everything."]
+        ]
+      },
+      {
+        "act": "beg",
+        "lines": [
+          ["t", "Dollar for the king. Dollar, dollar. I'll take half a pizza."],
+          ["y", "I saw that! I saw you pretend to be asleep!"],
+          ["y", "I invented pretending to be asleep, you amateur!"]
+        ]
+      }
+    ],
+    "th": ["You! You look like August!", "Who let you in my kingdom?", "Hey! You got my other blanket, don't you!"],
+    "at": ["Off with your head!", "Bow, motherfucker!"],
+    "hu": ["Ow! My crown!", "Ah!", "Ugh! Treason!"],
+    "ou": ["Okay. You're the king now. Good luck, it sucks.", "I'm taking my feet and I'm leaving."]
+  },
+  "manager": {
+    "voice": "af_kore*0.55+af_nova*0.45",
+    "pitch": 0.97,
+    "rants": [
+      {
+        "act": "argue",
+        "lines": [
+          ["t", "No, you hold. You hold. I been on hold since March."],
+          ["y", "I don't want the manager! I was the goddamn manager!"],
+          ["y", "You can't evict me from a bench! It's a bench!"],
+          ["l", "Ha ha ha ha! He says my call is important!"],
+          ["s", "He says my call is very important to him."]
+        ]
+      },
+      {
+        "act": "ceiling",
+        "lines": [
+          ["t", "Did you hear that? Did you all hear what she said?"],
+          ["y", "Don't you tell me to stand clear! I stood clear my whole life!"],
+          ["y", "Come out of that speaker, lady! Come out here and say it!"],
+          ["m", "She won't come out. She never comes out."]
+        ]
+      },
+      {
+        "act": "pace",
+        "lines": [
+          ["m", "Forty second, thirty fourth, twenty eighth. No. No. They moved it."],
+          ["y", "Who moved Twenty Eighth Street?"],
+          ["y", "I left my whole life on Twenty Eighth Street, and you people moved it!"],
+          ["t", "It was right next to the goddamn bagels."]
+        ]
+      },
+      {
+        "act": "laugh",
+        "lines": [
+          ["t", "You hear the lights? The lights are gossiping about me."],
+          ["l", "Ha ha ha ha! They said my shoes don't match!"],
+          ["l", "They don't match! Ha ha! The bastards are right!"],
+          ["s", "Nobody told me. All day, and nobody told me."]
+        ]
+      }
+    ],
+    "th": ["You! You're from the bank!", "Take your eyes off me and put them back in your head!", "You moved it! It was you!"],
+    "at": ["You are fired!", "Get off my floor!"],
+    "hu": ["Ow!", "Ah! My good shoulder!", "Ugh!"],
+    "ou": ["Fine. I quit. I quit this whole train.", "I want your name. I want your supervisor's name."]
+  },
+  "birdlady": {
+    "voice": "bf_emma*0.3+af_sky*0.3+af_alloy*0.4",
+    "pitch": 0.9,
+    "rants": [
+      {
+        "act": "cart",
+        "lines": [
+          ["m", "Don't look in the cart. Nobody looks in the cart."],
+          ["t", "The pigeons pay rent, you know. More than you."],
+          ["y", "Get your eyes off my fucking cart!"],
+          ["y", "That's evidence! That's eleven years of evidence!"]
+        ]
+      },
+      {
+        "act": "preach",
+        "lines": [
+          ["t", "The rats have a mayor. I've met him. Lovely handshake."],
+          ["t", "You know what he told me? He told me about the pizza."],
+          ["y", "One slice! One slice down the stairs, and you made him a celebrity!"],
+          ["y", "He never asked for that! He had plans, goddamn it!"]
+        ]
+      },
+      {
+        "act": "sleep",
+        "lines": [
+          ["y", "Not my stop! Not my stop!"],
+          ["y", "Which one of you bastards touched my foot?"],
+          ["t", "I was dreaming about Astoria."],
+          ["m", "It was so quiet. It was so goddamn quiet."]
+        ]
+      },
+      {
+        "act": "laugh",
+        "lines": [
+          ["l", "Ha ha ha ha! Thirty four dollars for a salad!"],
+          ["l", "A salad! Ha ha ha! With no chicken!"],
+          ["s", "I used to make a salad."],
+          ["s", "Every Sunday. I used to make such a nice salad."]
+        ]
+      },
+      {
+        "act": "beg",
+        "lines": [
+          ["t", "Change for the birds? It's not for me, it's for the birds."],
+          ["t", "They got a cash flow problem."],
+          ["y", "They know where you live, you cheap bastards! They're birds!"]
+        ]
+      }
+    ],
+    "th": ["You looked in the cart. You looked in the goddamn cart!", "The birds told me about you!", "Give it back! Give it back right now!"],
+    "at": ["For the birds!", "Shit thief!"],
+    "hu": ["Ow! My hip!", "Oh!", "Agh!"],
+    "ou": ["The birds are going to hear about this.", "I'm too old for this shit."]
+  },
+  "bystanders": [
+    ["am_eric", "Don't make eye contact. Do not make eye contact."],
+    ["af_bella", "Not today. Please, not today."],
+    ["am_liam", "He's fine. He's on this train every single day."],
+    ["af_nova", "She's fine. That's just Tuesday for her."],
+    ["am_echo", "Honestly? Kind of a good point."],
+    ["am_puck", "Next car. Next car. Let's go."],
+    ["af_heart", "I just worked a double, man. Come on."],
+    ["am_michael", "Eleven years here, that's maybe a six out of ten."]
+  ]
+}

@@ -18,3 +18,5 @@ with ThreadPoolExecutor(6) as ex:
         assert len(d)>500,k
         out.write(d);ix[k]=[off,len(d),caption(k,jobs[k][2])];off+=len(d)
 json.dump(ix,open('/home/user/subway-fighter/public/assets/voice.json','w'),separators=(',',':'));print(len(ix),off>>20,'MB')
+# the ranting riders' lines are acted out and appended by riders_say.py, which keeps the clips above as they are
+print('Now run: python riders_say.py say 0 1 && python riders_say.py pack')

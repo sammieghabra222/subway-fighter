@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import { Person, curl, CAST, clamp, ease } from './people.js';
+import { Manic } from './manic.js';
 const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z),
   R = (a, b) => b + Math.random() * (a - b),
   pick = (a) => a[(Math.random() * a.length) | 0];
@@ -18,9 +19,22 @@ export class Director {
     this.tension = 0;
     this.t = 0;
     this.barkT = 0;
+    this.manic = new Manic(this);
+  }
+  // How often riders who rant at the world turn up, 0 (never) to 1 (late at night: usually one, often two). Set it before
+  // the first spawn. spawn(place, { manic: true }) forces one on, { manic: false } forces an ordinary passenger.
+  get manicRate() {
+    return this.manic.rate;
+  }
+  set manicRate(v) {
+    this.manic.rate = v;
   }
   // -- getting on and off
-  spawn(place) {
+  spawn(place, opt = {}) {
+    if (opt.manic ?? this.manic.due(place)) {
+      const m = this.manic.spawn(place);
+      if (m) return m;
+    }
     const c = this.pool.shift();
     if (!c) return null;
     const p = new Person(c[0], c[1]);
@@ -125,17 +139,18 @@ export class Director {
     p.dispose(this.scene);
     this.people.splice(this.people.indexOf(p), 1);
     if (p.seat) p.seat.free = true;
-    this.pool.push(p.cast);
+    (p.manic ? this.manic.pool : this.pool).push(p.cast);
   }
   station(side, n) {
     // doors just opened
+    this.manic.station(side);
     for (const p of [...this.people]) {
       if (p.state === 'down') {
         p.fallTo = 0;
         p.state = 'beaten';
         setTimeout(() => {
           if (p.gone) return;
-          this.audio.speak(`ou:${p.voice}:${(Math.random() * CNT.ou) | 0}`, p.pos, 0.9);
+          this.bark(p, 'ou', 0.9);
           this.leave(p, side, 'm_walk_bruised', 0.8);
         }, 1300);
       } else if (p.state === 'calm' && !p.boarding && !p.leaving && Math.random() < 0.28)
@@ -173,6 +188,7 @@ export class Director {
   }
   bark(p, k, v = 1) {
     p.barkAt = this.t;
+    if (p.manic) return this.manic.bark(p, k, v);
     this.audio.speak(`${k}:${p.voice}:${(Math.random() * CNT[k]) | 0}`, p.pos, v, R(1.06, 0.96));
   }
   update(dt, P, sway, inStation, cam) {
@@ -192,9 +208,10 @@ export class Director {
       }
     }
     let threat = 0;
-    const loud = hot.filter((p) => p.state !== 'muttering'),
+    const loud = hot.filter((p) => p.state !== 'muttering').concat(this.manic.loud),
       slot = hot.filter((p) => p.state === 'fight').sort((a, b) => a.pos.distanceToSquared(P.p) - b.pos.distanceToSquared(P.p));
     for (const p of [...this.people]) {
+      if (p.slide && !p.seat) p.slide = null; // got up again before they had finished sitting down
       if (p.slide) {
         const s = p.slide;
         s.t = Math.min(1, s.t + dt * 1.7);
@@ -205,6 +222,7 @@ export class Director {
         if (s.t === 1) p.slide = null;
       }
       if (p.state === 'calm') this.calm(p, dt, loud, P, eye);
+      else if (p.state === 'manic') this.manic.update(p, dt, P, eye, inStation);
       else if (p.state !== 'down' && p.state !== 'beaten') {
         this.crazy(p, dt, P, eye, slot);
         threat += { muttering: 0.1, erratic: 0.3, fixated: 0.7, approach: 0.9, fight: 1 }[p.state] || 0;
@@ -217,6 +235,7 @@ export class Director {
         p.fist = fist;
       }
     }
+    this.manic.tick(dt, P);
     this.tension += (Math.min(1, threat) - this.tension) * dt * 2;
   }
   cool(p) {
@@ -231,6 +250,7 @@ export class Director {
     const away = clamp(p.pos.z + pick([-1, 1]) * R(4, 2), -this.car.L / 2 + 0.7, this.car.L / 2 - 0.7);
     p.walk([{ x: R(0.3, -0.3), z: away }], 0.9, 'm_walk_neutral', () => p.play(p.idle));
     this.hooks.msg?.('They lost interest in you');
+    if (p.manic) this.manic.back(p);
   }
   calm(p, dt, loud, P, eye) {
     // bystanders notice, look, then give the person room
@@ -244,6 +264,7 @@ export class Director {
         n = q;
       }
     }
+    if (n?.state === 'manic') return this.manic.witness(p, n, d, dt);
     if (n && d < 7) {
       p.look = n.headPos((p.lk ||= V()));
       p.nerve = (p.nerve || 0) + dt;
@@ -269,6 +290,7 @@ export class Director {
     }
   }
   go(p, s) {
+    if (p.state === 'manic') this.manic.drop(p, s);
     p.state = s;
     p.t = 0;
     this.hooks.state?.(p, s);
@@ -546,7 +568,7 @@ export class Director {
           const dx = p.pos.x - P.p.x,
             dz = p.pos.z - P.p.z,
             d = Math.hypot(dx, dz);
-          return { p, d, c: (dx * f.x + dz * f.z) / (d || 1), bad: p.state !== 'calm' };
+          return { p, d, c: (dx * f.x + dz * f.z) / (d || 1), bad: p.state !== 'calm' && p.state !== 'manic' };
         })
         .filter(
           (h) => h.d < o.reach && h.c > (h.d < 0.6 ? o.cone - 0.4 : o.cone) && (h.bad || (h.c > 0.93 && h.d < 1.2 && o.n < 4)),
