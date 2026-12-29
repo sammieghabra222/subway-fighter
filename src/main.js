@@ -51,6 +51,14 @@ function size() {
   composer?.setSize(innerWidth, innerHeight);
 }
 addEventListener('resize', size);
+// Which way a surface faces is worked out from the depth around it. In a gap a pixel or two wide there is no surface to
+// measure, so there it is taken to face you: a guess that shades softly, where a wrong direction would leave black specks.
+const EDGES = `
+  vec3 n = normalize(cross(dpdx, dpdy)), e = normalize(-ce);
+  float off = max(min(dl, dr), min(db, dt));
+  float gap = abs(getViewPosition(uv, c0 + off).z - ce.z) / max(0.05, -ce.z);
+  n = normalize(mix(n, e, smoothstep(0.004, 0.02, gap)));
+  return normalize(n + e * max(0.0, 0.15 - dot(n, e)));`;
 function pipeline() {
   composer?.dispose();
   const rt = new THREE.WebGLRenderTarget(4, 4, {
@@ -65,6 +73,8 @@ function pipeline() {
   ao.updateGtaoMaterial({ radius: 0.32, distanceExponent: 1.4, thickness: 0.6, scale: 1.15, samples: 12 });
   ao.enabled = fx;
   // read depth from the picture just drawn, rather than drawing the whole train a second time to get it
+  for (const m of [ao.gtaoMaterial, ao.pdMaterial]) m.fragmentShader = m.fragmentShader.replace('return normalize(cross(dpdx, dpdy));', EDGES);
+  ao.gtaoMaterial.fragmentShader = ao.gtaoMaterial.fragmentShader.replace('ao = pow(ao, scale);', 'ao = max(pow(ao, scale), 0.5);'); // no black specks in thin gaps
   const base = ao.render;
   let depth = null;
   ao.render = function (r, w, b) {
