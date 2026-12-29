@@ -1,0 +1,2094 @@
+{
+ "401": {
+  "section": "W X d P u X W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": null,
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": {
+   "kind": "corrugated",
+   "color": null,
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "cemetery"
+  ],
+  "art": [],
+  "features": [
+   "closed_platform"
+  ],
+  "note": "Terminal with one island platform and two disused side platforms (corrugated windscreens, partly boarded in plywood) extending south; bumper blocks at the north end, double lampposts, cemetery on the east side.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Woodlawn_station_(IRT_Jerome_Avenue_Line)",
+   "https://www.nycsubway.org/wiki/IRT_Woodlawn_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "columns",
+   "canopy.cover",
+   "canopy.color",
+   "canopy.posts",
+   "canopy.style",
+   "windscreen.color"
+  ]
+ },
+ "402": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "full",
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": {
+   "kind": "mesh",
+   "color": null,
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "highway",
+   "park",
+   "yard"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Concrete-clad elevated station; full-height windscreens with many wire-mesh sections looking down on Mosholu Parkway, canopies nearly the full length.",
+  "sources": [
+   "https://subwaynut.com/irt/mosholun4/index.php",
+   "https://www.nycsubway.org/wiki/IRT_Woodlawn_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "columns",
+   "canopy.color",
+   "canopy.posts",
+   "canopy.style",
+   "windscreen.color"
+  ]
+ },
+ "405": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#2f6b4f",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "yard",
+   "industrial"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Green and cream windscreens with some mesh windows onto the nearby yard and auto businesses; low fencing at platform ends.",
+  "sources": [
+   "https://subwaynut.com/irt/bedfordn4/index.php",
+   "https://www.nycsubway.org/wiki/IRT_Woodlawn_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "columns",
+   "canopy"
+  ]
+ },
+ "406": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "full",
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#2f6b4f",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Green and cream windscreens, canopy over most of each platform, tall wire fences at the exposed ends; the brick Kingsbridge Armory with its curved roof towers over the downtown platform.",
+  "sources": [
+   "https://subwaynut.com/irt/kingsbridgen4/index.php",
+   "https://www.nycsubway.org/wiki/IRT_Woodlawn_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "columns",
+   "canopy.color",
+   "canopy.posts",
+   "canopy.style",
+   "windscreen.height"
+  ]
+ },
+ "407": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#2f6b4f",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Green and cream windscreens with glass windows looking down Fordham Road; canopy over the middle, about two car lengths open with low fence at each end; green-and-cream elevator enclosures with glass block.",
+  "sources": [
+   "https://subwaynut.com/irt/woodlawnn4/index.php",
+   "https://www.nycsubway.org/wiki/IRT_Woodlawn_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "columns",
+   "canopy.color",
+   "canopy.posts",
+   "canopy.style"
+  ]
+ },
+ "408": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#2f6b4f",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Green and cream windscreens (2007 rehab), canopy mid-platform, ends about two cars long exposed with a low fence and lampposts in the platform centre at the south end.",
+  "sources": [
+   "https://subwaynut.com/irt/183n4/index.php",
+   "https://www.nycsubway.org/wiki/IRT_Woodlawn_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "columns",
+   "canopy.color",
+   "canopy.posts",
+   "canopy.style"
+  ]
+ },
+ "409": {
+  "section": "W d P x P u W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": null,
+   "posts": "#2f6b4f",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#2f6b4f",
+   "height": "waist"
+  },
+  "surroundings": [
+   "city",
+   "highrise"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Express station with two island platforms around the middle track; small modern green and cream windscreens, mid-platform canopy with green-painted metalwork, white lampposts, views of hills and apartment blocks.",
+  "sources": [
+   "https://subwaynut.com/irt/burnsiden4/index.php",
+   "https://www.nycsubway.org/wiki/IRT_Woodlawn_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "columns",
+   "canopy.color",
+   "canopy.style"
+  ]
+ },
+ "410": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#2f6b4f",
+   "height": null
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Modern green and cream windscreens, canopy mid-platform, open ends with low fence; views of the Bronx hills.",
+  "sources": [
+   "https://subwaynut.com/irt/176n4/index.php",
+   "https://www.nycsubway.org/wiki/IRT_Woodlawn_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "columns",
+   "canopy.color",
+   "canopy.posts",
+   "canopy.style",
+   "windscreen.height"
+  ]
+ },
+ "411": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": null,
+   "posts": "#a83a2a",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#2f6b4f",
+   "height": null
+  },
+  "surroundings": [
+   "city",
+   "highway"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Green windscreens, canopy over the middle, exposed ends; Cross Bronx Expressway trench just north.",
+  "sources": [
+   "https://subwaynut.com/irt/mtedenn4/index.php",
+   "https://www.nycsubway.org/wiki/IRT_Woodlawn_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "columns",
+   "canopy.color",
+   "canopy.style",
+   "windscreen.height"
+  ]
+ },
+ "412": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": null,
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#2f6b4f",
+   "height": null
+  },
+  "surroundings": [
+   "city",
+   "park",
+   "highrise"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Green windscreens with some stained glass and wire mesh portions; park (Keltch Park) on one side and apartment buildings behind.",
+  "sources": [
+   "https://subwaynut.com/irt/170n4/index.php",
+   "https://www.nycsubway.org/wiki/IRT_Woodlawn_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "columns",
+   "canopy.color",
+   "canopy.posts",
+   "canopy.style",
+   "windscreen.height",
+   "canopy.cover"
+  ]
+ },
+ "413": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": null,
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#2f6b4f",
+   "height": null
+  },
+  "surroundings": [
+   "city",
+   "stadium"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Green windscreens and canopies; Yankee Stadium looms in the distance to the south.",
+  "sources": [
+   "https://subwaynut.com/irt/167n4/index.php",
+   "https://www.nycsubway.org/wiki/IRT_Woodlawn_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "columns",
+   "canopy.color",
+   "canopy.posts",
+   "canopy.style",
+   "windscreen.height",
+   "canopy.cover"
+  ]
+ },
+ "414": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": {
+   "kind": "metal_panel",
+   "color": "#2f6b4f",
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "stadium"
+  ],
+  "art": [],
+  "features": [
+   "stadium_view"
+  ],
+  "note": "Full-height green windscreens with advertising panels and a few openings toward Yankee Stadium; canopy from the south end to about one car short of the north end, low fence beyond.",
+  "sources": [
+   "https://subwaynut.com/ct/161n4/index.php",
+   "https://www.nycsubway.org/wiki/IRT_Woodlawn_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "columns",
+   "canopy.color",
+   "canopy.posts",
+   "canopy.style"
+  ]
+ },
+ "415": {
+  "section": "W d P x P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "narrow",
+  "wall": null,
+  "band": {
+   "color": null,
+   "border": null,
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": null,
+   "color": "#1f2f6b",
+   "where": null,
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Two narrow island platforms with many dark blue columns lettered 149; track walls carry a Dual Contracts mosaic trim with 149 at intervals.",
+  "sources": [
+   "https://subwaynut.com/irt/149n4/index.php",
+   "https://www.nycsubway.org/wiki/IRT_Woodlawn_Line"
+  ],
+  "unverified": [
+   "floor",
+   "wall",
+   "tablet",
+   "ceiling",
+   "band.color",
+   "band.border",
+   "columns.kind",
+   "columns.where",
+   "columns.spacing"
+  ]
+ },
+ "416": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#2e4f86",
+   "border": "#7a5236",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "metal_sign",
+   "bg": "#111111",
+   "border": "#7a5236",
+   "fg": "#ffffff",
+   "text": "138 STREET"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#1f7f7a",
+   "where": "both",
+   "spacing": null,
+   "by_dir": {
+    "d": {
+     "kind": "tiled",
+     "color": null
+    }
+   }
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Blue and brown mosaic trim with MH (Mott Haven) lettering, patched in places; columns only in the wider middle: tiled downtown, teal steel beams uptown; 1950s block tile with a blue 138th St line at the platform ends.",
+  "sources": [
+   "https://subwaynut.com/irt/138n4/index.php",
+   "https://www.nycsubway.org/wiki/IRT_Woodlawn_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "wall",
+   "ceiling",
+   "columns.spacing"
+  ]
+ },
+ "418": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#4f7f5a",
+   "border": null,
+   "rows": null,
+   "style": "relief"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#2a4a8a",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "FULTON STREET"
+  },
+  "caption": null,
+  "plaque": {
+   "desc": "terra-cotta relief of the steamboat Clermont",
+   "text": null,
+   "colors": []
+  },
+  "columns": {
+   "kind": "round",
+   "color": null,
+   "where": null,
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "platform_wall",
+    "desc": "terra-cotta steamboat Clermont reliefs and F plaques",
+    "colors": [
+     "#4f7f5a"
+    ]
+   }
+  ],
+  "features": [],
+  "note": "Blue mosaic Fulton Street tablets, green terra-cotta trim with small F's and reliefs of the steamboat Clermont; uptown wall largely opened into Fulton Center, round columns uptown.",
+  "sources": [
+   "https://subwaynut.com/ct/fulton_45/index.php",
+   "https://www.nycsubway.org/wiki/IRT_East_Side_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "wall",
+   "ceiling",
+   "band.border",
+   "tablet.border",
+   "columns.color",
+   "columns.where",
+   "columns.spacing"
+  ]
+ },
+ "419": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": null,
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#4f7f5a",
+   "border": null,
+   "rows": null,
+   "style": "relief"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#2a4a8a",
+   "border": "#4f7f5a",
+   "fg": "#ffffff",
+   "text": "WALL STREET"
+  },
+  "caption": null,
+  "plaque": {
+   "desc": "relief of the wall of New Amsterdam",
+   "text": null,
+   "colors": [
+    "#4f7f5a"
+   ]
+  },
+  "columns": {
+   "kind": "round",
+   "color": null,
+   "where": null,
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Restored 1905 wall: green terra-cotta relief trim showing New Amsterdam's wall, blue name tablets with green border, white tile above a pink marble base; side platforms offset.",
+  "sources": [
+   "https://subwaynut.com/irt/walln4/index.php",
+   "https://www.nycsubway.org/wiki/IRT_East_Side_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "ceiling",
+   "band.border",
+   "columns.color",
+   "columns.where",
+   "columns.spacing",
+   "tablet.text",
+   "wall.tile"
+  ]
+ },
+ "420": {
+  "section": "W d P u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": null,
+   "color": "#e0641e",
+   "rough": false
+  },
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [
+   "platform_barriers",
+   "closed_platform"
+  ],
+  "note": "1970s modernised station with all-orange tiled walls and white-on-black signs; downtown trains use an island with a low fence against the uptown track, uptown trains a side platform.",
+  "sources": [
+   "https://subwaynut.com/irt/bowling_greenn4/index.php",
+   "https://www.nycsubway.org/wiki/IRT_East_Side_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "band",
+   "tablet",
+   "columns",
+   "ceiling",
+   "wall.tile"
+  ]
+ },
+ "501": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "embankment",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": null,
+   "posts": "#3aa6a0",
+   "style": null
+  },
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Concrete island platform on an embankment (1962) with a five-car canopy on blocky turquoise supports, crew building over its south end, open north end with silver lampposts carrying vertical Dyre signs.",
+  "sources": [
+   "https://subwaynut.com/irt/dyren5/index.php",
+   "https://en.wikipedia.org/wiki/IRT_Dyre_Avenue_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "canopy.color",
+   "canopy.style",
+   "columns",
+   "windscreen",
+   "surroundings"
+  ]
+ },
+ "502": {
+  "section": "W P d x o u P W",
+  "express": [],
+  "structure": null,
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "end",
+   "color": null,
+   "posts": "#2f5fa8",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "corrugated",
+   "color": "#e8dfc0",
+   "height": "full"
+  },
+  "surroundings": [
+   "trees",
+   "rowhouses",
+   "highrise"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Cream corrugated windscreens under blue-framed canopies on the north half; elsewhere low concrete wall with chain-link fence, boxy black lampposts, trees and houses beyond. Northbound express track removed.",
+  "sources": [
+   "https://subwaynut.com/irt/baychestern5/index.php"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "columns",
+   "canopy.color",
+   "canopy.style",
+   "structure"
+  ]
+ },
+ "503": {
+  "section": "W P d x x u P W",
+  "express": [],
+  "structure": "opencut",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "end",
+   "color": null,
+   "posts": "#2f5fa8",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "corrugated",
+   "color": "#e8dfc0",
+   "height": "full"
+  },
+  "surroundings": [
+   "trees",
+   "city"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Open cut with a modern blue-beam canopy (no columns) over cream corrugated windscreens at the north part; south ends have a low concrete wall with tall chain-link fence and woods.",
+  "sources": [
+   "https://subwaynut.com/irt/gunhilln5/index.php"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "columns.color",
+   "columns.spacing",
+   "canopy.color",
+   "canopy.style"
+  ]
+ },
+ "504": {
+  "section": "W d P x x P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "concrete",
+   "color": "#141414",
+   "rough": true
+  },
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2458a8",
+   "where": "center",
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Fully underground: bare concrete island platforms, black-painted track walls with no tile, one row of blue steel columns with Y brackets down each platform.",
+  "sources": [
+   "https://subwaynut.com/irt/pelhamn5/index.php"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "band",
+   "tablet",
+   "ceiling",
+   "columns.spacing",
+   "band",
+   "tablet"
+  ]
+ },
+ "505": {
+  "section": "W P d x x u P W",
+  "express": [],
+  "structure": "opencut",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": {
+   "kind": "corrugated",
+   "color": null,
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "cut_walls"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Built into a hillside under a tunnel portal and mission-roofed station house: viaduct at the south end, open cut in the middle, tunnel at the north; plain concrete walls, corrugated-look windscreens, square lampposts.",
+  "sources": [
+   "https://subwaynut.com/irt/morrisparkn5/index.php"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "columns.color",
+   "columns.spacing",
+   "canopy.color",
+   "canopy.posts",
+   "canopy.style",
+   "windscreen.color"
+  ]
+ },
+ "621": {
+  "section": "W U P u W",
+  "express": [
+   "4",
+   "5"
+  ],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": null,
+   "border": null,
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "track_wall",
+    "desc": "restored mosaic image of a historic bridge over the Harlem River",
+    "colors": []
+   }
+  ],
+  "features": [
+   "lower_level"
+  ],
+  "note": "Stacked island platforms: uptown on the upper level (shown; 4/5 on the west side, 6 on the east), downtown directly below with the same layout. Mosaic trim on the track walls and a restored mosaic of a Harlem River bridge.",
+  "sources": [
+   "https://subwaynut.com/irt/125n4/index.php",
+   "https://www.nycsubway.org/wiki/IRT_East_Side_Line",
+   "https://subwaynut.com/subway_lines/6/index.php"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "wall",
+   "tablet",
+   "columns",
+   "ceiling",
+   "band.color",
+   "band.border"
+  ]
+ },
+ "622": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": null,
+   "border": null,
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#2f6b4a",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "116TH ST"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "platform_wall",
+    "desc": "In Everything There Is a Season, glass mosaics by Robert Blackburn",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Restored (2004) green name tablets and mosaic trim with 116s; splotch-like glass mosaics on the platform walls; platforms narrow toward the ends where columns stop.",
+  "sources": [
+   "https://subwaynut.com/irt/116n6/index.php",
+   "https://www.nycsubway.org/wiki/IRT_East_Side_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "wall",
+   "columns",
+   "ceiling",
+   "band.color",
+   "band.border",
+   "tablet.border",
+   "tablet.text"
+  ]
+ },
+ "623": {
+  "section": "W P d D U u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "narrow",
+  "wall": null,
+  "band": {
+   "color": "#d8b93a",
+   "border": "#3f7a4a",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#3f7a4a",
+   "border": "#d8b93a",
+   "fg": "#ffffff",
+   "text": "110TH ST"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "platform_wall",
+    "desc": "Un Sabado en la Ciento Diez, ceramic mosaic street scenes",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Narrow, almost column-less side platforms beside the express tracks; restored yellow-and-green name tablets and trim with 110s; large ceramic mosaics on the walls.",
+  "sources": [
+   "https://subwaynut.com/irt/110n6/index.php",
+   "https://www.nycsubway.org/wiki/IRT_East_Side_Line"
+  ],
+  "unverified": [
+   "floor",
+   "ceiling",
+   "columns.color",
+   "columns.spacing",
+   "tablet.text",
+   "tablet.bg",
+   "wall"
+  ]
+ },
+ "624": {
+  "section": "W P d D U u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": null,
+   "color": "#7a5236",
+   "rough": false
+  },
+  "band": {
+   "color": "#7a5236",
+   "border": null,
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#2f6b4a",
+   "border": "#7a5236",
+   "fg": "#ffffff",
+   "text": "103RD ST"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "platform_wall",
+    "desc": "Neo-Boriken ceramic tile works by Nitza Tufino",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Column-less side platforms whose walls were covered in brown tile (1990) with a brown trim line; old green name tablets with brown and cream border; lime-green 103rd St band at the north ends.",
+  "sources": [
+   "https://subwaynut.com/irt/103n6/index.php",
+   "https://www.nycsubway.org/wiki/IRT_East_Side_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "ceiling",
+   "band.border",
+   "columns.color",
+   "columns.spacing",
+   "wall.tile",
+   "tablet.text",
+   "wall.tile"
+  ]
+ },
+ "625": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#d8b93a",
+   "border": "#3f7a4a",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#2a4a8a",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "96TH ST"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "platform_wall",
+    "desc": "City Suite, marble mosaic panels by Manuel Vega",
+    "colors": []
+   }
+  ],
+  "features": [
+   "high_ceiling",
+   "lower_level"
+  ],
+  "note": "Yellow-and-green trim with small blue 96s and blue name tablets; column-less, high ceiling except near the north mezzanine, curved sloping ceiling at the south ends; marble mosaics on walls.",
+  "sources": [
+   "https://subwaynut.com/irt/96n6/index.php",
+   "https://www.nycsubway.org/wiki/IRT_East_Side_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "wall",
+   "ceiling",
+   "tablet.border",
+   "columns.color",
+   "columns.spacing",
+   "tablet.text"
+  ]
+ },
+ "626": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#d8b93a",
+   "border": "#7a5236",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#8a4a36",
+   "border": "#3f7a4a",
+   "fg": "#ffffff",
+   "text": "86TH STREET"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": null,
+   "color": "#1f7f7a",
+   "where": null,
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [
+   "lower_level"
+  ],
+  "note": "Local level above the express level: yellow-and-brown trim with circled 86s, reddish-brown name tablets with green outer border, teal columns.",
+  "sources": [
+   "https://subwaynut.com/irt/86n4/index.php",
+   "https://www.nycsubway.org/wiki/IRT_East_Side_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "wall",
+   "ceiling",
+   "columns.kind",
+   "columns.where",
+   "columns.spacing"
+  ]
+ },
+ "627": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#2a4a8a",
+   "border": "#c9a23a",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#2a4a8a",
+   "border": "#c9a23a",
+   "fg": "#ffffff",
+   "text": "77TH ST"
+  },
+  "caption": {
+   "text": "LENOX HILL HOSPITAL",
+   "style": "other"
+  },
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "platform_wall",
+    "desc": "Four Seasons Seasoned, stone and glass mosaics by Robert Kushner",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Gold-bordered blue name tablets and blue trim with 77s; 'Lenox Hill Hospital' in tile beneath each tablet; stone-and-glass mosaics.",
+  "sources": [
+   "https://subwaynut.com/irt/77n6/index.php",
+   "https://www.nycsubway.org/wiki/IRT_East_Side_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "wall",
+   "columns",
+   "ceiling",
+   "tablet.text"
+  ]
+ },
+ "628": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": null,
+   "border": null,
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": null,
+   "border": null,
+   "fg": null,
+   "text": "68TH ST"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [
+   "lower_level"
+  ],
+  "note": "Original mosaic tablets and trim with 68s (some gaps painted in); a car length of 1950s block tile with blue 68th St lettering on the downtown platform; red accent stripe in the renovated mezzanine.",
+  "sources": [
+   "https://subwaynut.com/irt/68n6/index.php",
+   "https://www.nycsubway.org/wiki/IRT_East_Side_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "wall",
+   "columns",
+   "ceiling",
+   "band.color",
+   "band.border",
+   "tablet.bg",
+   "tablet.border",
+   "tablet.fg",
+   "tablet.text"
+  ]
+ },
+ "629": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": null,
+   "border": null,
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": null,
+   "border": null,
+   "fg": null,
+   "text": "59TH STREET"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [
+   "lower_level"
+  ],
+  "note": "Upper local level (express far below): Dual Contracts 59th Street tablets with little 59s in the mosaic trim; original green wall tile was covered and then restored in 2002 per Wikipedia.",
+  "sources": [
+   "https://subwaynut.com/ct/59n6/index.php",
+   "https://en.wikipedia.org/wiki/59th_Street_station_(IRT_Lexington_Avenue_Line)",
+   "https://www.nycsubway.org/wiki/IRT_East_Side_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "wall",
+   "columns",
+   "ceiling",
+   "band.color",
+   "band.border",
+   "tablet.bg",
+   "tablet.border",
+   "tablet.fg",
+   "wall"
+  ]
+ },
+ "630": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "brick",
+   "color": "#a9855c",
+   "rough": false
+  },
+  "band": {
+   "color": null,
+   "border": null,
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": null,
+   "border": null,
+   "fg": null,
+   "text": "51ST ST"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [
+   "lower_level"
+  ],
+  "note": "Walls covered in beige-brown brick-style tile except where the original name tablets and mosaic trim show through.",
+  "sources": [
+   "https://subwaynut.com/ct/51n6/index.php",
+   "https://www.nycsubway.org/wiki/IRT_East_Side_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "columns",
+   "ceiling",
+   "band.color",
+   "band.border",
+   "tablet.bg",
+   "tablet.border",
+   "tablet.fg",
+   "tablet.text"
+  ]
+ },
+ "631": {
+  "section": "W d P D U P u W",
+  "express": [
+   "4",
+   "5"
+  ],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#8d8f8c",
+   "border": null,
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": {
+   "desc": "small mosaic steam locomotive",
+   "text": null,
+   "colors": []
+  },
+  "columns": {
+   "kind": "tiled",
+   "color": "#f0eee6",
+   "where": "center",
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Two busy island platforms with big white tiled columns marked 42; mostly grey mosaic trim on the local track walls with small steam-locomotive icons.",
+  "sources": [
+   "https://subwaynut.com/ct/gct_456/index.php",
+   "https://www.nycsubway.org/wiki/IRT_East_Side_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "wall",
+   "tablet",
+   "ceiling",
+   "band.border",
+   "columns.spacing",
+   "columns.where"
+  ]
+ },
+ "632": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#3f7a4a",
+   "border": null,
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": null,
+   "border": null,
+   "fg": null,
+   "text": "33RD St"
+  },
+  "caption": null,
+  "plaque": {
+   "desc": "terra-cotta eagle with a small 33",
+   "text": "33",
+   "colors": [
+    "#3f7a4a"
+   ]
+  },
+  "columns": {
+   "kind": "tiled",
+   "color": "#f0eee6",
+   "where": null,
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [
+   "high_ceiling"
+  ],
+  "note": "Original north section: high ceiling, mosaic 33RD St tablets and terra-cotta eagle reliefs with 33s; lower-ceilinged south extension has a green top border with white-on-blue 33s and white tiled columns with tan tops.",
+  "sources": [
+   "https://subwaynut.com/irt/33n6/index.php",
+   "https://www.nycsubway.org/wiki/IRT_East_Side_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "ceiling",
+   "band.border",
+   "tablet.bg",
+   "tablet.border",
+   "tablet.fg",
+   "columns.where",
+   "columns.spacing",
+   "wall"
+  ]
+ },
+ "633": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#2a4a8a",
+   "border": "#d9c7a0",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "ceramic",
+   "bg": null,
+   "border": null,
+   "fg": null,
+   "text": "TWENTY-EIGHTH STREET"
+  },
+  "caption": null,
+  "plaque": {
+   "desc": "terra-cotta 28 relief",
+   "text": "28",
+   "colors": []
+  },
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "platform_wall",
+    "desc": "Roaming Underfoot, glass mosaic flowers and foliage by Nancy Blum",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Terra-cotta 28 reliefs and large 28 / Twenty-Eighth Street tablets; extensions have blue trim with beige border and small blue 28s; glass mosaic flowers (Roaming Underfoot).",
+  "sources": [
+   "https://subwaynut.com/irt/28n6/index.php",
+   "https://www.nycsubway.org/wiki/IRT_East_Side_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "wall",
+   "columns",
+   "ceiling",
+   "tablet.bg",
+   "tablet.border",
+   "tablet.fg"
+  ]
+ },
+ "634": {
+  "section": "W P d D U u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#3f7a4a",
+   "border": "#6b4a32",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#6b4a32",
+   "border": null,
+   "fg": "#ffffff",
+   "text": "23RD"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "tiled",
+   "color": "#f0eee6",
+   "where": null,
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Brown 23rd tablets with IND-style exit arrows, green trim with brown border and white 23s on the south extension, brown brick walls at the north end, white tiled columns marked 23.",
+  "sources": [
+   "https://subwaynut.com/irt/23n6/index.php",
+   "https://www.nycsubway.org/wiki/IRT_East_Side_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "wall",
+   "ceiling",
+   "tablet.border",
+   "columns.where",
+   "columns.spacing",
+   "tablet.text"
+  ]
+ },
+ "635": {
+  "section": "W X d P D U P u X W",
+  "express": [
+   "4",
+   "5"
+  ],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [
+   "curved",
+   "gap_fillers",
+   "closed_platform"
+  ],
+  "note": "Sharply curved express station with two islands, moving gap fillers on the downtown platform and closed, tiled-off side platforms behind the local tracks.",
+  "sources": [
+   "https://subwaynut.com/ct/union_sqn4/index.php",
+   "https://www.nycsubway.org/wiki/IRT_East_Side_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "wall",
+   "band",
+   "tablet",
+   "columns",
+   "ceiling"
+  ]
+ },
+ "636": {
+  "section": "W P d D U u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#3f7a4a",
+   "border": null,
+   "rows": null,
+   "style": "relief"
+  },
+  "tablet": {
+   "style": "ceramic",
+   "bg": null,
+   "border": null,
+   "fg": null,
+   "text": "ASTOR PLACE"
+  },
+  "caption": null,
+  "plaque": {
+   "desc": "beaver gnawing a tree, with a small A beneath",
+   "text": null,
+   "colors": [
+    "#3f7a4a",
+    "#2a4a8a"
+   ]
+  },
+  "columns": {
+   "kind": "round",
+   "color": "#2f6b4f",
+   "where": null,
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "platform_wall",
+    "desc": "porcelain enamel panels by Milton Glaser",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Beaver plaques, green relief trim with white A's on blue; original round columns painted green below, red stripe, white above; tiled columns reading Astor on the extensions.",
+  "sources": [
+   "https://subwaynut.com/irt/astorn6/index.php",
+   "https://www.nycsubway.org/wiki/IRT_East_Side_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "ceiling",
+   "band.border",
+   "tablet.bg",
+   "tablet.border",
+   "tablet.fg",
+   "columns.where",
+   "columns.spacing",
+   "tablet.text",
+   "wall"
+  ]
+ },
+ "637": {
+  "section": "W P d D U u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": null,
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#2a5a9a",
+   "border": null,
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "ceramic",
+   "bg": "#1f3566",
+   "border": "#7fb0d8",
+   "fg": "#ffffff",
+   "text": "BLEECKER STREET"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": null,
+   "color": "#d9702a",
+   "where": null,
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Blue faience Bleecker Street tablets (replicas) with light blue trim, blue trim line of small cornucopia B's; white tiled extension; orange columns in pre-2012 photos.",
+  "sources": [
+   "https://subwaynut.com/irt/bleeckern6/index.php",
+   "https://www.nycsubway.org/wiki/IRT_East_Side_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "ceiling",
+   "band.border",
+   "columns.kind",
+   "columns.where",
+   "columns.spacing",
+   "columns.color",
+   "wall.tile"
+  ]
+ },
+ "638": {
+  "section": "W P d D U u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#2a4a8a",
+   "border": null,
+   "rows": null,
+   "style": "relief"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#2a4a8a",
+   "border": "#2a4a8a",
+   "fg": "#ffffff",
+   "text": "SPRING ST"
+  },
+  "caption": null,
+  "plaque": {
+   "desc": "terra-cotta cornucopia cartouche with S",
+   "text": "S",
+   "colors": [
+    "#2a4a8a"
+   ]
+  },
+  "columns": {
+   "kind": "round",
+   "color": "#2a4a8a",
+   "where": null,
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Blue mosaic Spring St tablets and terra-cotta S cartouches in a relief trim; round columns painted blue with gold and white stripes; turquoise 1950s tile on the uptown extension.",
+  "sources": [
+   "https://subwaynut.com/irt/springn6/index.php",
+   "https://www.nycsubway.org/wiki/IRT_East_Side_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "ceiling",
+   "band.border",
+   "columns.where",
+   "columns.spacing",
+   "wall"
+  ]
+ },
+ "639": {
+  "section": "W P d D U u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": null,
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#3f7a4a",
+   "border": null,
+   "rows": null,
+   "style": "relief"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#2f6b4a",
+   "border": "#8fbf8f",
+   "fg": "#ffffff",
+   "text": "Canal St"
+  },
+  "caption": null,
+  "plaque": {
+   "desc": "terra-cotta C with cornucopias",
+   "text": "C",
+   "colors": [
+    "#3f7a4a"
+   ]
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": null,
+   "where": null,
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Green Canal St tablets and terra-cotta relief trim with green C cartouches; north extension has dark-yellow trim with light green border and white C's on green; white wall tile.",
+  "sources": [
+   "https://subwaynut.com/ct/canal_6/index.php",
+   "https://www.nycsubway.org/wiki/IRT_East_Side_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "ceiling",
+   "band.border",
+   "columns.color",
+   "columns.where",
+   "columns.spacing",
+   "columns.kind",
+   "wall.tile"
+  ]
+ },
+ "640": {
+  "section": "W d P D U P u W",
+  "express": [
+   "4",
+   "5"
+  ],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": {
+   "style": null,
+   "bg": null,
+   "border": null,
+   "fg": null,
+   "text": "BROOKLYN BRIDGE"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [
+   "closed_platform"
+  ],
+  "note": "Two island platforms; closed side platforms walled off beyond the local tracks with small 'City Hall' text and large 'Brooklyn Bridge' tablets; modern tile loosely imitating IRT originals.",
+  "sources": [
+   "https://subwaynut.com/ct/brooklyn_bridgen4/index.php",
+   "https://www.nycsubway.org/wiki/IRT_East_Side_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "floor",
+   "wall",
+   "band",
+   "columns",
+   "ceiling",
+   "tablet.style",
+   "tablet.bg",
+   "tablet.border",
+   "tablet.fg"
+  ]
+ }
+}

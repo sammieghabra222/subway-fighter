@@ -1,0 +1,1801 @@
+{
+ "R28": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": null,
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#5a4030",
+   "border": null,
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": null,
+   "border": null,
+   "fg": null,
+   "text": "COURT ST"
+  },
+  "caption": null,
+  "plaque": {
+   "desc": "Borough Hall building set in the trim line",
+   "text": null,
+   "colors": []
+  },
+  "columns": {
+   "kind": "ibeam",
+   "color": "#e0b422",
+   "where": "edge",
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [
+   "curved",
+   "deep_tube"
+  ],
+  "note": "Deep single island with curved walls, yellow I-beams along both edges, and a dark, mostly brown trim line with a colourful border and little Borough Hall figures; detached dual-contracts name tablets.",
+  "sources": [
+   "https://subwaynut.com/ct/courtm/index.php"
+  ],
+  "unverified": [
+   "ceiling",
+   "floor",
+   "platform_width",
+   "tablet.bg",
+   "tablet.border",
+   "tablet.fg",
+   "tablet.text",
+   "wall.tile"
+  ]
+ },
+ "R29": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "narrow",
+  "wall": {
+   "tile": "none",
+   "color": "#1c1c1c",
+   "rough": false
+  },
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": null,
+   "color": "#2f7a4d",
+   "where": null,
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [
+   "deep_tube"
+  ],
+  "note": "Narrow deep-bore island with bare black, untiled track walls, green painted columns at irregular intervals and black hanging name signs reading Jay St-MetroTech.",
+  "sources": [
+   "https://subwaynut.com/bmt/lawrencem/index.php",
+   "https://en.wikipedia.org/wiki/Jay_Street%E2%80%93MetroTech_station"
+  ],
+  "unverified": [
+   "ceiling",
+   "columns.kind",
+   "columns.where",
+   "floor"
+  ]
+ },
+ "R30": {
+  "section": "W d P d | x x | u P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": null,
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#e8dcb0",
+   "border": "#4a3120",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#3a2a22",
+   "border": null,
+   "fg": "#efe3bd",
+   "text": "De Kalb Ave"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#efe3bd",
+   "where": "edge",
+   "spacing": null,
+   "lower_color": "#8a3b2c"
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "White-tiled walls with a faint cream trim line edged in dark brown, I-beams red-brown on the lower third and cream above, and two express bypass tracks in the middle. B/Q use the outer side of each island, R the inner.",
+  "sources": [
+   "https://subwaynut.com/bmt/dekalbb/index.php",
+   "https://en.wikipedia.org/wiki/DeKalb_Avenue_station_(BMT_lines)"
+  ],
+  "unverified": [
+   "ceiling",
+   "columns.where",
+   "floor",
+   "platform_width",
+   "section",
+   "wall.tile"
+  ]
+ },
+ "R31": {
+  "section": "W d P D | U P u W",
+  "express": [
+   "D",
+   "N"
+  ],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": null,
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#1e1a18",
+   "border": null,
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": null,
+  "caption": {
+   "text": "PACIFIC STREET",
+   "style": "other"
+  },
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f7a4d",
+   "where": "edge",
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "track_wall",
+    "dir": null,
+    "desc": "sea-foam green niches in the centre wall between express tracks, some bright yellow",
+    "colors": [
+     "#8fc9b0",
+     "#f0d030"
+    ]
+   }
+  ],
+  "features": [],
+  "note": "Two islands with dense green I-beams, white walls with a very dark geometric trim line still spelling PACIFIC STREET, and sea-foam green (some bright yellow) niches in the centre wall between the express tracks.",
+  "sources": [
+   "https://subwaynut.com/ct/pacificd/index.php",
+   "https://en.wikipedia.org/wiki/Atlantic_Avenue%E2%80%93Barclays_Center_station",
+   "https://www.nycsubway.org/wiki/BMT_4th_Avenue_Line"
+  ],
+  "unverified": [
+   "ceiling",
+   "columns.where",
+   "floor",
+   "platform_width",
+   "wall.tile"
+  ]
+ },
+ "R32": {
+  "section": "W P d | D c U | u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "glazed_block",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": null,
+  "tablet": {
+   "style": null,
+   "bg": "#8a8a86",
+   "border": null,
+   "fg": null,
+   "text": "UNION ST"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "platform_wall",
+    "dir": null,
+    "desc": "Emmett Wigglesworth 'CommUnion' panels in recesses above the station signs",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "White cinderblock-tile walls with grey-painted recesses holding the name signs and art panels above; no columns except cream I-beams at the north end; white curtain wall with openings hides the express tracks.",
+  "sources": [
+   "https://subwaynut.com/bmt/unionm/",
+   "https://en.wikipedia.org/wiki/Union_Street_station_(BMT_Fourth_Avenue_Line)",
+   "https://www.nycsubway.org/wiki/BMT_4th_Avenue_Line"
+  ],
+  "unverified": [
+   "ceiling",
+   "floor",
+   "platform_width",
+   "tablet.fg",
+   "tablet.style",
+   "tablet.text"
+  ]
+ },
+ "R33": {
+  "section": "W P d | D c U | u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "glazed_block",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": null,
+  "tablet": {
+   "style": null,
+   "bg": "#e6b422",
+   "border": null,
+   "fg": null,
+   "text": "9 ST"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "White cinderblock-tile walls with golden-yellow recesses behind the signs; white curtain walls with openings before the express tracks; beige columns only at the north end.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ninth_Street_station_(BMT_Fourth_Avenue_Line)",
+   "https://www.nycsubway.org/wiki/BMT_4th_Avenue_Line"
+  ],
+  "unverified": [
+   "ceiling",
+   "floor",
+   "platform_width",
+   "tablet.fg",
+   "tablet.style",
+   "tablet.text"
+  ]
+ },
+ "R34": {
+  "section": "W P d | D c U | u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "glazed_block",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": null,
+  "tablet": {
+   "style": null,
+   "bg": "#1c1c1c",
+   "border": null,
+   "fg": null,
+   "text": "PROSPECT AV"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "platform_wall",
+    "dir": null,
+    "desc": "Sam Gilliam glass mosaic and printed glass (2017)",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Off-white cinderblock walls with black recesses (blue before the 2017 renovation), no columns except cream I-beams at the north extension, and a nearly solid tiled wall before the express tracks.",
+  "sources": [
+   "https://subwaynut.com/bmt/prospectm/index.php",
+   "https://www.nycsubway.org/wiki/BMT_4th_Avenue_Line"
+  ],
+  "unverified": [
+   "art",
+   "ceiling",
+   "floor",
+   "platform_width",
+   "tablet.fg",
+   "tablet.style",
+   "tablet.text"
+  ]
+ },
+ "R35": {
+  "section": "W P d | D c U | u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "glazed_block",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": null,
+  "tablet": {
+   "style": null,
+   "bg": "#c0602a",
+   "border": null,
+   "fg": null,
+   "text": "25 ST"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Local side platforms like Prospect Av but with burnt-orange accent tile; white curtain walls before the express tracks.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/BMT_4th_Avenue_Line"
+  ],
+  "unverified": [
+   "ceiling",
+   "columns",
+   "floor",
+   "platform_width",
+   "section",
+   "tablet.fg",
+   "tablet.style",
+   "tablet.text",
+   "wall"
+  ]
+ },
+ "R36": {
+  "section": "W d P D | U P u W",
+  "express": [
+   "D",
+   "N"
+  ],
+  "structure": "underground",
+  "platform_width": "narrow",
+  "wall": {
+   "tile": null,
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#3f2d20",
+   "border": "#1f3d2c",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": null,
+  "caption": {
+   "text": "36TH STREET",
+   "style": "other"
+  },
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#e0b422",
+   "where": "edge",
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Two narrow islands, white tile, a very dark brown trim line with dark green hints spelling 36th Street, yellow I-beams, and a tiled wall between the express tracks toward the south end.",
+  "sources": [
+   "https://subwaynut.com/bmt/36d/index.php",
+   "https://www.nycsubway.org/wiki/BMT_4th_Avenue_Line"
+  ],
+  "unverified": [
+   "ceiling",
+   "columns.where",
+   "floor",
+   "wall.tile"
+  ]
+ },
+ "R39": {
+  "section": "W P d | D c U | u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "glazed_block",
+   "color": "#d9d8d3",
+   "rough": false
+  },
+  "band": null,
+  "tablet": {
+   "style": null,
+   "bg": "#8c8c8c",
+   "border": null,
+   "fg": null,
+   "text": "45 ST"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "round",
+   "color": "#2b4f9e",
+   "where": "edge",
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Light-grey block walls with darker grey recesses for the signs and round blue columns (I-beams at the south end).",
+  "sources": [
+   "https://subwaynut.com/bmt/45r/index.php",
+   "https://www.nycsubway.org/wiki/BMT_4th_Avenue_Line"
+  ],
+  "unverified": [
+   "ceiling",
+   "columns.where",
+   "floor",
+   "platform_width",
+   "section",
+   "tablet.fg",
+   "tablet.style",
+   "tablet.text"
+  ]
+ },
+ "R40": {
+  "section": "W P d | D c U | u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "glazed_block",
+   "color": "#d9d8d3",
+   "rough": false
+  },
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "round",
+   "color": "#2b4f9e",
+   "where": "edge",
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Same round blue/grey columns as 45 St; renovated in 2017, so the older golden-yellow accent may now be gone.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/BMT_4th_Avenue_Line"
+  ],
+  "unverified": [
+   "art",
+   "ceiling",
+   "columns.color",
+   "columns.where",
+   "floor",
+   "platform_width",
+   "section",
+   "tablet",
+   "tablet.fg",
+   "tablet.style",
+   "tablet.text",
+   "wall"
+  ]
+ },
+ "R41": {
+  "section": "W d P D c U P u W",
+  "express": [
+   "N"
+  ],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": null,
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": null,
+   "border": null,
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": null,
+   "border": null,
+   "fg": null,
+   "text": "59 STREET"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#e0b422",
+   "where": "edge",
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "White tile with faint mosaic trim lines spelling 59th Street, a faded mosaic name tablet, and two rows of yellow I-beams on each island.",
+  "sources": [
+   "https://subwaynut.com/bmt/59n/index.php",
+   "https://www.nycsubway.org/wiki/BMT_4th_Avenue_Line"
+  ],
+  "unverified": [
+   "band.color",
+   "ceiling",
+   "floor",
+   "platform_width",
+   "section",
+   "tablet.bg",
+   "tablet.fg",
+   "wall.tile"
+  ]
+ },
+ "R42": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "glazed_block",
+   "color": "#b9b9b4",
+   "rough": false
+  },
+  "band": null,
+  "tablet": {
+   "style": null,
+   "bg": "#1c1c1c",
+   "border": null,
+   "fg": null,
+   "text": "BAY RIDGE AV"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "round",
+   "color": "#1f2a5c",
+   "where": "edge",
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "platform_wall",
+    "dir": null,
+    "desc": "Katy Fischer 'Strata', hand-glazed ceramic and glass mosaic",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Grey cinderblock side platforms with black recesses (2017), round midnight-blue columns, and Katy Fischer's ceramic mosaic 'Strata'.",
+  "sources": [
+   "https://subwaynut.com/bmt/bay_ridger/index.php",
+   "https://www.nycsubway.org/wiki/BMT_4th_Avenue_Line"
+  ],
+  "unverified": [
+   "ceiling",
+   "columns.where",
+   "floor",
+   "platform_width",
+   "tablet.fg",
+   "tablet.style",
+   "tablet.text"
+  ]
+ },
+ "R43": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "glazed_block",
+   "color": "#b5b5b0",
+   "rough": false
+  },
+  "band": null,
+  "tablet": {
+   "style": null,
+   "bg": "#e8731f",
+   "border": null,
+   "fg": null,
+   "text": "77 STREET"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "round",
+   "color": "#e0b422",
+   "where": "edge",
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Grey block walls with bright orange recesses holding the name signs and round yellow columns (I-beams at the end).",
+  "sources": [
+   "https://subwaynut.com/bmt/77r/index.php",
+   "https://www.nycsubway.org/wiki/BMT_4th_Avenue_Line"
+  ],
+  "unverified": [
+   "ceiling",
+   "columns.where",
+   "floor",
+   "platform_width",
+   "tablet.fg",
+   "tablet.style"
+  ]
+ },
+ "R44": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": null,
+   "color": null,
+   "rough": false
+  },
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": null,
+   "color": "#1f2f5e",
+   "where": "edge",
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "track_wall",
+    "dir": null,
+    "desc": "replica tile panels with small '86' numerals",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Island with two rows of dark-blue columns; track walls carry 2011 replica tile panels with small '86's on otherwise plain walls.",
+  "sources": [
+   "https://subwaynut.com/bmt/86r/index.php",
+   "https://www.nycsubway.org/wiki/BMT_4th_Avenue_Line"
+  ],
+  "unverified": [
+   "ceiling",
+   "columns.kind",
+   "floor",
+   "platform_width",
+   "wall.color",
+   "wall.tile"
+  ]
+ },
+ "R45": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "narrow",
+  "wall": {
+   "tile": null,
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": null,
+   "border": null,
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": null,
+   "border": null,
+   "fg": null,
+   "text": "95TH STREET"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": null,
+   "color": "#e0b422",
+   "where": "center",
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Narrow island with original tile, a wide mosaic trim line spelling 95TH STREET like a name tablet, and many yellow columns; part of the wall is bare black.",
+  "sources": [
+   "https://subwaynut.com/bmt/95r/index.php"
+  ],
+  "unverified": [
+   "band.border",
+   "band.color",
+   "ceiling",
+   "columns.kind",
+   "columns.where",
+   "floor",
+   "tablet.bg",
+   "tablet.fg",
+   "wall.tile"
+  ]
+ },
+ "S01": {
+  "section": "W P b W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "full",
+   "color": "#2f6b4a",
+   "posts": "#2f6b4a",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "iron_fence",
+   "color": "#1c1c1c",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "platform_wall",
+    "dir": null,
+    "desc": "Eric Pryor faceted glass 'Life and Continued Growth'",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Single high platform on a single track, fully roofed by a green canopy, with a low black fence backed by a tall chain-link fence; faceted stained glass on the station building.",
+  "sources": [
+   "https://subwaynut.com/ct/franklinc/index.php"
+  ],
+  "unverified": [
+   "columns",
+   "platform_width",
+   "section",
+   "surroundings"
+  ]
+ },
+ "S03": {
+  "section": "W P b W",
+  "express": [],
+  "structure": "embankment",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": {
+   "kind": "iron_fence",
+   "color": null,
+   "height": null
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": null,
+    "desc": "Isha Shabaka 'Units of the Free' wrought-iron railings",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "One short side platform built over the old southbound track on a low embankment, with wrought-iron artwork railings and a station house at the south end.",
+  "sources": [
+   "https://subwaynut.com/bmt/parks/",
+   "https://en.wikipedia.org/wiki/Park_Place_station_(BMT_Franklin_Avenue_Line)"
+  ],
+  "unverified": [
+   "canopy",
+   "platform_width",
+   "windscreen.color",
+   "windscreen.height"
+  ]
+ },
+ "S04": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "opencut",
+  "platform_width": null,
+  "wall": {
+   "tile": null,
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#a9cf9a",
+   "border": "#2d6a9f",
+   "rows": null,
+   "style": "mosaic"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#a9cf9a",
+   "border": "#2e6b45",
+   "fg": "#ffffff",
+   "text": "BOTANIC GARDEN"
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": null,
+   "color": "#a5332b",
+   "where": null,
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": [
+   "cut_walls",
+   "city"
+  ],
+  "art": [],
+  "features": [],
+  "note": "White tiled walls with a light-green trim line of yellow diamonds (green, red and blue borders), light-green name tablets with white text, a few red columns, and an old brick-arch tunnel just north.",
+  "sources": [
+   "https://subwaynut.com/ct/botanic_gardens/index.php"
+  ],
+  "unverified": [
+   "canopy",
+   "columns.kind",
+   "columns.where",
+   "platform_width",
+   "wall.tile"
+  ]
+ },
+ "S09": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "atgrade",
+  "platform_width": "narrow",
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "full",
+   "color": "#d9482b",
+   "posts": "#d9482b",
+   "style": null
+  },
+  "windscreen": null,
+  "surroundings": [
+   "water",
+   "yard"
+  ],
+  "art": [],
+  "features": [
+   "water_view"
+  ],
+  "note": "Narrow island at the end of the line with a red-orange steel canopy almost its full length, yard tracks alongside, a small brick former station house and the Arthur Kill water beyond the bumpers.",
+  "sources": [
+   "https://subwaynut.com/sir/tottenville/index.php",
+   "https://nycsubway.org/wiki/SIRT_Staten_Island_Rapid_Transit"
+  ],
+  "unverified": [
+   "section",
+   "windscreen"
+  ]
+ },
+ "S11": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "atgrade",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": null,
+   "posts": "#efe6c8",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "glass_block",
+   "color": null,
+   "height": "full"
+  },
+  "surroundings": [
+   "city",
+   "industrial"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Newest station (2017): slightly offset side platforms with small glass and glass-block shelters, a glass-enclosed footbridge with cream steel, and the Arthur Kill Road overpass.",
+  "sources": [
+   "https://subwaynut.com/sir/arthur_kill/index.php",
+   "https://nycsubway.org/wiki/SIRT_Staten_Island_Rapid_Transit"
+  ],
+  "unverified": [
+   "canopy.color",
+   "platform_width",
+   "windscreen.color"
+  ]
+ },
+ "S13": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "atgrade",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "end",
+   "color": null,
+   "posts": "#e0662a",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "glass_block",
+   "color": null,
+   "height": "full"
+  },
+  "surroundings": [
+   "marsh"
+  ],
+  "art": [],
+  "features": [
+   "under_street"
+  ],
+  "note": "Very short side platforms starting under the Richmond Valley Rd bridge, small canopies with orange beams and glass-block windscreens, silver railings, marsh around.",
+  "sources": [
+   "https://subwaynut.com/sir/richmond_valley/index.php",
+   "https://nycsubway.org/wiki/SIRT_Staten_Island_Rapid_Transit"
+  ],
+  "unverified": [
+   "canopy.color",
+   "platform_width",
+   "windscreen.color"
+  ]
+ },
+ "S14": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "end",
+   "color": "#d9482b",
+   "posts": "#d9482b",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "glass_block",
+   "color": null,
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Simple side platforms with only a small orange-red shelter-sized canopy on glass block near the south end.",
+  "sources": [
+   "https://subwaynut.com/sir/pleasant_plains/index.php",
+   "https://nycsubway.org/wiki/SIRT_Staten_Island_Rapid_Transit"
+  ],
+  "unverified": [
+   "platform_width",
+   "surroundings",
+   "windscreen.color"
+  ]
+ },
+ "S15": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "opencut",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": "#9cc6e0",
+   "posts": "#9cc6e0",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "glass_block",
+   "color": null,
+   "height": "full"
+  },
+  "surroundings": [
+   "cut_walls"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Side platforms in a cut below the Seguine Av overpass, light-blue metal canopies, a green shelter on the St George side and glass-block shelter screens.",
+  "sources": [
+   "https://subwaynut.com/sir/princes_bay/index.php",
+   "https://nycsubway.org/wiki/SIRT_Staten_Island_Rapid_Transit"
+  ],
+  "unverified": [
+   "platform_width",
+   "windscreen.color"
+  ]
+ },
+ "S16": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "opencut",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "end",
+   "color": "#c8a878",
+   "posts": null,
+   "style": null
+  },
+  "windscreen": null,
+  "surroundings": [
+   "trees",
+   "cut_walls"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Mostly open side platforms among trees, short tan canopies at the stairs, brick portals and a small station house on Huguenot Av above.",
+  "sources": [
+   "https://subwaynut.com/sir/huguenot/index.php",
+   "https://nycsubway.org/wiki/SIRT_Staten_Island_Rapid_Transit"
+  ],
+  "unverified": [
+   "platform_width",
+   "windscreen"
+  ]
+ },
+ "S17": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "opencut",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": null,
+   "posts": "#e8823c",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "glass_block",
+   "color": null,
+   "height": "full"
+  },
+  "surroundings": [
+   "cut_walls",
+   "trees"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Vegetated open cut with short canopies on orange supports and glass-block windscreens, a brick station house on Annadale Rd and a footbridge.",
+  "sources": [
+   "https://subwaynut.com/sir/annadale/index.php",
+   "https://nycsubway.org/wiki/SIRT_Staten_Island_Rapid_Transit"
+  ],
+  "unverified": [
+   "canopy.color",
+   "platform_width",
+   "windscreen.color"
+  ]
+ },
+ "S18": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "embankment",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": "#e0662a",
+   "posts": "#c8a878",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "glass_block",
+   "color": null,
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Embankment side platforms with two short orange canopies each on tan beams over glass-block windscreens.",
+  "sources": [
+   "https://subwaynut.com/sir/eltingville/index.php",
+   "https://nycsubway.org/wiki/SIRT_Staten_Island_Rapid_Transit"
+  ],
+  "unverified": [
+   "platform_width",
+   "windscreen.color"
+  ]
+ },
+ "S19": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "opencut",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "end",
+   "color": "#2fa8a0",
+   "posts": "#2fa8a0",
+   "style": null
+  },
+  "windscreen": null,
+  "surroundings": [
+   "cut_walls",
+   "trees",
+   "rowhouses"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Tree-lined open cut with turquoise canopies, a matching pedestrian bridge with blue railings and a covered ramp.",
+  "sources": [
+   "https://subwaynut.com/sir/great_kills/index.php",
+   "https://nycsubway.org/wiki/SIRT_Staten_Island_Rapid_Transit"
+  ],
+  "unverified": [
+   "platform_width",
+   "windscreen"
+  ]
+ },
+ "S20": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "embankment",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": "#e39aa6",
+   "posts": "#e39aa6",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "glass_block",
+   "color": "#e39aa6",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Single island on an earth embankment with small pink glass-block shelters at both entrances and mid-platform.",
+  "sources": [
+   "https://subwaynut.com/sir/bay_terrace/index.php",
+   "https://nycsubway.org/wiki/SIRT_Staten_Island_Rapid_Transit"
+  ],
+  "unverified": [
+   "platform_width"
+  ]
+ },
+ "S21": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "opencut",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "end",
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": null,
+  "surroundings": [
+   "cut_walls",
+   "trees"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Open cut lined with trees that feels rural; concrete wall one side, grassy slope the other, small 1980s-style canopies and a brick station house at the north end.",
+  "sources": [
+   "https://subwaynut.com/sir/oakwood_heights/index.php",
+   "https://nycsubway.org/wiki/SIRT_Staten_Island_Rapid_Transit"
+  ],
+  "unverified": [
+   "canopy.color",
+   "platform_width",
+   "windscreen"
+  ]
+ },
+ "S22": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "opencut",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "end",
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": null,
+  "surroundings": [
+   "cut_walls",
+   "city"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Open cut with a concrete wall on the St George side and grassy slope on the Tottenville side, small south-end canopies, Rose Av bridge and a brick station house; elevators added 2023.",
+  "sources": [
+   "https://subwaynut.com/sir/new_drop/index.php",
+   "https://nycsubway.org/wiki/SIRT_Staten_Island_Rapid_Transit"
+  ],
+  "unverified": [
+   "canopy.color",
+   "platform_width",
+   "windscreen"
+  ]
+ },
+ "S23": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "opencut",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": "#a8d5a2",
+   "posts": "#a8d5a2",
+   "style": null
+  },
+  "windscreen": null,
+  "surroundings": [
+   "cut_walls",
+   "trees",
+   "city"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Open cut with concrete and grassy sides, light-green half-car canopies and a covered footbridge on light-green supports, small brick station house above.",
+  "sources": [
+   "https://subwaynut.com/sir/grant_city/index.php",
+   "https://nycsubway.org/wiki/SIRT_Staten_Island_Rapid_Transit"
+  ],
+  "unverified": [
+   "platform_width",
+   "windscreen"
+  ]
+ },
+ "S24": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "embankment",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "end",
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": {
+   "kind": "glass_block",
+   "color": "#e39aa6",
+   "height": null
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Side platforms in the middle of Railroad Av, pink fencing their full length and tiny canopies with glass-block windscreens.",
+  "sources": [
+   "https://subwaynut.com/sir/jefferson_av/index.php",
+   "https://nycsubway.org/wiki/SIRT_Staten_Island_Rapid_Transit"
+  ],
+  "unverified": [
+   "canopy.color",
+   "platform_width",
+   "windscreen.height"
+  ]
+ },
+ "S25": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "embankment",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": null,
+   "posts": "#e39aa6",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "glass_block",
+   "color": null,
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Grassy embankment side platforms, canopies on pink supports with decorative circles over glass block, long covered ramps and a small brick station house on the St George side.",
+  "sources": [
+   "https://subwaynut.com/sir/dongan_hills/index.php",
+   "https://nycsubway.org/wiki/SIRT_Staten_Island_Rapid_Transit"
+  ],
+  "unverified": [
+   "canopy.color",
+   "platform_width",
+   "windscreen.color"
+  ]
+ },
+ "S26": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": null,
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": {
+   "kind": "glass_block",
+   "color": "#e0662a",
+   "height": null
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Spare side platforms with orange railings and orange and glass-block windscreens; partial canopy on one side, a tiny shelter on the other.",
+  "sources": [
+   "https://subwaynut.com/sir/old_town/index.php",
+   "https://nycsubway.org/wiki/SIRT_Staten_Island_Rapid_Transit"
+  ],
+  "unverified": [
+   "canopy.color",
+   "platform_width",
+   "structure",
+   "surroundings",
+   "windscreen.height"
+  ]
+ },
+ "S27": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "opencut",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": "#2f7a4d",
+   "posts": "#2f7a4d",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "glass_block",
+   "color": null,
+   "height": "full"
+  },
+  "surroundings": [
+   "cut_walls",
+   "city"
+  ],
+  "art": [],
+  "features": [
+   "under_street"
+  ],
+  "note": "Island in an open cut crossed by street bridges, a couple of green and glass-block canopy sections; station house rebuilt 2012-15.",
+  "sources": [
+   "https://subwaynut.com/sir/grasmere/index.php",
+   "https://nycsubway.org/wiki/SIRT_Staten_Island_Rapid_Transit"
+  ],
+  "unverified": [
+   "platform_width",
+   "windscreen.color"
+  ]
+ },
+ "S28": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "embankment",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": "#e39aa6",
+   "posts": null,
+   "style": null
+  },
+  "windscreen": {
+   "kind": "glass_block",
+   "color": "#e39aa6",
+   "height": "full"
+  },
+  "surroundings": [
+   "water",
+   "yard",
+   "city"
+  ],
+  "art": [],
+  "features": [
+   "curved",
+   "water_view",
+   "skyline_view"
+  ],
+  "note": "Curved side platforms on a concrete embankment with pink/cream glass-block shelters, orange fencing and views of the harbour, Verrazzano bridge, skyline and the Clifton shops.",
+  "sources": [
+   "https://subwaynut.com/sir/clifton/index.php"
+  ],
+  "unverified": [
+   "platform_width"
+  ]
+ },
+ "S29": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "viaduct",
+  "platform_width": "narrow",
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "full",
+   "color": null,
+   "posts": "#e0662a",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "corrugated",
+   "color": "#e0662a",
+   "height": null
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Narrow island on a 1936 concrete viaduct, fully covered by a canopy on orange steel posts with orange corrugated windscreens.",
+  "sources": [
+   "https://subwaynut.com/sir/stapleton/index.php",
+   "https://nycsubway.org/wiki/SIRT_Staten_Island_Rapid_Transit"
+  ],
+  "unverified": [
+   "canopy.color",
+   "windscreen.height"
+  ]
+ },
+ "S30": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "atgrade",
+  "platform_width": "narrow",
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "end",
+   "color": null,
+   "posts": "#e0662a",
+   "style": null
+  },
+  "windscreen": {
+   "kind": "glass_block",
+   "color": null,
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [],
+  "features": [
+   "curved"
+  ],
+  "note": "Narrow curved surface-level island with lampposts down the middle, small orange-framed glass-block shelters near each end and a cream-and-blue fare house by the footbridge.",
+  "sources": [
+   "https://subwaynut.com/sir/tompkinsville/index.php",
+   "https://nycsubway.org/wiki/SIRT_Staten_Island_Rapid_Transit"
+  ],
+  "unverified": [
+   "canopy.color",
+   "windscreen.color"
+  ]
+ },
+ "S31": {
+  "section": "W b P b b P b W",
+  "express": [],
+  "structure": "atgrade",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": null,
+   "color": "#8a8d90",
+   "where": null,
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "full",
+   "color": "#9a9ea3",
+   "posts": "#8a8d90",
+   "style": null
+  },
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [
+   "trainshed",
+   "glass_doors"
+  ],
+  "note": "Terminal fan of island platforms roofed by the ferry terminal and bus ramps, with grey canopies and grey painted columns, brick ramp walls and silver doors to the blue-and-grey-tiled concourse.",
+  "sources": [
+   "https://subwaynut.com/sir/st_george/index.php",
+   "https://nycsubway.org/wiki/SIRT_Staten_Island_Rapid_Transit"
+  ],
+  "unverified": [
+   "columns.kind",
+   "columns.where",
+   "platform_width",
+   "section",
+   "surroundings",
+   "windscreen"
+  ]
+ }
+}

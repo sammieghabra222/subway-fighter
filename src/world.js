@@ -1,12 +1,12 @@
 import * as THREE from 'three';
 import { Kit } from './car.js';
-import { canvas, concrete, tiles, speckle, bullet, fit, rnd, ad, FONT } from './textures.js';
+import { canvas, concrete, speckle, rnd } from './textures.js';
+import { PLAT, buildStation } from './stations.js';
 
 const S = (p) => new THREE.MeshStandardMaterial(p),
   SEG = 12,
   NSEG = 26;
-const hash = (s) => [...s].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
-export const PLAT = 150; // platform length in metres
+export { PLAT };
 
 // Everything outside the car. The car stays put; the world slides past along -z.
 export class World {
@@ -45,12 +45,39 @@ export class World {
     tun.box(M.lamp, -X + 0.06, 2.75, 0, 0.1, 0.12, 0.5);
     tun.box(M.blue, X + 3.95, 1.7, 3, 0.08, 0.14, 0.14);
     tun.box(M.wall, -X + 0.15, -0.3, 0, 0.5, 0.5, SEG);
-    const bed = new Kit();
-    bed.tbox(M.bed, 1.7, -1.35, 0, 2 * X + 6, 0.3, SEG, 3);
-    for (const x of [-0.72, 0.72, 3.4, 4.8]) bed.box(M.rail, x, -1.1, 0, 0.07, 0.14, SEG);
-    for (let i = 0; i < 16; i++) {
-      bed.box(M.wood, 0, -1.2, -SEG / 2 + i * 0.75, 2.5, 0.12, 0.24);
-      bed.box(M.wood, 4.1, -1.2, -SEG / 2 + i * 0.75, 2.5, 0.12, 0.24);
+    // our track, and the one beside it, which stations replace with their own layout
+    const bed = new Kit(),
+      bed2 = new Kit();
+    bed.tbox(M.bed, 0, -1.35, 0, 3.4, 0.3, SEG, 3);
+    this.trackTo(bed, 0, SEG);
+    bed2.tbox(M.bed, (X + 4.7 + 1.7) / 2, -1.35, 0, X + 3, 0.3, SEG, 3);
+    bed2.tbox(M.bed, -(X + 1.3 + 1.7) / 2, -1.35, 0, X - 0.4, 0.3, SEG, 3);
+    this.trackTo(bed2, 4.1, SEG);
+    // open cut: concrete walls up to the street, railings and trees above
+    const cut = new Kit(),
+      gnd = new Kit(),
+      leaf = (M.leaf = S({ color: '#4d5a36', roughness: 1 })),
+      grass = (M.grass = S({ map: speckle('#5c6442', ['#454b2e', '#75794f', '#6a5f45'], 9000), roughness: 1 })),
+      road = (M.road = S({ map: speckle('#4a4a4b', ['#3a3a3b', '#5b5b5c', '#525253'], 6000), roughness: 1 })),
+      wallC = (M.cut = S({ map: concrete('#a39e92'), roughness: 0.95 })),
+      tree = (k, x, y, z, s) => {
+        k.add(new THREE.CylinderGeometry(0.1 * s, 0.16 * s, 3 * s, 6), M.wood, [x, y + 1.5 * s, z]);
+        for (let i = 0; i < 4; i++) k.add(new THREE.IcosahedronGeometry(rnd(1.5, 0.9) * s, 1), leaf, [x + rnd(1, -1) * s, y + rnd(4.4, 2.9) * s, z + rnd(1, -1) * s]);
+      };
+    for (const [x, s] of [
+      [-X - 1.2, -1],
+      [X + 4.8, 1],
+    ]) {
+      cut.tbox(wallC, x + s * 0.2, 1.2, 0, 0.4, 5.4, SEG, 4);
+      cut.tbox(grass, x + s * 5.4, 3.8, 0, 10, 0.2, SEG, 4);
+      cut.box(M.beam, x + s * 0.3, 4.9, 0, 0.05, 0.05, SEG);
+      for (let i = 0; i < 12; i++) cut.box(M.beam, x + s * 0.3, 4.4, -SEG / 2 + i, 0.04, 1.1, 0.04);
+      tree(cut, x + s * 3, 3.9, rnd(4, -4), rnd(1.2, 0.8));
+      // embankment or ground level: ballast, a fence, grass falling away
+      gnd.tbox(grass, x + s * 9, -1.75, 0, 18.4, 0.6, SEG, 4);
+      for (let i = 0; i < 5; i++) gnd.box(M.beam, x + s * 0.8, -0.7, -SEG / 2 + i * 2.4, 0.06, 1.6, 0.06);
+      gnd.box(M.beam, x + s * 0.8, 0.1, 0, 0.05, 0.05, SEG);
+      tree(gnd, x + s * rnd(7, 3), -1.5, rnd(4, -4), rnd(1.4, 0.9));
     }
     // elevated piece: open deck, girders and railing
     const el = new Kit();
@@ -114,14 +141,23 @@ export class World {
       sl.box(M.beam, x - Math.sign(x) * 0.6, -0.75, z, 1.2, 0.07, 0.07);
       sl.box(this.M.street, x - Math.sign(x) * 1.15, -0.82, z, 0.55, 0.08, 0.2);
     }
+    const st = new Kit(); // the street far below the elevated tracks
+    st.tbox(M.road, 1.7, -9.6, 0, 60, 0.2, SEG, 5);
+    st.box(M.cut, -X - 5.6, -9.45, 0, 2.6, 0.16, SEG);
+    st.box(M.cut, X + 8.4, -9.45, 0, 2.6, 0.16, SEG);
     this.segs = Array.from({ length: NSEG }, (_, i) => {
       const g = new THREE.Group(),
         t = tun.build(false),
         b = bed.build(false),
+        b2 = bed2.build(false),
         e = el.build(false),
-        city = new THREE.Group();
-      city.add(sl.build(false));
-      g.add(t, b, e, city);
+        c = cut.build(false),
+        n = gnd.build(false),
+        lamps = sl.build(false),
+        road = st.build(false),
+        city = new THREE.Group(),
+        bl = [];
+      g.add(t, b, b2, e, c, n, lamps, road, city);
       this.root.add(g);
       for (const s of [-1, 1]) {
         const h = rnd(13, 5),
@@ -136,8 +172,9 @@ export class World {
           ]);
         m.position.set(s * (X + rnd(9, 6) + d / 2 + (s > 0 ? 4 : 0)), h / 2 - 9, 0);
         city.add(m);
+        bl.push({ m, s, x: m.position.x, y: m.position.y });
       }
-      return { g, t, e, city, k: null };
+      return { g, t, b2, e, c, n, lamps, road, city, bl, k: null };
     });
     // far skyline and river for the bridges
     this.sky = new THREE.Mesh(
@@ -211,6 +248,10 @@ export class World {
       ['green', 0.22],
       ['far', 0.03],
       ['water', 0.08],
+      ['leaf', 0.1],
+      ['grass', 0.1],
+      ['road', 0.12],
+      ['cut', 0.2],
     ]) {
       const c = (this.day0[k] ||= M[k].color.clone());
       M[k].color.copy(c).multiplyScalar(lo + (1 - lo) * day);
@@ -229,154 +270,73 @@ export class World {
   setStation(info) {
     if (this.station) {
       this.root.remove(this.station.g);
+      const mine = new Set([...Object.values(this.M), ...(this.ads || [])]);
       this.station.g.traverse((o) => {
-        if (o.geometry) o.geometry.dispose();
+        if (!o.geometry) return;
+        o.geometry.dispose();
+        if (o.isInstancedMesh || mine.has(o.material)) return; // people and shared surfaces outlive the station
+        o.material.map?.dispose();
+        o.material.dispose();
       });
     }
-    this.station = info ? { ...info, g: this.buildStation(info) } : null;
+    this.station = info ? { ...info, g: buildStation(this, info) } : null;
     this.el = 9; // light the new platform for the time of day
     if (info) this.root.add(this.station.g);
   }
 
   update(s) {
-    const k0 = Math.round(s / SEG) - (NSEG >> 1);
+    const k0 = Math.round(s / SEG) - (NSEG >> 1),
+      st = this.station;
     let out = 0;
     for (let i = 0; i < NSEG; i++) {
       const k = k0 + i,
         seg = this.segs[((k % NSEG) + NSEG) % NSEG],
         c = k * SEG;
       seg.g.position.z = c - s;
-      if (seg.k !== k) {
-        seg.k = k;
-        const t = this.type(c);
-        seg.out = t;
-        seg.t.visible = t === 'tunnel';
-        seg.e.visible = t !== 'tunnel';
-        seg.city.visible = t === 'open';
-      }
-      const st = this.station;
-      const near = st && Math.abs(c - st.pos) < PLAT / 2 + 1;
-      seg.t.visible = seg.out === 'tunnel' && !near;
-      if (near && seg.out !== 'tunnel') seg.e.visible = false;
+      const near = !!st && Math.abs(c - st.pos) < PLAT / 2 + 6;
+      if (seg.k !== k || seg.near !== near || seg.st !== st) this.dress(seg, k, c, near ? st : null, near);
       if (Math.abs(c - s) < 40 && seg.out !== 'tunnel') out++;
     }
-    const near = this.type(s);
+    const near = this.type(s),
+      view = st && Math.abs(st.pos - s) < 120 && /water|skyline|beach/.test(st.lay.view);
     this.out = out / 7;
     this.sky.visible = out > 0;
-    this.far.visible = near === 'bridge' || (near !== 'tunnel' && this.far.visible && out > 5);
+    this.far.visible = near === 'bridge' || near === 'water' || (view && out > 0) || (near !== 'tunnel' && this.far.visible && out > 5);
     if (this.station) this.station.g.position.z = this.station.pos - s;
   }
+  // what stands around the track in one 12 m piece
+  dress(seg, k, c, st, near) {
+    seg.k = k;
+    seg.near = near;
+    seg.st = this.station;
+    const t = (seg.out = this.type(c)),
+      up = t === 'open' || t === 'bridge',
+      v = st?.lay.view || '',
+      bare = /water|marsh|beach|park|cemetery|yard|trees/.test(v) && !/city|rowhouses|highrise/.test(v);
+    seg.t.visible = t === 'tunnel' && !near;
+    seg.b2.visible = !near;
+    seg.e.visible = up && !near;
+    seg.c.visible = t === 'cut' && !near;
+    seg.n.visible = (t === 'grade' || t === 'water') && !near;
+    seg.lamps.visible = t === 'open' && !near;
+    seg.road.visible = t === 'open';
+    seg.city.visible = t !== 'tunnel' && t !== 'bridge' && t !== 'water' && !(near && bare);
+    if (!seg.city.visible) return;
+    // buildings step back to make room for wide stations, and sit at street level
+    const lift = t === 'cut' ? 12.4 : t === 'grade' ? 7.4 : 0,
+      tall = /highrise/.test(v) ? 2.1 : /rowhouses/.test(v) || t === 'grade' ? 0.62 : 1;
+    for (const b of seg.bl) {
+      const ext = near ? st.lay.ext[b.s < 0 ? 0 : 1] - (this.X + (b.s > 0 ? 5 : 1)) : 0;
+      b.m.position.x = b.x + b.s * (Math.max(0, ext) + (t === 'open' ? 0 : 6));
+      b.m.scale.y = tall;
+      b.m.position.y = -9 + (b.y + 9) * tall + lift;
+    }
+  }
 
-  buildStation({ id, name, routes, side, open, era }) {
-    const g = new THREE.Group(),
-      k = new Kit(),
-      H = this.H,
-      h = hash(id + name),
-      pw = open ? 4.2 : 5.6,
-      e = H + 0.14,
-      s = side;
-    const tint = open ? null : ['#1f5d86', '#8b2f2a', '#2f6b4a', '#a06a1e', '#5a3a74', '#24505a'][h % 6];
-    const M = {
-      plat: S({ map: speckle(open ? '#8d8a83' : '#6d6a66', ['#3d3a37', '#a7a39b', '#514d49'], 7000), roughness: 0.8 }),
-      edge: S({ color: '#efc21b', roughness: 0.75 }),
-      tile: S({ map: tiles([1, 1]), roughness: 0.22 }),
-      band: S({ color: tint || '#444', roughness: 0.3 }),
-      col: S({ color: open ? '#2f5b46' : ['#3a5f7d', '#5d6b57', '#7a2f2b', '#d8d4c6'][h % 4], roughness: 0.45, metalness: 0.2 }),
-      ceil: S({ map: concrete('#8f8a80'), roughness: 0.9 }),
-      lamp: new THREE.MeshBasicMaterial({ color: new THREE.Color(1, 1, 0.95).multiplyScalar(open ? 1 : 2.4) }),
-      wood: S({ color: '#8a6238', roughness: 0.6 }),
-      dark: S({ color: '#191b1e', roughness: 0.5 }),
-      can: S({ color: '#5b6167', metalness: 0.6, roughness: 0.45 }),
-    };
-    k.tbox(M.plat, s * (e + pw / 2), -0.14, 0, pw, 0.2, PLAT, 2);
-    k.box(M.dark, s * (e + 0.12), -0.75, 0, 0.2, 1.05, PLAT);
-    k.box(M.edge, s * (e + 0.31), -0.034, 0, 0.6, 0.014, PLAT);
-    const wx = s * (e + pw);
-    if (open) {
-      // canopy on posts, windscreen panels behind
-      k.tbox(M.ceil, s * (e + pw / 2 + 0.1), 3.15, 0, pw + 0.4, 0.1, PLAT * 0.62, 3);
-      for (let z = -PLAT / 2 + 1; z < PLAT / 2; z += 2.5) {
-        k.box(M.col, wx, 0.75, z, 0.08, 1.7, 2.44);
-        k.box(M.dark, wx, 2.0, z, 0.03, 0.06, 2.5);
-        k.box(M.col, wx, 1.6, z + 1.25, 0.1, 3.2, 0.1);
-      }
-    } else {
-      k.tbox(M.tile, wx, 1.5, 0, 0.2, 3.5, PLAT, 1.2);
-      k.box(M.band, wx - s * 0.11, 2.33, 0, 0.03, 0.34, PLAT);
-      k.box(M.band, wx - s * 0.11, 0.0, 0, 0.03, 0.16, PLAT);
-      k.tbox(M.ceil, s * (e + pw / 2 - 1.2), 3.3, 0, pw + 5, 0.15, PLAT, 3); // over the platform and the track
-      k.tbox(this.M.wall, -s * (this.X + 0.2), 1.6, 0, 0.4, 7, PLAT, 4);
-    }
-    // the far side of the track gets a plain wall or rail
-    if (open) {
-      k.box(M.col, -s * (this.X + 0.7), -0.3, 0, 0.06, 1.2, PLAT);
-    }
-    for (let z = -PLAT / 2 + 3; z < PLAT / 2; z += 4.6) {
-      if (open && Math.abs(z) > PLAT * 0.31) continue;
-      k.box(M.col, s * (e + 1.75), 1.55, z, 0.24, 3.3, 0.1);
-      for (const t of [-1, 1]) k.box(M.col, s * (e + 1.75) + t * 0.11, 1.55, z, 0.035, 3.3, 0.26);
-    }
-    for (let z = -PLAT / 2 + 2; z < PLAT / 2; z += 3.4)
-      if (!open || Math.abs(z) < PLAT * 0.3) k.box(M.lamp, s * (e + 0.95), open ? 3.07 : 3.19, z, 0.16, 0.05, 2.3);
-    for (let z = -PLAT / 2 + 8; z < PLAT / 2; z += 19) {
-      const bx = wx - s * 0.55;
-      k.box(M.wood, bx, 0.42, z, 0.5, 0.06, 2.2);
-      k.box(M.wood, bx + s * 0.23, 0.72, z, 0.05, 0.3, 2.2);
-      for (const t of [-1, 0, 1]) k.box(M.wood, bx, 0.17, z + t, 0.46, 0.46, 0.06);
-      k.add(new THREE.CylinderGeometry(0.27, 0.24, 0.85, 14), M.can, [bx, 0.39, z + 2.4]);
-    }
-    // name signs: black enamel with a white rule, plus the mosaic name tablet underground
-    const sign = S({
-      map: canvas(1024, 256, (c, w, hh) => {
-        c.fillStyle = '#0c0c0d';
-        c.fillRect(0, 0, w, hh);
-        c.fillStyle = '#f2f2f2';
-        c.fillRect(0, 26, w, 7);
-        const n = Math.min(routes.length, 9);
-        routes.slice(0, n).forEach((r, i) => bullet(c, 62 + i * 84, 206, 35, r));
-        c.fillStyle = '#fff';
-        fit(c, name, w - 60, 92);
-        c.fillText(name, 30, 136);
-      }),
-      roughness: 0.35,
-    });
-    sign.emissive.set('#fff');
-    sign.emissiveMap = sign.map;
-    sign.emissiveIntensity = 0.22;
-    const tab = open
-      ? null
-      : S({
-          map: canvas(1024, 256, (c, w, hh) => {
-            c.fillStyle = tint;
-            c.fillRect(0, 0, w, hh);
-            c.strokeStyle = '#d9c58c';
-            c.lineWidth = 16;
-            c.strokeRect(20, 20, w - 40, hh - 40);
-            c.fillStyle = '#f3efe2';
-            c.textAlign = 'center';
-            const t = name.split('-')[0].toUpperCase();
-            fit(c, t, w - 130, 118, 800);
-            c.fillText(t, w / 2, 166);
-            c.globalAlpha = 0.3;
-            c.fillStyle = '#000';
-            for (let x = 0; x < w; x += 11) c.fillRect(x, 0, 1.4, hh);
-            for (let y = 0; y < hh; y += 11) c.fillRect(0, y, w, 1.4);
-          }),
-          roughness: 0.3,
-        });
-    const ry = (-s * Math.PI) / 2;
-    for (let z = -PLAT / 2 + 5; z < PLAT / 2; z += 9.2) {
-      if (!open || Math.abs(z) < PLAT * 0.31) {
-        k.add(new THREE.PlaneGeometry(1.7, 0.425), sign, [s * (e + 1.6), 2.42, z], [0, ry, 0]);
-        k.box(M.dark, s * (e + 1.64), 2.42, z, 0.05, 0.45, 1.74);
-      }
-      if (tab) k.add(new THREE.PlaneGeometry(2.3, 0.575), tab, [wx - s * 0.135, 1.72, z + 4], [0, ry, 0]);
-      else k.add(new THREE.PlaneGeometry(1.7, 0.425), sign, [wx - s * 0.06, 1.5, z + 4], [0, ry, 0]);
-      const m = this.ads || (this.ads = [0, 1, 2, 3, 4, 5, 6, 7].map((i) => S({ map: ad(i), roughness: 0.3 })));
-      if (!open) k.add(new THREE.PlaneGeometry(1.9, 0.95), m[(h + (z | 0) + 99) % 8], [wx - s * 0.13, 1.35, z + 0.4], [0, ry, 0]);
-    }
-    g.add(k.build(false));
-    g.dim = [M.plat, M.col, M.ceil];
-    return g;
+  // rails and ties for one more track, alongside ours
+  trackTo(k, x, len) {
+    const { rail, wood } = this.M;
+    for (const t of [-0.72, 0.72]) k.box(rail, x + t, -1.1, 0, 0.07, 0.14, len);
+    for (let z = -len / 2 + 0.4; z < len / 2; z += 0.75) k.box(wood, x, -1.2, z, 2.5, 0.12, 0.24);
   }
 }

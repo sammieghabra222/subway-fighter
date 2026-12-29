@@ -4,7 +4,8 @@ import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js';
 import { GTAOPass } from 'three/examples/jsm/postprocessing/GTAOPass.js';
 import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
-import { CARS, FLEET, OUTDOOR, isBridge } from './fleet.js';
+import { CARS, FLEET, isBridge } from './fleet.js';
+import { setStations, stationOf, isOut, lineKind, layout } from './stations.js';
 import { buildCar } from './car.js';
 import { World } from './world.js';
 import { loadPeople, clamp } from './people.js';
@@ -84,7 +85,8 @@ class Ride {
       this.T.push([T, v]);
       this.P.push(this.P[k] + D);
     }
-    this.out = S.map((s) => OUTDOOR.has(s));
+    this.out = S.map(isOut);
+    this.kind = S.map((s) => (isOut(s) ? lineKind(s) : 'tunnel'));
     this.s = this.P[i];
     this.v = 0;
     this.a = 0;
@@ -92,8 +94,8 @@ class Ride {
     this.t = 0;
   }
   type(x) {
-    const { P, out, pat } = this;
-    if (x <= P[0]) return out[0] ? 'open' : 'tunnel';
+    const { P, kind, pat } = this;
+    if (x <= P[0]) return kind[0];
     let k = P.findIndex((p) => p > x) - 1;
     if (k < 0) k = P.length - 2;
     const u = (x - P[k]) / (P[k + 1] - P[k]);
@@ -104,8 +106,8 @@ class Ride {
     ) {
       if (u > 0.24 && u < 0.76) return 'bridge';
     }
-    if (x >= P.at(-1)) return out.at(-1) ? 'open' : 'tunnel';
-    return (u < 0.5 ? out[k] : out[k + 1]) ? 'open' : 'tunnel';
+    if (x >= P.at(-1)) return kind.at(-1);
+    return u < 0.5 ? kind[k] : kind[k + 1];
   }
   move(dt) {
     const [T, v] = this.T[this.i - 1],
@@ -133,7 +135,6 @@ class Ride {
     return this.T[this.i - 1][0] - this.t;
   }
 }
-const hash = (s) => [...s].reduce((a, c) => (a * 33 + c.charCodeAt(0)) >>> 0, 5);
 
 function start(route, force = {}) {
   teardown();
@@ -278,12 +279,16 @@ function placeStation(k) {
   const { ride, world, car } = G,
     id = ride.pat.s[k],
     st = data.stops[id],
-    side = hash(id + ride.pat.dir) % 3 === 0 ? -1 : 1;
+    // M trains run the other way round from the J on the tracks they share
+    lay = layout(id, ride.route.id, ride.pat.dir, car.H, ride.route.id === 'M' && /^M1[1-8]$/.test(id)),
+    side = lay.side;
+  lay.view = [...(stationOf(id).surroundings || []), ...(stationOf(id).features || [])].join();
   world.setStation({
     id,
     name: st.n,
     routes: st.x.map((x) => byId[x]).filter((r) => r && !/X$/.test(r.id)),
     side,
+    lay,
     open: ride.out[k],
     pos: ride.P[k],
   });
@@ -773,6 +778,7 @@ function frame(now) {
 }
 (async () => {
   data = await json('lines.json');
+  setStations(await json('stations.json'));
   byId = Object.fromEntries(data.routes.map((r) => [r.id, r]));
   menu();
   times();

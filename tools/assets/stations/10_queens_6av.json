@@ -1,0 +1,1524 @@
+{
+ "E01": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "World Trade Center E terminal; track layout here is a placeholder. No station page could be retrieved (web-fetch budget ran out).",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "art",
+   "band",
+   "caption",
+   "ceiling",
+   "columns",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "structure",
+   "tablet",
+   "wall"
+  ]
+ },
+ "F01": {
+  "section": "W d P d c u P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e3d6b8",
+   "rough": false
+  },
+  "band": {
+   "color": "#e2721f",
+   "border": "#2f62b0",
+   "rows": null,
+   "style": "relief"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "track_wall",
+    "desc": "parallel orange and blue lines that rise, fall and cross on a beige wall",
+    "colors": [
+     "#e2721f",
+     "#2f62b0",
+     "#e3d6b8"
+    ]
+   }
+  ],
+  "features": [],
+  "note": "Terminal with two islands; 1980s wavy crossing orange and blue lines along the local-track walls. No tablet reads 179 Street.",
+  "sources": [
+   "https://subwaynut.com/ind/179f/index.php",
+   "https://nycsubway.org/wiki/IND_Queens_Boulevard_Line"
+  ],
+  "unverified": [
+   "caption",
+   "ceiling",
+   "columns",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "tablet",
+   "wall"
+  ]
+ },
+ "F02": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#e2631f",
+   "border": "#111111",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#111111",
+   "border": "#e2631f",
+   "fg": "#ffffff",
+   "text": null
+  },
+  "caption": {
+   "text": "169",
+   "style": "white_on_black"
+  },
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#8fbf3f",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Orange trim with black border, small 169 tile below it, and lime green I-beam columns that clash with the trim.",
+  "sources": [
+   "https://www.subwaynut.com/ind/169f/index.php",
+   "https://nycsubway.org/wiki/IND_Queens_Boulevard_Line",
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "art",
+   "ceiling",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "wall"
+  ]
+ },
+ "F03": {
+  "section": "W d P D c U P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "narrow",
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#d9482b",
+   "border": "#111111",
+   "rows": 3,
+   "style": "solid"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#111111",
+   "border": "#d9482b",
+   "fg": "#ffffff",
+   "text": null
+  },
+  "caption": {
+   "text": "PARSONS",
+   "style": "white_on_black"
+  },
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#7d2330",
+   "where": "both",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Vermilion-orange trim three tiles wide with black border, PARSONS tiled beneath, maroon-red I-beams with black-on-white Parsons signs.",
+  "sources": [
+   "https://subwaynut.com/ind/parsonsf/index.php",
+   "https://en.wikipedia.org/wiki/Parsons_Boulevard_(IND_Queens_Boulevard_Line)"
+  ],
+  "unverified": [
+   "art",
+   "ceiling",
+   "floor",
+   "plaque",
+   "wall"
+  ]
+ },
+ "F04": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#f2c12e",
+   "border": "#111111",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Sunshine-yellow/gold IND tile band with black border.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors",
+   "https://nycsubway.org/wiki/IND_Queens_Boulevard_Line"
+  ],
+  "unverified": [
+   "art",
+   "caption",
+   "ceiling",
+   "columns",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "tablet",
+   "wall"
+  ]
+ },
+ "F05": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#efc94c",
+   "border": "#111111",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Corn-yellow/gold band with black border; name tablets with reversed colour pattern.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors",
+   "https://nycsubway.org/wiki/IND_Queens_Boulevard_Line"
+  ],
+  "unverified": [
+   "art",
+   "caption",
+   "ceiling",
+   "columns",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "tablet",
+   "wall"
+  ]
+ },
+ "F06": {
+  "section": "W d P D c U P u W",
+  "express": [
+   "E"
+  ],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#e6bd55",
+   "border": "#111111",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2f5fa8",
+   "where": "both",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Jasmine/gold band with black border and blue I-beams; control tower at the north end of the northbound platform.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors",
+   "https://nycsubway.org/wiki/IND_Queens_Boulevard_Line"
+  ],
+  "unverified": [
+   "art",
+   "caption",
+   "ceiling",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "tablet",
+   "wall"
+  ]
+ },
+ "F07": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#8cc63f",
+   "border": "#111111",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#111111",
+   "border": "#8cc63f",
+   "fg": "#ffffff",
+   "text": null
+  },
+  "caption": {
+   "text": "75TH AVE",
+   "style": "white_on_black"
+  },
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#9ac23c",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Lime/light green trim with black border, 75th Ave tiled below it, green-bordered tablets and lime green columns.",
+  "sources": [
+   "https://subwaynut.com/ind/75f/index.php",
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "art",
+   "ceiling",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "wall"
+  ]
+ },
+ "F09": {
+  "section": "W P d c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#c0392b",
+   "border": "#111111",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#5c3a24",
+   "border": "#d9772b",
+   "fg": "#ffffff",
+   "text": null
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Red band with black border over faux-marble lower tile; brown name tablets with orange border; artwork at the north end.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Queens_Boulevard_Line"
+  ],
+  "unverified": [
+   "art",
+   "caption",
+   "ceiling",
+   "columns",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "wall"
+  ]
+ },
+ "F11": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": {
+   "kind": "flat",
+   "color": null
+  },
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [
+   "deep_tube"
+  ],
+  "note": "Very deep island platform with a low ceiling and no wall tile band.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Queens_Boulevard_Line",
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "art",
+   "band",
+   "caption",
+   "columns",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "tablet",
+   "wall"
+  ]
+ },
+ "F12": {
+  "section": "W P b W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#d8c29a",
+   "rough": false
+  },
+  "band": {
+   "color": "#a8232f",
+   "border": null,
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#a8232f",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [
+   "deep_tube"
+  ],
+  "note": "Two stacked levels, one track and side platform each: tan tile with a red stripe, red I-beams; metal slat ceiling upstairs.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Queens_Boulevard_Line",
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "art",
+   "caption",
+   "ceiling",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "tablet"
+  ]
+ },
+ "F14": {
+  "section": "W d P x c x P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "2 Av: two islands with unused centre tracks (from general knowledge). No station page could be retrieved (web-fetch budget ran out).",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "art",
+   "band",
+   "caption",
+   "ceiling",
+   "columns",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "structure",
+   "tablet",
+   "wall"
+  ]
+ },
+ "F15": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": {
+   "tile": "white_3x6",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#8d6fb0",
+   "border": "#111111",
+   "rows": 2,
+   "style": "solid"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#4f3a78",
+   "border": "#8d6fb0",
+   "fg": "#ffffff",
+   "text": "DELANCEY ST."
+  },
+  "caption": {
+   "text": "DELANCEY",
+   "style": "white_on_black"
+  },
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#4b3f8f",
+   "where": "edge",
+   "spacing": "normal",
+   "by_dir": {
+    "u": {
+     "kind": "tiled",
+     "color": "#e9e7df"
+    }
+   }
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "platform_wall",
+    "dir": "d",
+    "desc": "glass mosaic of two giant shad on blue water",
+    "colors": [
+     "#2f6fb0",
+     "#9fb8c8",
+     "#e0c070"
+    ]
+   }
+  ],
+  "features": [],
+  "note": "Parma violet band with black border; uptown columns tiled; shad mosaic downtown. Taken from the research brief's example, not checked online.",
+  "sources": [
+   "/home/user/research/BRIEF.md"
+  ],
+  "unverified": [
+   "art",
+   "band",
+   "caption",
+   "ceiling",
+   "columns",
+   "floor",
+   "plaque",
+   "section",
+   "tablet",
+   "wall"
+  ]
+ },
+ "F16": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "East Broadway, island platform (from general knowledge). No station page could be retrieved (web-fetch budget ran out).",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "art",
+   "band",
+   "caption",
+   "ceiling",
+   "columns",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "structure",
+   "tablet",
+   "wall"
+  ]
+ },
+ "F18": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "York St, narrow island platform in a tube (from general knowledge). No station page could be retrieved (web-fetch budget ran out).",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "art",
+   "band",
+   "caption",
+   "ceiling",
+   "columns",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "structure",
+   "tablet",
+   "wall"
+  ]
+ },
+ "G05": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "brick",
+   "color": "#c8a77a",
+   "rough": false
+  },
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": {
+   "kind": "beams",
+   "color": null
+  },
+  "floor": {
+   "kind": "tile",
+   "color": "#8e3b2e"
+  },
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "1988 Archer Ave station: tan brick walls, red floor, metal-slat ceiling.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Queens_Boulevard_Line"
+  ],
+  "unverified": [
+   "art",
+   "band",
+   "caption",
+   "columns",
+   "plaque",
+   "platform_width",
+   "section",
+   "tablet"
+  ]
+ },
+ "G06": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "large_panel",
+   "color": "#9a9c9e",
+   "rough": false
+  },
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#c3c6c9",
+   "where": "center",
+   "spacing": "normal"
+  },
+  "ceiling": {
+   "kind": "beams",
+   "color": null
+  },
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Gray vertical acoustic-tile walls, stainless-steel-clad I-beams, metal slat ceiling.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Queens_Boulevard_Line"
+  ],
+  "unverified": [
+   "art",
+   "band",
+   "caption",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "tablet"
+  ]
+ },
+ "G07": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "brick",
+   "color": "#9c4433",
+   "rough": false
+  },
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [
+   "high_ceiling"
+  ],
+  "note": "Red brick side walls; mezzanine hung from heavy cables.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Queens_Boulevard_Line"
+  ],
+  "unverified": [
+   "art",
+   "band",
+   "caption",
+   "ceiling",
+   "columns",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "tablet"
+  ]
+ },
+ "G08": {
+  "section": "W d P D c U P u W",
+  "express": [
+   "E",
+   "F",
+   "FX"
+  ],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#9fcf8a",
+   "border": "#111111",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#a8d38d",
+   "where": "both",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Nile/light green band with black border and light green I-beams; dispatch tower mid southbound platform.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors",
+   "https://nycsubway.org/wiki/IND_Queens_Boulevard_Line"
+  ],
+  "unverified": [
+   "art",
+   "caption",
+   "ceiling",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "tablet",
+   "wall"
+  ]
+ },
+ "G09": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#6cb4e4",
+   "border": "#111111",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Sky blue tile band with black border.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors",
+   "https://nycsubway.org/wiki/IND_Queens_Boulevard_Line"
+  ],
+  "unverified": [
+   "art",
+   "caption",
+   "ceiling",
+   "columns",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "tablet",
+   "wall"
+  ]
+ },
+ "G10": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#4a78c0",
+   "border": "#111111",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#111111",
+   "border": "#4a78c0",
+   "fg": "#ffffff",
+   "text": "63RD DRIVE"
+  },
+  "caption": {
+   "text": "63RD DRIVE",
+   "style": "white_on_black"
+  },
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#48507a",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Blue band with black border, 63RD DRIVE tablets (some with Rego Park metal signs), dark slate blue I-beams.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/63rd_Drive%E2%80%93Rego_Park_station",
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "art",
+   "ceiling",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "wall"
+  ]
+ },
+ "G11": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#2a8cc4",
+   "border": "#111111",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [
+   "curved"
+  ],
+  "note": "Cerulean blue band with black border; name tablets without a border; curved outer walls.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors",
+   "https://nycsubway.org/wiki/IND_Queens_Boulevard_Line"
+  ],
+  "unverified": [
+   "art",
+   "caption",
+   "ceiling",
+   "columns",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "tablet",
+   "wall"
+  ]
+ },
+ "G12": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Grand Av-Newtown; band colour not confirmed.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Queens_Boulevard_Line"
+  ],
+  "unverified": [
+   "art",
+   "band",
+   "caption",
+   "ceiling",
+   "columns",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "tablet",
+   "wall"
+  ]
+ },
+ "G13": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#7fc0e8",
+   "border": null,
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Light blue tile stripe.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Queens_Boulevard_Line"
+  ],
+  "unverified": [
+   "art",
+   "caption",
+   "ceiling",
+   "columns",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "tablet",
+   "wall"
+  ]
+ },
+ "G14": {
+  "section": "W d P D c U P u W",
+  "express": [
+   "E",
+   "F",
+   "FX"
+  ],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#4a57b0",
+   "border": "#111111",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#c9a13b",
+   "where": "both",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Violet-blue band with black border, gold I-beams, no large name tablets.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors",
+   "https://nycsubway.org/wiki/IND_Queens_Boulevard_Line"
+  ],
+  "unverified": [
+   "art",
+   "caption",
+   "ceiling",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "tablet",
+   "wall"
+  ]
+ },
+ "G15": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#8a5a9a",
+   "border": "#111111",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#111111",
+   "border": "#8a5a9a",
+   "fg": "#ffffff",
+   "text": "65TH ST."
+  },
+  "caption": {
+   "text": "65TH ST",
+   "style": "white_on_black"
+  },
+  "plaque": null,
+  "columns": {
+   "kind": "none",
+   "color": null,
+   "where": "none",
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Purple band with black border (patched in several violets), 65TH ST. tablets, column-less platforms.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/65th_Street_station_(IND_Queens_Boulevard_Line)",
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "art",
+   "ceiling",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "wall"
+  ]
+ },
+ "G16": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#9a6a9e",
+   "border": "#111111",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Mauve band with black border; heavy columns where the railroad crosses above.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors",
+   "https://nycsubway.org/wiki/IND_Queens_Boulevard_Line"
+  ],
+  "unverified": [
+   "art",
+   "caption",
+   "ceiling",
+   "columns",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "tablet",
+   "wall"
+  ]
+ },
+ "G18": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#6e3f7e",
+   "border": "#111111",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Grape purple band with black border.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors",
+   "https://nycsubway.org/wiki/IND_Queens_Boulevard_Line"
+  ],
+  "unverified": [
+   "art",
+   "caption",
+   "ceiling",
+   "columns",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "tablet",
+   "wall"
+  ]
+ },
+ "G20": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#6e3f7e",
+   "border": "#111111",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Grape purple band with black border.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors",
+   "https://nycsubway.org/wiki/IND_Queens_Boulevard_Line"
+  ],
+  "unverified": [
+   "art",
+   "caption",
+   "ceiling",
+   "columns",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "tablet",
+   "wall"
+  ]
+ },
+ "G19": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#6e3f7e",
+   "border": "#111111",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#c9a13b",
+   "where": "edge",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Grape purple band with black border and gold I-beams.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors",
+   "https://nycsubway.org/wiki/IND_Queens_Boulevard_Line"
+  ],
+  "unverified": [
+   "art",
+   "caption",
+   "ceiling",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "tablet",
+   "wall"
+  ]
+ },
+ "G21": {
+  "section": "W d P D c U P u W",
+  "express": [
+   "E",
+   "F",
+   "FX"
+  ],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "white_square",
+   "color": "#e9e7df",
+   "rough": false
+  },
+  "band": {
+   "color": "#5a3a72",
+   "border": "#111111",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#c9a13b",
+   "where": "both",
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Medium/black-grape purple band with black border, gold I-beams, no name tablets; control towers at the ends.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors",
+   "https://nycsubway.org/wiki/IND_Queens_Boulevard_Line"
+  ],
+  "unverified": [
+   "art",
+   "caption",
+   "ceiling",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "tablet",
+   "wall"
+  ]
+ },
+ "G22": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Court Sq G terminal. No station page could be retrieved (web-fetch budget ran out).",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "art",
+   "band",
+   "caption",
+   "ceiling",
+   "columns",
+   "floor",
+   "plaque",
+   "platform_width",
+   "section",
+   "structure",
+   "tablet",
+   "wall"
+  ]
+ }
+}

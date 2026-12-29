@@ -189,7 +189,7 @@ export class Crowd {
     const { ride, dir, car } = this,
       H = car.H,
       e = H + 0.14,
-      pw = open ? 4.2 : 5.6;
+      { pw, colx } = st.lay;
     this.wait = [];
     this.pl = this.plan(k);
     this.plat = { g: st.g, side, pw, k };
@@ -202,7 +202,8 @@ export class Crowd {
       ent = entries(ride.pat.s[k], this.clock.h, this.clock.weekend), // a busy station has people milling about for other trains too
       rest = Math.min(72, some(busy * 2.2 + (62 * ent) / (ent + 5000)));
     const at = (x, z, near) => {
-      if (Math.abs(x - 1.75) < 0.36) x += x > 1.75 ? 0.36 : -0.36; // the columns stand on this line
+      for (const c of colx) if (Math.abs(x - c) < 0.4) x += x > c ? 0.4 : -0.4; // the columns stand on these lines
+      if (x > pw - 0.3) return false;
       if (this.wait.some((w) => Math.hypot(w.x - x, w.z - z) < 0.46)) return false;
       this.wait.push({ x, z, near });
       return true;

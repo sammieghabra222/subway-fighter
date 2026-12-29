@@ -1,0 +1,1667 @@
+{
+ "A36": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": "large_panel",
+   "color": null,
+   "rough": false
+  },
+  "band": {
+   "color": "#5b3a86",
+   "border": "#111111",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": {
+   "text": "CHAMBERS",
+   "style": "white_on_black"
+  },
+  "plaque": null,
+  "columns": {
+   "kind": null,
+   "color": "#1f2a5c",
+   "where": null,
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "platform_wall",
+    "dir": "both",
+    "desc": "Oculus: small mosaic eyes set in the walls",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Late-1990s prefabricated tile panels: Concord Violet band bordered black, CHAMBERS in white Copperplate lettering on black; dark blue columns; mosaic eyes. E terminal platform is staggered to the south.",
+  "sources": [
+   "https://subwaynut.com/ct/chambersa/index.php",
+   "https://en.wikipedia.org/wiki/Chambers_Street%E2%80%93World_Trade_Center/Park_Place/Cortlandt_Street_station"
+  ],
+  "unverified": [
+   "platform_width",
+   "wall.color",
+   "columns.kind",
+   "columns.where",
+   "ceiling",
+   "floor",
+   "features"
+  ]
+ },
+ "A38": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": "normal",
+  "wall": null,
+  "band": {
+   "color": "#6b3fa0",
+   "border": null,
+   "rows": 2,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": {
+   "text": "FULTON",
+   "style": "other"
+  },
+  "plaque": null,
+  "columns": {
+   "kind": null,
+   "color": "#6b3fa0",
+   "where": null,
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [
+   "curved"
+  ],
+  "note": "Single crowded island platform with curved track walls, a two-tile-high purple band with FULTON beneath, and large purple pillars.",
+  "sources": [
+   "https://subwaynut.com/ct/fulton_ac/index.php",
+   "https://en.wikipedia.org/wiki/Fulton_Street_station_(New_York_City_Subway)"
+  ],
+  "unverified": [
+   "wall",
+   "band.border",
+   "caption.style",
+   "columns.kind",
+   "columns.where",
+   "ceiling",
+   "floor"
+  ]
+ },
+ "A40": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#7b68a6",
+   "border": "#4a2a52",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": {
+   "text": "HIGH",
+   "style": "white_on_black"
+  },
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2e2760",
+   "where": null,
+   "spacing": "normal"
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Dark lavender band with eggplant border, small white-on-black HIGH captions, thick dark indigo I-beams with black name plates.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/High_Street_station_(IND_Eighth_Avenue_Line)"
+  ],
+  "unverified": [
+   "platform_width",
+   "wall",
+   "columns.where",
+   "ceiling",
+   "floor",
+   "features"
+  ]
+ },
+ "A41": {
+  "section": "W d P d u P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#1f5fbf",
+   "border": "#111111",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "tiled",
+   "color": null,
+   "where": null,
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Retiled with a wide blue band, a narrow turquoise band and a thin black line; tiled columns topped by a matching trim, other steel beams painted blue. A/C on the outer tracks, F inside.",
+  "sources": [
+   "https://subwaynut.com/ind/jay_metrotecha/index.php",
+   "https://www.nycsubway.org/wiki/IND_Fulton_Street_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "wall",
+   "tablet",
+   "caption",
+   "ceiling",
+   "floor",
+   "columns.color",
+   "columns.where",
+   "band.rows"
+  ]
+ },
+ "A42": {
+  "section": "W X x D P d u P U x X W",
+  "express": [
+   "A",
+   "C"
+  ],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#a8d5a2",
+   "border": "#2e8b3d",
+   "rows": 3,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": {
+   "text": "HOYT",
+   "style": null
+  },
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": "#2e7d46",
+   "where": null,
+   "spacing": null,
+   "by_dir": {
+    "d": {
+     "kind": "tiled",
+     "color": null
+    },
+    "u": {
+     "kind": "ibeam",
+     "color": "#2e7d46"
+    }
+   }
+  },
+  "ceiling": {
+   "kind": "flat",
+   "color": null
+  },
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [
+   "closed_platform"
+  ],
+  "note": "Four island platforms, the outer two disused; lime (Nile) green band three tiles high with Kelly green border, HOYT captions, green I-beams on the northern platforms and tiled columns on the southern, peeling ceiling.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Fulton_Street_Line",
+   "https://subwaynut.com/ind/hoyt_schermerhorna/index.php",
+   "https://en.wikipedia.org/wiki/Hoyt%E2%80%93Schermerhorn_Streets_station"
+  ],
+  "unverified": [
+   "section",
+   "platform_width",
+   "wall",
+   "caption.style",
+   "floor",
+   "columns.where",
+   "ceiling.color",
+   "ceiling.kind"
+  ]
+ },
+ "A43": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#5fae7a",
+   "border": "#2e8b3d",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": {
+   "style": "mosaic",
+   "bg": "#2e8b3d",
+   "border": "#5fae7a",
+   "fg": "#ffffff",
+   "text": "LAFAYETTE AV."
+  },
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Deco green band with Kelly green border and name tablet in reversed colours; local side platforms with express tracks in the middle.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Fulton_Street_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "ceiling",
+   "floor",
+   "features",
+   "wall",
+   "tablet",
+   "caption",
+   "band.rows"
+  ]
+ },
+ "A44": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#5fae7a",
+   "border": "#2e8b3d",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Same tile scheme as Lafayette: deco green band with Kelly green border.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Fulton_Street_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "ceiling",
+   "floor",
+   "features",
+   "wall",
+   "tablet",
+   "band.rows",
+   "caption"
+  ]
+ },
+ "A45": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#5fae7a",
+   "border": "#2e8b3d",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Same tile scheme as Lafayette: deco green band with Kelly green border; closed north exit.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Fulton_Street_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "ceiling",
+   "floor",
+   "features",
+   "wall",
+   "tablet",
+   "band.rows",
+   "caption"
+  ]
+ },
+ "A46": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#d8953f",
+   "border": "#5a3a22",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Two levels (A express above, C local below), each with two tracks and side platforms; butterscotch band with walnut brown border, old ad frames tiled over.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Fulton_Street_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "ceiling",
+   "floor",
+   "features",
+   "wall",
+   "tablet",
+   "band.rows",
+   "caption"
+  ]
+ },
+ "A47": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#d8953f",
+   "border": "#5a3a22",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Similar to Nostrand: butterscotch band with walnut brown border; ad frames tiled over.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Fulton_Street_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "ceiling",
+   "floor",
+   "features",
+   "wall",
+   "tablet",
+   "band.rows",
+   "caption"
+  ]
+ },
+ "A48": {
+  "section": "W d P D c U P u W",
+  "express": [
+   "A"
+  ],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#7a1f2b",
+   "border": "#8c3b2a",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "platform_wall",
+    "dir": "both",
+    "desc": "Children's Cathedral by Jimmy James Greene",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Express stop with two island platforms; maroon band with Tuscan red border, renovated with suspended light fixtures.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Fulton_Street_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "ceiling",
+   "floor",
+   "features",
+   "wall",
+   "tablet",
+   "band.rows",
+   "caption",
+   "art"
+  ]
+ },
+ "A49": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#7a1f2b",
+   "border": "#8c3b2a",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Similar to Utica: maroon band with Tuscan red border; name tablets not colour-reversed; ad frames tiled over.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Fulton_Street_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "ceiling",
+   "floor",
+   "features",
+   "wall",
+   "tablet",
+   "band.rows",
+   "caption"
+  ]
+ },
+ "A50": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#7a1f2b",
+   "border": "#8c3b2a",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Similar to Utica: maroon band with Tuscan red border.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Fulton_Street_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "ceiling",
+   "floor",
+   "features",
+   "wall",
+   "tablet",
+   "band.rows",
+   "caption"
+  ]
+ },
+ "A51": {
+  "section": "W d P D c U P u W",
+  "express": [
+   "A"
+  ],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#3b5b9d",
+   "border": "#1f3f7a",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "platform_wall",
+    "dir": "both",
+    "desc": "Brooklyn, New Morning by Al Loving (location in station not confirmed)",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Express stop with two island platforms; blueberry tile stripe with Delft blue border, refinished about 1990.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Fulton_Street_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "ceiling",
+   "floor",
+   "features",
+   "wall",
+   "tablet",
+   "band.rows",
+   "caption",
+   "art"
+  ]
+ },
+ "A52": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": null,
+   "color": "#ece3cc",
+   "rough": false
+  },
+  "band": {
+   "color": "#6495ed",
+   "border": "#24348b",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": {
+   "text": "LIBERTY",
+   "style": null
+  },
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Eggshell beige tile with cornflower blue band, ultramarine border, white captions and reversed name tablets.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Fulton_Street_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "ceiling",
+   "floor",
+   "features",
+   "tablet",
+   "caption.style",
+   "band.rows",
+   "wall.tile"
+  ]
+ },
+ "A53": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": null,
+   "color": "#ece3cc",
+   "rough": false
+  },
+  "band": {
+   "color": "#6495ed",
+   "border": "#24348b",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": {
+   "text": "VAN SICLEN",
+   "style": null
+  },
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Beige tile with cornflower blue band and ultramarine border, like Liberty.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Fulton_Street_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "ceiling",
+   "floor",
+   "features",
+   "tablet",
+   "caption.style",
+   "band.rows",
+   "wall.tile"
+  ]
+ },
+ "A54": {
+  "section": "W P d c D c U c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": null,
+   "color": "#ece3cc",
+   "rough": false
+  },
+  "band": {
+   "color": "#6495ed",
+   "border": "#24348b",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": {
+   "text": "SHEPHERD",
+   "style": null
+  },
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Same design as Liberty and Van Siclen: beige tile, cornflower blue band, ultramarine border.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Fulton_Street_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "ceiling",
+   "floor",
+   "features",
+   "tablet",
+   "caption.style",
+   "band.rows",
+   "wall.tile"
+  ]
+ },
+ "A55": {
+  "section": "W d P D c U P u W",
+  "express": [
+   "A"
+  ],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": null,
+   "color": "#ece3cc",
+   "rough": false
+  },
+  "band": {
+   "color": "#b79ad1",
+   "border": "#6a3d9a",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "tiled",
+   "color": null,
+   "where": null,
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [
+   "tile_columns_letters"
+  ],
+  "note": "Express stop with two islands: eggshell beige tile, lilac band with violet border, tiled I-beams carrying small EUCLID name tablets.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Fulton_Street_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "wall.tile",
+   "columns.color",
+   "columns.where",
+   "ceiling",
+   "floor",
+   "tablet",
+   "caption"
+  ]
+ },
+ "A57": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": null,
+   "color": "#b9d8b0",
+   "rough": false
+  },
+  "band": {
+   "color": "#2f5d3a",
+   "border": "#a8d0a0",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": {
+   "kind": "ibeam",
+   "color": null,
+   "where": null,
+   "spacing": null
+  },
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [
+   "tile_columns_letters"
+  ],
+  "note": "One island platform: light green textured tile, dark chrome green band with celery green border, vertical GRANT tiles on the I-beams, no name tablet.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Fulton_Street_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "wall.tile",
+   "columns.color",
+   "columns.where",
+   "ceiling",
+   "floor"
+  ]
+ },
+ "A59": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "full",
+   "color": "#6b4a32",
+   "posts": "#2f6b45",
+   "style": null
+  },
+  "windscreen": {
+   "kind": null,
+   "color": "#d9cba8",
+   "height": "full"
+  },
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": "both",
+    "desc": "Soar by Mia Pearlman (placement not confirmed)",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Three-track el with two side platforms: beige windscreens full length, brown canopies with green frames and columns except short ends (renovated 2014).",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Fulton_Street_Line",
+   "https://en.wikipedia.org/wiki/80th_Street_station_(IND_Fulton_Street_Line)"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "surroundings",
+   "features",
+   "art",
+   "canopy.style",
+   "windscreen.kind",
+   "windscreen.height"
+  ]
+ },
+ "A60": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": "both",
+    "desc": "MORPHING88 by Haresh Lalvani (placement not confirmed)",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Liberty Avenue elevated station with three tracks and two side platforms above the street.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Fulton_Street_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "canopy",
+   "windscreen",
+   "surroundings",
+   "features",
+   "art"
+  ]
+ },
+ "A61": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": "both",
+    "desc": "Connections by Ray King (placement not confirmed)",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Liberty Avenue elevated station with three tracks and two side platforms above the street.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Fulton_Street_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "canopy",
+   "windscreen",
+   "surroundings",
+   "features",
+   "art"
+  ]
+ },
+ "A63": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": "both",
+    "desc": "On the Right Track by Beatrice Coron (placement not confirmed)",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Liberty Avenue elevated station with three tracks and two side platforms above the street.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Fulton_Street_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "canopy",
+   "windscreen",
+   "surroundings",
+   "features",
+   "art"
+  ]
+ },
+ "A64": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": [
+   "city"
+  ],
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": "both",
+    "desc": "Home Sweet Home by Linda Ganjian (placement not confirmed)",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Liberty Avenue elevated station with three tracks and two side platforms above the street.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Fulton_Street_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "canopy",
+   "windscreen",
+   "surroundings",
+   "features",
+   "art"
+  ]
+ },
+ "A65": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": {
+   "tile": null,
+   "color": "#e6dcc3",
+   "rough": false
+  },
+  "band": {
+   "color": "#1f4d33",
+   "border": null,
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": [
+   "city"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Terminal island platform with end exits, light beige tile with dark green accents (1997), bumper block at the south end.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Fulton_Street_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "wall.tile",
+   "band.style",
+   "columns",
+   "floor",
+   "canopy",
+   "windscreen",
+   "surroundings",
+   "features"
+  ]
+ },
+ "H02": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "atgrade",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Two side platforms on a right-of-way built for four tracks, only two in use, with open ballasted track.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Rockaway_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "canopy",
+   "windscreen",
+   "features",
+   "surroundings",
+   "structure"
+  ]
+ },
+ "H03": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "atgrade",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "platform_wall",
+    "dir": "u",
+    "desc": "raised relief mural of fish with human heads",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Rebuilt with the JFK AirTrain: two side platforms under a glass-enclosed mezzanine; raised relief mural of human-headed fish on the Manhattan-bound platform.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Rockaway_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "canopy",
+   "windscreen",
+   "features",
+   "surroundings",
+   "structure"
+  ]
+ },
+ "H04": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "atgrade",
+  "platform_width": "narrow",
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "end",
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": {
+   "kind": null,
+   "color": null,
+   "height": "full"
+  },
+  "surroundings": [
+   "water",
+   "marsh"
+  ],
+  "art": [],
+  "features": [],
+  "note": "At grade on an island in Jamaica Bay: two narrow (12 ft) side platforms, windscreens and canopies over the northern parts, heated station house crossing above both.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Rockaway_Line",
+   "https://en.wikipedia.org/wiki/Broad_Channel_station"
+  ],
+  "unverified": [
+   "columns",
+   "floor",
+   "canopy.color",
+   "canopy.posts",
+   "canopy.style",
+   "windscreen.kind",
+   "windscreen.color",
+   "features"
+  ]
+ },
+ "H06": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "viaduct",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": "both",
+    "desc": "On and Off the Boardwalk by Ingo Fast (placement not confirmed)",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Two side platforms on the Rockaway viaduct, renovated 2010-2011.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Rockaway_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "canopy",
+   "windscreen",
+   "features",
+   "surroundings",
+   "art",
+   "structure"
+  ]
+ },
+ "H07": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "viaduct",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": "both",
+    "desc": "The Beaches of New York City by Simon Levenson (placement not confirmed)",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Two side platforms on the Rockaway viaduct, renovated 2010-2011.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Rockaway_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "canopy",
+   "windscreen",
+   "features",
+   "surroundings",
+   "art",
+   "structure"
+  ]
+ },
+ "H08": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "viaduct",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": "both",
+    "desc": "Coom Barooom by Jill Parisi (placement not confirmed)",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Two side platforms on the Rockaway viaduct, renovated 2010-2011.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Rockaway_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "canopy",
+   "windscreen",
+   "features",
+   "surroundings",
+   "art",
+   "structure"
+  ]
+ },
+ "H09": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "viaduct",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": null,
+   "posts": "#2f6b45",
+   "style": null
+  },
+  "windscreen": {
+   "kind": null,
+   "color": "#d9cba8",
+   "height": null
+  },
+  "surroundings": null,
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": "both",
+    "desc": "Symphonic Convergence by George Bates (placement not confirmed)",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Elevated, two side platforms with beige windscreens and canopies on green columns, full-height metal fences at both ends, brick station house below.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Rockaway_Line",
+   "https://en.wikipedia.org/wiki/Beach_36th_Street_station"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "features",
+   "surroundings",
+   "art",
+   "canopy.cover",
+   "canopy.color",
+   "canopy.style",
+   "windscreen.kind",
+   "windscreen.height"
+  ]
+ },
+ "H10": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "viaduct",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": "both",
+    "desc": "Past/Present/Future by Mauricio Lopez (placement not confirmed)",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Two side platforms on the Rockaway viaduct, renovated 2010-2011.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Rockaway_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "canopy",
+   "windscreen",
+   "features",
+   "surroundings",
+   "art",
+   "structure"
+  ]
+ },
+ "H12": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "viaduct",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": "both",
+    "desc": "Surf Station 90 by Michael Miller (placement not confirmed)",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Two side platforms on the Rockaway viaduct, renovated 2010-2011.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Rockaway_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "canopy",
+   "windscreen",
+   "features",
+   "surroundings",
+   "art",
+   "structure"
+  ]
+ },
+ "H13": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "viaduct",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": "both",
+    "desc": "Be Good or Be Gone by Duke Riley (placement not confirmed)",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Concrete viaduct with two side platforms (southbound longer), canopies and side walls like Beach 90th, tiled mezzanine below.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Rockaway_Line",
+   "https://en.wikipedia.org/wiki/Beach_98th_Street_station"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "canopy",
+   "windscreen",
+   "features",
+   "surroundings",
+   "art"
+  ]
+ },
+ "H14": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "viaduct",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "windscreen",
+    "dir": "both",
+    "desc": "Vast by Callie Hirsch (placement not confirmed)",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Two side platforms on the Rockaway viaduct, renovated 2010-2011.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Rockaway_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "canopy",
+   "windscreen",
+   "features",
+   "surroundings",
+   "art",
+   "structure"
+  ]
+ },
+ "H11": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "viaduct",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Terminal island platform with a bumper block at the east end and doors into the mezzanine; new headhouse 2010-2011.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Rockaway_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "canopy",
+   "windscreen",
+   "features",
+   "surroundings",
+   "structure"
+  ]
+ },
+ "H15": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "atgrade",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": [
+   "yard"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Terminal island platform beside Rockaway Park Yard; the brick former LIRR station house with old ticket windows forms the west-end headhouse.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IND_Rockaway_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "canopy",
+   "windscreen",
+   "features",
+   "structure"
+  ]
+ }
+}

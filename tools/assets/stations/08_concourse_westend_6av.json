@@ -1,0 +1,1470 @@
+{
+ "B04": {
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W d P u W",
+  "express": [],
+  "structure": "underground",
+  "note": "Not researched: appearance unknown.",
+  "sources": [
+   "none: no page read (fetch budget exhausted); section is model background knowledge"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "wall",
+   "band",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "section"
+  ]
+ },
+ "B06": {
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W d P u W",
+  "express": [],
+  "structure": "underground",
+  "note": "Not researched: appearance unknown.",
+  "sources": [
+   "none: no page read (fetch budget exhausted); section is model background knowledge"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "wall",
+   "band",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "section"
+  ]
+ },
+ "B08": {
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W u P u W",
+  "express": [],
+  "structure": "underground",
+  "note": "Not researched. Section shows one level only (both tracks Queens/uptown-bound).",
+  "sources": [
+   "none: no page read (fetch budget exhausted); section is model background knowledge"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "wall",
+   "band",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "section"
+  ]
+ },
+ "B10": {
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W d P u W",
+  "express": [],
+  "structure": "underground",
+  "note": "Not researched: appearance unknown.",
+  "sources": [
+   "none: no page read (fetch budget exhausted); section is model background knowledge"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "wall",
+   "band",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "section"
+  ]
+ },
+ "B12": {
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W d P x P u W",
+  "express": [],
+  "structure": "opencut",
+  "note": "Open cut, three tracks and two island platforms; canopies cover about the middle three quarters.",
+  "sources": [
+   "https://www.subwaynut.com/bmt/9d/index.php",
+   "https://en.wikipedia.org/wiki/BMT_West_End_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "windscreen",
+   "surroundings",
+   "wall"
+  ]
+ },
+ "B13": {
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "full",
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": {
+   "kind": null,
+   "color": "#2f6b4a",
+   "height": "full"
+  },
+  "surroundings": null,
+  "art": [
+   {
+    "where": "windscreen",
+    "desc": "Gardens of Fort Hamilton Parkway Station, laminated glass by Portia Munson (2012)",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "note": "Green windscreens (2012) along almost the full length, canopy except the ends, mesh on exposed sections; concrete structure with green mosaic trim.",
+  "sources": [
+   "https://www.subwaynut.com/bmt/fort_hamiltond/index.php"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "features",
+   "surroundings",
+   "wall"
+  ]
+ },
+ "B14": {
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": "#6b4a32",
+   "posts": "#2f6b4a",
+   "style": null
+  },
+  "windscreen": {
+   "kind": null,
+   "color": "#d8c9a3",
+   "height": "full"
+  },
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "note": "Beige windscreens and brown canopies with green frames at the middle; bare ends with waist-high black fences.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/50th_Street_station_(BMT_West_End_Line)",
+   "https://www.subwaynut.com/bmt/50d/index.php"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "surroundings",
+   "wall"
+  ]
+ },
+ "B15": {
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": {
+   "kind": null,
+   "color": "#3f7a55",
+   "height": "full"
+  },
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "note": "Modern green and tan windscreens (2010-11) and canopies at mid-platform; ends exposed.",
+  "sources": [
+   "https://www.subwaynut.com/bmt/55d/index.php"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "surroundings",
+   "wall"
+  ]
+ },
+ "B16": {
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W d P x P u W",
+  "express": [],
+  "structure": "elevated",
+  "note": "Not researched: appearance unknown.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/BMT_West_End_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "canopy",
+   "windscreen",
+   "surroundings",
+   "wall",
+   "section"
+  ]
+ },
+ "B17": {
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "note": "Not researched: appearance unknown.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/BMT_West_End_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "canopy",
+   "windscreen",
+   "surroundings",
+   "wall",
+   "section"
+  ]
+ },
+ "B18": {
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "note": "Not researched: appearance unknown.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/BMT_West_End_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "canopy",
+   "windscreen",
+   "surroundings",
+   "wall",
+   "section"
+  ]
+ },
+ "B19": {
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "note": "Not researched: appearance unknown.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/BMT_West_End_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "canopy",
+   "windscreen",
+   "surroundings",
+   "wall",
+   "section"
+  ]
+ },
+ "B20": {
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "note": "Not researched: appearance unknown.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/BMT_West_End_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "canopy",
+   "windscreen",
+   "surroundings",
+   "wall",
+   "section"
+  ]
+ },
+ "B21": {
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W d P x P u W",
+  "express": [],
+  "structure": "elevated",
+  "note": "Not researched: appearance unknown.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/BMT_West_End_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "canopy",
+   "windscreen",
+   "surroundings",
+   "wall",
+   "section"
+  ]
+ },
+ "B22": {
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "note": "Not researched: appearance unknown.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/BMT_West_End_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "canopy",
+   "windscreen",
+   "surroundings",
+   "wall",
+   "section"
+  ]
+ },
+ "B23": {
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "note": "Not researched: appearance unknown.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/BMT_West_End_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "canopy",
+   "windscreen",
+   "surroundings",
+   "wall",
+   "section"
+  ]
+ },
+ "D01": {
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#5fae6e",
+   "border": "#1f6b45",
+   "rows": 2,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W d P u W",
+  "express": [],
+  "structure": "underground",
+  "note": "Original IND trim line: medium light green with campus green border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "wall",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "section"
+  ]
+ },
+ "D03": {
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#4c9a3f",
+   "border": "#24603a",
+   "rows": 3,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W d P b P u W",
+  "express": [],
+  "structure": "underground",
+  "note": "Original IND trim line: grass green with chrome green border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "wall",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "section"
+  ]
+ },
+ "D04": {
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#2a4fb0",
+   "border": "#1c3f8c",
+   "rows": 3,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "underground",
+  "note": "Original IND trim line: ultramarine blue with cobalt blue border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "wall",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "section"
+  ]
+ },
+ "D05": {
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#6b3f7a",
+   "border": "#5a2a55",
+   "rows": 3,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "underground",
+  "note": "Original IND trim line: grape with plum border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "wall",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "section"
+  ]
+ },
+ "D06": {
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#8a1f33",
+   "border": "#111111",
+   "rows": 2,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "underground",
+  "note": "Original IND trim line: claret red with black border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "wall",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "section"
+  ]
+ },
+ "D07": {
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#8a1f33",
+   "border": "#111111",
+   "rows": 3,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W d P x P u W",
+  "express": [],
+  "structure": "underground",
+  "note": "Original IND trim line: claret red with black border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "wall",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "section"
+  ]
+ },
+ "D08": {
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#eab220",
+   "border": "#111111",
+   "rows": 2,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "underground",
+  "note": "Original IND trim line: deep yellow with black border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "wall",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "section"
+  ]
+ },
+ "D09": {
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#e5792b",
+   "border": "#111111",
+   "rows": 2,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "underground",
+  "note": "Original IND trim line: spanish orange with black border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "wall",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "section"
+  ]
+ },
+ "D10": {
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#e5792b",
+   "border": "#111111",
+   "rows": 2,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "underground",
+  "note": "Original IND trim line: spanish orange with black border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "wall",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "section"
+  ]
+ },
+ "D11": {
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#d2a62c",
+   "border": "#111111",
+   "rows": 2,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "underground",
+  "note": "Original IND trim line: mustard yellow with black border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "wall",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "section"
+  ]
+ },
+ "D12": {
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#eab220",
+   "border": "#111111",
+   "rows": 2,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "underground",
+  "note": "Original IND trim line: deep yellow with black border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "wall",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "section"
+  ]
+ },
+ "D13": {
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#eab220",
+   "border": "#111111",
+   "rows": 2,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W d P x P u W",
+  "express": [],
+  "structure": "underground",
+  "note": "Original IND trim line: deep yellow with black border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "wall",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "section"
+  ]
+ },
+ "D14": {
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#5b3a8e",
+   "border": "#111111",
+   "rows": null,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W d P x W",
+  "express": [],
+  "structure": "underground",
+  "note": "Original IND trim line: royal purple with black border (1930s scheme; a later renovation could differ). Rest of platform not researched. Section shows one of two levels.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "wall",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "section"
+  ]
+ },
+ "D15": {
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#c8102e",
+   "border": "#4a2c1d",
+   "rows": 3,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W d P D c U P u W",
+  "express": [
+   "B",
+   "D"
+  ],
+  "structure": "underground",
+  "note": "Original IND trim line: scarlet red with dark brown border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "wall",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "section"
+  ]
+ },
+ "D16": {
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#c8102e",
+   "border": "#4a2c1d",
+   "rows": 3,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W d P D c U P u W",
+  "express": [
+   "B",
+   "D"
+  ],
+  "structure": "underground",
+  "note": "Original IND trim line: scarlet red with dark brown border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "wall",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "section"
+  ]
+ },
+ "D17": {
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#eab220",
+   "border": "#c08a1e",
+   "rows": 3,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W d P D c U P u W",
+  "express": [
+   "B",
+   "D"
+  ],
+  "structure": "underground",
+  "note": "Original IND trim line: deep yellow with yellow ochre border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "wall",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "section"
+  ]
+ },
+ "D18": {
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#5fae6e",
+   "border": "#17824a",
+   "rows": 2,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W P d c u P W",
+  "express": [],
+  "structure": "underground",
+  "note": "Original IND trim line: medium light green with true green border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "wall",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "section"
+  ]
+ },
+ "D19": {
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#5fae6e",
+   "border": "#17824a",
+   "rows": 2,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W P d c u P W",
+  "express": [],
+  "structure": "underground",
+  "note": "Original IND trim line: medium light green with true green border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "wall",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "section"
+  ]
+ },
+ "D20": {
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#4c9a3f",
+   "border": "#24603a",
+   "rows": 2,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W d P D c U P u W",
+  "express": [
+   "B",
+   "D"
+  ],
+  "structure": "underground",
+  "note": "Original IND trim line: grass green with chrome green border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "wall",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "section"
+  ]
+ },
+ "D21": {
+  "platform_width": null,
+  "wall": null,
+  "band": {
+   "color": "#1f4fbf",
+   "border": "#111111",
+   "rows": 3,
+   "style": "solid"
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W d P D c U P u W",
+  "express": [
+   "B",
+   "D"
+  ],
+  "structure": "underground",
+  "note": "Original IND trim line: royal blue with black border (1930s scheme; a later renovation could differ). Rest of platform not researched.",
+  "sources": [
+   "https://nycsubway.org/wiki/IND_Station_Tile_Colors"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "wall",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "section"
+  ]
+ },
+ "D22": {
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "section": "W P d c u P W",
+  "express": [],
+  "structure": "underground",
+  "note": "Not researched: appearance unknown.",
+  "sources": [
+   "none: no page read (fetch budget exhausted); section is model background knowledge"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "features",
+   "wall",
+   "band",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "section"
+  ]
+ }
+}

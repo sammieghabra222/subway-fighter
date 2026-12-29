@@ -1,0 +1,981 @@
+{
+ "201": {
+  "section": "W X d P u X W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "full",
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": {
+   "kind": null,
+   "color": "#e8dfc0",
+   "height": null
+  },
+  "surroundings": null,
+  "art": [
+   {
+    "where": "windscreen",
+    "desc": "Permanent Residents and Visitors, faceted glass of city birds (Alfredo Ceibal)",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Terminal: one island in use between two disused side platforms with green-and-cream windscreens (some mesh windows); canopied almost full length; faceted glass birds art. Tracks end at bumper blocks.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://subwaynut.com/irt/241n2/index.php",
+   "https://en.wikipedia.org/wiki/Wakefield%E2%80%93241st_Street_station"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "surroundings"
+  ]
+ },
+ "204": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": {
+   "kind": null,
+   "color": "#e8dfc0",
+   "height": null
+  },
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Cream windscreens with green trim lines and mesh windows; exposed platform ends with low black fence and white lampposts.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://subwaynut.com/irt/nereidn2/index.php"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "canopy",
+   "surroundings"
+  ]
+ },
+ "205": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": {
+   "kind": null,
+   "color": "#e8dfc0",
+   "height": null
+  },
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Canopy over the middle of each platform with cream windscreens and green accents; exposed ends with white lampposts.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://subwaynut.com/irt/233n2/index.php"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "surroundings"
+  ]
+ },
+ "206": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": {
+   "kind": null,
+   "color": "#e8dfc0",
+   "height": null
+  },
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "225 St: three-track elevated local stop with two side platforms, renovated 2005. Windscreen colour inferred from the 233 St page (green and cream on renovated White Plains Road stations).",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://subwaynut.com/irt/233n2/index.php"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "canopy",
+   "surroundings",
+   "windscreen"
+  ]
+ },
+ "207": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": {
+   "kind": null,
+   "color": "#e8dfc0",
+   "height": null
+  },
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "219 St: three-track elevated local stop with two side platforms, renovated 2005. Windscreen colour inferred from the 233 St page (green and cream on renovated White Plains Road stations).",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://subwaynut.com/irt/233n2/index.php"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "canopy",
+   "surroundings",
+   "windscreen"
+  ]
+ },
+ "209": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": {
+   "kind": null,
+   "color": "#e8dfc0",
+   "height": null
+  },
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Burke Av: three-track elevated local stop with two side platforms, renovated 2005. Windscreen colour inferred from the 233 St page (green and cream on renovated White Plains Road stations).",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://subwaynut.com/irt/233n2/index.php"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "canopy",
+   "surroundings",
+   "windscreen"
+  ]
+ },
+ "210": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": {
+   "kind": null,
+   "color": "#e8dfc0",
+   "height": null
+  },
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Allerton Av: three-track elevated local stop with two side platforms, renovated 2005. Windscreen colour inferred from the 233 St page (green and cream on renovated White Plains Road stations).",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://subwaynut.com/irt/233n2/index.php"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "canopy",
+   "surroundings",
+   "windscreen"
+  ]
+ },
+ "212": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": {
+   "kind": null,
+   "color": "#e8dfc0",
+   "height": null
+  },
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Bronx Park East: three-track elevated local stop with two side platforms, renovated 2005. Windscreen colour inferred from the 233 St page (green and cream on renovated White Plains Road stations).",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://subwaynut.com/irt/233n2/index.php"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "canopy",
+   "surroundings",
+   "windscreen"
+  ]
+ },
+ "208": {
+  "section": "W d P x P u W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": {
+   "kind": null,
+   "color": "#e8dfc0",
+   "height": null
+  },
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Two island platforms around three tracks, renovated 2005; disused 3rd Av El level below. Windscreen colour inferred from the line-wide green-and-cream scheme.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://subwaynut.com/irt/233n2/index.php"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "canopy",
+   "surroundings",
+   "windscreen"
+  ]
+ },
+ "211": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": {
+   "kind": null,
+   "color": "#e8dfc0",
+   "height": null
+  },
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Windscreens run along most of both side platforms; renovated 2005. Colour inferred from the line-wide green-and-cream scheme.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line",
+   "https://subwaynut.com/irt/233n2/index.php"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "canopy",
+   "surroundings",
+   "windscreen.color"
+  ]
+ },
+ "213": {
+  "section": "W d P x P u W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Two island platforms and three tracks, the centre one for shuttles and special service; station house restored 2013.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "canopy",
+   "windscreen",
+   "surroundings"
+  ]
+ },
+ "214": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Very high elevated station with two side platforms, reached by escalators.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "canopy",
+   "windscreen",
+   "surroundings"
+  ]
+ },
+ "215": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [
+   "curved"
+  ],
+  "note": "Three-track side-platform station on a curve with a wide platform gap.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "canopy",
+   "windscreen",
+   "surroundings"
+  ]
+ },
+ "216": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Three-track elevated station with two side platforms; heaters and a wooden mezzanine below.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "canopy",
+   "windscreen",
+   "surroundings"
+  ]
+ },
+ "217": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": {
+   "kind": null,
+   "color": null,
+   "height": "full"
+  },
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Similar to Prospect Av: full-length windscreens, canopy at the middle; glass block elevator towers.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "surroundings",
+   "canopy",
+   "windscreen"
+  ]
+ },
+ "218": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": null,
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Three-track elevated station with two side platforms, metal canopy and metal mezzanine, rebuilt in 1992 after a fire.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+  ],
+  "unverified": [
+   "art",
+   "canopy.cover",
+   "columns",
+   "floor",
+   "platform_width",
+   "surroundings",
+   "windscreen"
+  ]
+ },
+ "219": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": {
+   "kind": null,
+   "color": null,
+   "height": "full"
+  },
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Three tracks, two side platforms with full-length windscreens and centre canopies.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "surroundings"
+  ]
+ },
+ "220": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "elevated",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": {
+   "cover": "center",
+   "color": null,
+   "posts": null,
+   "style": null
+  },
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Three-track side-platform station with canopy only at the station house.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "windscreen",
+   "surroundings",
+   "canopy.cover"
+  ]
+ },
+ "221": {
+  "section": "W P d c u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": {
+   "tile": null,
+   "color": null,
+   "rough": false
+  },
+  "band": {
+   "color": "#7a1f22",
+   "border": null,
+   "rows": null,
+   "style": null
+  },
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Fully renovated wall platforms with platform-level fare control; red and green/grey tile with a dark red upper border.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "wall",
+   "section"
+  ]
+ },
+ "222": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": {
+   "kind": "vault",
+   "color": null
+  },
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [
+   "high_ceiling",
+   "lower_level"
+  ],
+  "note": "Original lower level of the 149 St-Grand Concourse complex (Mott Av), with a high rounded ceiling and low crossovers at the platform ends.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "wall",
+   "band",
+   "tablet",
+   "caption",
+   "plaque",
+   "section"
+  ]
+ },
+ "224": {
+  "section": "W P d x u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": {
+   "desc": "terra cotta cartouche with station number",
+   "text": "135",
+   "colors": []
+  },
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Three tracks and two side platforms; new name tablet and \"135\" terra cotta cartouches.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "wall",
+   "band",
+   "tablet",
+   "caption",
+   "ceiling"
+  ]
+ },
+ "225": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": {
+   "desc": "terra cotta cartouche with station number",
+   "text": "125",
+   "colors": []
+  },
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Two side platforms; new name tablet and some original \"125\" terra cotta cartouches.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "wall",
+   "band",
+   "tablet",
+   "caption",
+   "ceiling"
+  ]
+ },
+ "226": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": {
+   "desc": "terra cotta cartouche with station number",
+   "text": "116",
+   "colors": []
+  },
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "platform_wall",
+    "desc": "mosaics on Harlem history",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Two side platforms; 1998 renovation with new wall tile, restored \"116\" terra cotta cartouches and mosaics on Harlem history.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "wall",
+   "band",
+   "tablet",
+   "caption",
+   "ceiling",
+   "art"
+  ]
+ },
+ "227": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [
+   {
+    "where": "platform_wall",
+    "desc": "Message from Malcolm (Malcolm X tribute artwork)",
+    "colors": []
+   }
+  ],
+  "features": [],
+  "note": "Renovated two-track island platform with the artwork Message from Malcolm.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "wall",
+   "band",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling",
+   "art"
+  ]
+ },
+ "301": {
+  "section": "W d P u W",
+  "express": [],
+  "structure": "atgrade",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": [
+   "yard"
+  ],
+  "art": [],
+  "features": [],
+  "note": "Surface-level terminal with a single island platform beside Lenox Yard, opened 1968.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "canopy",
+   "windscreen"
+  ]
+ },
+ "302": {
+  "section": "W P d u P W",
+  "express": [],
+  "structure": "underground",
+  "platform_width": null,
+  "wall": null,
+  "band": null,
+  "tablet": null,
+  "caption": null,
+  "plaque": null,
+  "columns": null,
+  "ceiling": null,
+  "floor": null,
+  "canopy": null,
+  "windscreen": null,
+  "surroundings": null,
+  "art": [],
+  "features": [],
+  "note": "Two short side platforms; the only fare control is on the southbound side, northbound has just a high exit.",
+  "sources": [
+   "https://www.nycsubway.org/wiki/IRT_White_Plains_Road_Line"
+  ],
+  "unverified": [
+   "platform_width",
+   "columns",
+   "floor",
+   "art",
+   "wall",
+   "band",
+   "tablet",
+   "caption",
+   "plaque",
+   "ceiling"
+  ]
+ }
+}
