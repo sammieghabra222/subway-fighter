@@ -22,6 +22,8 @@ export const CAST = [
   ['female_adult_12', 3],
   ['female_adult_15', 4],
 ];
+// Riders with a lot to say. They are kept out of CAST so nobody ordinary is ever dressed as one; src/manic.js runs them.
+export const RIDERS = ['prophet', 'maestro', 'dispatcher', 'king', 'manager', 'birdlady'];
 const models = {},
   clips = {},
   meta = {};
@@ -36,9 +38,9 @@ export const turn = (a, b, k) => {
 };
 
 export async function loadPeople(progress) {
-  const [aj, ab] = await Promise.all([json('anims.json'), bytes('anims.bin')]);
+  const packs = await Promise.all(['anims', 'riders'].map(async (n) => [await json(n + '.json'), await bytes(n + '.bin')]));
   const key = (b) => b.replace(/ /g, '_');
-  for (const c of aj.clips) {
+  for (const [c, aj, ab] of packs.flatMap(([j, b]) => j.clips.map((c) => [c, j, b]))) {
     const times = Float32Array.from({ length: c.N + 1 }, (_, i) => i / c.fps),
       n = c.bones.length;
     const p = new Float32Array(ab, c.p, c.N * 3),
@@ -60,11 +62,12 @@ export async function loadPeople(progress) {
   }
   const L = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
   let done = 0;
+  const all = [...CAST, ...RIDERS.map((n) => ['rider_' + n])];
   await Promise.all(
-    CAST.map(async ([n]) => {
+    all.map(async ([n]) => {
       const g = await L.parseAsync(await bytes(`people/${n}.glb`), '');
       models[n] = g.scene;
-      progress?.(++done / CAST.length);
+      progress?.(++done / all.length);
     }),
   );
 }
@@ -150,6 +153,8 @@ export function makeModel(name) {
   });
   return { o, bones };
 }
+
+export const gait = (n) => meta[n]?.speed || 1; // metres a second at normal playback
 
 let uid = 0;
 export class Person {

@@ -1,3 +1,4 @@
+# Lines for the ranting riders are in src/rants.json and spoken by riders_say.py
 import json,re,sys,os,subprocess,numpy as np
 from concurrent.futures import ThreadPoolExecutor
 D=json.load(open('/tmp/w/lines.json'));S=D['stops']

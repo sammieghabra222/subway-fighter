@@ -1,7 +1,9 @@
 import { NodeIO } from '@gltf-transform/core';
 import { execFileSync } from 'child_process';
 import fs from 'fs';
-const names = fs.readFileSync('/tmp/w/anims.txt', 'utf8').trim().split('\n');
+// node anim.mjs [list of clips] [name of the pack to write]
+const [, , list = '/tmp/w/anims.txt', pack = 'anims'] = process.argv;
+const names = fs.readFileSync(list, 'utf8').trim().split('\n');
 const io = new NodeIO();
 const FPS = 20,
   idx = [],
@@ -108,6 +110,6 @@ for (const f of names) {
 const B = [...new Set(idx.flatMap((x) => x.bones))];
 idx.forEach((x) => (x.bones = x.bones.map((b) => B.indexOf(b))));
 fs.mkdirSync('out', { recursive: true });
-fs.writeFileSync('out/anims.bin', Buffer.concat(bufs));
-fs.writeFileSync('out/anims.json', JSON.stringify({ bones: B, clips: idx }));
+fs.writeFileSync(`out/${pack}.bin`, Buffer.concat(bufs));
+fs.writeFileSync(`out/${pack}.json`, JSON.stringify({ bones: B, clips: idx }));
 console.log(off >> 10, 'KB');

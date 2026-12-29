@@ -180,6 +180,8 @@ function start(route, force = {}) {
       },
       msg: say,
       combo,
+      // what the ranting riders shout, unless an announcement is on screen
+      rant: (t, s) => performance.now() > (cap.busy || 0) && (cap(t, s), (cap.busy = 0)),
     });
   player.people = dir.people;
   G = {
@@ -293,6 +295,7 @@ let byId = {};
 const mute = new Proxy({}, { get: (_, k) => (k === 'c' ? null : () => {}) }); // stands in when the browser gives us no audio
 const cap = (t, s) => {
   $('cap').textContent = t;
+  cap.busy = performance.now() + s * 1000;
   clearTimeout(cap.t);
   cap.t = setTimeout(() => ($('cap').textContent = ''), s * 1000 + 400);
 };
