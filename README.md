@@ -4,7 +4,9 @@ A first-person fighting game set on the New York City subway. Pick a line, get o
 
 ## Play
 
-`npm install`, then `npm run dev` and open the address it prints. `npm run single` packs everything into `release/Subway Fighter.html`, which opens with a double-click in Chrome or Safari.
+Play it at https://subway-fighter.amplify.app (desktop). Every push to `main` is built and published there by AWS Amplify (`amplify.yml`).
+
+To run it yourself: `npm install`, then `npm run dev` and open the address it prints. `npm run single` packs everything into `release/Subway Fighter.html`, which opens with a double-click in Chrome or Safari.
 
 ## Where things are
 
