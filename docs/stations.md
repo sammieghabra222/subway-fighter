@@ -1,0 +1,372 @@
+# What is not confirmed about each station
+
+Each line names the details that no text or photo settled. The game draws those parts plain.
+
+- Van Cortlandt Park-242 St (101): platform_width
+- 238 St (103): canopy.style
+- 231 St (104): canopy.style, windscreen.kind
+- Marble Hill-225 St (106): canopy.style, windscreen.kind
+- 215 St (107): canopy.style, windscreen.kind, canopy.posts
+- 207 St (108): canopy.style
+- 191 St (110): band.rows, ceiling, tablet.bg, tablet.border, tablet.fg
+- 181 St (111): band.rows, plaque.text
+- 168 St-Washington Hts (112): band.rows, plaque.text
+- 157 St (113): band.rows
+- 145 St (114): band.rows
+- 137 St-City College (115): band.border
+- 116 St-Columbia University (117): band.rows, tablet.bg
+- Cathedral Pkwy (110 St) (118): band.rows
+- 96 St (120): band.rows, tablet.fg
+- 86 St (121): tablet, band.rows
+- 79 St (122): tablet.bg, tablet.border, tablet.fg, band.rows
+- 72 St (123): band.rows, tablet, caption
+- 66 St-Lincoln Center (124): tablet.fg, band.rows
+- 59 St-Columbus Circle (125): band.rows
+- 50 St (126): tablet.bg, tablet.fg, band.rows
+- Times Sq-42 St (127): band.rows, tablet
+- 34 St-Penn Station (128): tablet, art
+- 28 St (129): band.rows
+- 23 St (130): band.rows
+- 18 St (131): band.rows
+- 14 St (132): band.rows, tablet, caption
+- Christopher St-Stonewall (133): band.rows
+- Houston St (134): band.rows
+- Canal St (135): band.rows, tablet.bg, tablet.border, tablet.fg
+- Franklin St (136): band.rows
+- Chambers St (137): tablet, caption
+- WTC Cortlandt (138): band
+- Rector St (139): band.rows
+- South Ferry (142): caption, plaque, band.rows
+- Wakefield-241 St (201): platform_width, surroundings, canopy.style
+- Nereid Av (204): platform_width, canopy, surroundings, canopy.cover, tablet
+- 233 St (205): platform_width
+- 225 St (206): platform_width, surroundings
+- 219 St (207): platform_width
+- Gun Hill Rd (208): platform_width, art, windscreen
+- Burke Av (209): platform_width
+- Allerton Av (210): platform_width
+- Bronx Park East (212): platform_width, canopy.color
+- E 180 St (213): art
+- West Farms Sq-E Tremont Av (214): platform_width
+- 174 St (215): platform_width
+- Freeman St (216): platform_width, columns, windscreen, tablet
+- Intervale Av (218): platform_width, art
+- Prospect Av (219): platform_width
+- Jackson Av (220): platform_width
+- 3 Av-149 St (221): platform_width, tablet, caption, plaque, wall.tile, columns.between
+- 149 St-Hostos (222): platform_width, art, band, caption, ceiling.color, columns.between
+- 135 St (224): platform_width, caption
+- 125 St (225): platform_width, caption
+- 116 St (226): platform_width, band, tablet, caption, wall.tile
+- 110 St-Malcolm X Plaza (227): platform_width, band, tablet, caption, plaque, wall.tile
+- Park Place (228): tablet
+- Fulton St (229): caption
+- Wall St (230): band, tablet
+- Clark St (231): band, tablet, wall
+- Hoyt St (233): platform_width, tablet
+- Nevins St (234): band, tablet
+- Atlantic Av-Barclays Ctr (235): platform_width, floor
+- Grand Army Plaza (237): band, tablet
+- Eastern Pkwy-Brooklyn Museum (238): platform_width
+- Franklin Av-Medgar Evers College (239): tablet
+- President St-Medgar Evers College (241): tablet, wall
+- Sterling St (242): platform_width, wall
+- Winthrop St (243): platform_width
+- Church Av (244): platform_width, wall
+- Beverly Rd (245): platform_width, tablet
+- Newkirk Av-Little Haiti (246): platform_width, tablet, wall
+- Flatbush Av-Brooklyn College (247): platform_width, tablet
+- Nostrand Av (248): platform_width, tablet
+- Kingston Av (249): platform_width, tablet
+- Crown Hts-Utica Av (250): art, platform_width, tablet, wall
+- Sutter Av-Rutland Rd (251): platform_width, art
+- Saratoga Av (252): platform_width, art
+- Rockaway Av (253): platform_width, art
+- Junius St (254): platform_width, art
+- Pennsylvania Av (255): platform_width, art
+- Van Siclen Av (256): floor, platform_width, art
+- Harlem-148 St (301): platform_width, columns, art, columns.where, wall, tablet
+- 145 St (302): platform_width, wall, band, caption, tablet.bg
+- Woodlawn (401): platform_width
+- Mosholu Pkwy (402): platform_width, canopy.style
+- Bedford Park Blvd-Lehman College (405): platform_width
+- Kingsbridge Rd (406): platform_width, columns, canopy.style
+- Fordham Rd (407): platform_width, canopy.style
+- 183 St (408): platform_width
+- Burnside Av (409): platform_width
+- 176 St (410): platform_width
+- Mt Eden Av (411): platform_width
+- 170 St (412): platform_width
+- 167 St (413): platform_width, columns, canopy.style
+- 161 St-Yankee Stadium (414): platform_width, columns, canopy.style, canopy.color
+- 149 St-Hostos (415): band.color, band.border, wall.tile, tablet.border
+- 138 St-Grand Concourse (416): platform_width, wall.tile
+- Fulton St (418): platform_width, band.border
+- Wall St (419): platform_width, band.border
+- Bowling Green (420): platform_width
+- Eastchester-Dyre Av (501): platform_width, surroundings
+- Baychester Av (502): platform_width, canopy.color, canopy.style
+- Gun Hill Rd (503): platform_width, columns.color, columns.spacing
+- Pelham Pkwy (504): platform_width, tablet.border
+- Morris Park (505): platform_width, columns.color, columns.spacing, canopy.posts
+- Pelham Bay Park (601): canopy, windscreen
+- Buhre Av (602): features
+- Zerega Av (606): surroundings
+- Castle Hill Av (607): surroundings
+- St Lawrence Av (609): surroundings
+- Hunts Point Av (613): wall, floor.kind
+- E 143 St-St Mary's St (616): wall, band.color, band.border, tablet.bg, ceiling.kind, floor.kind
+- Cypress Av (617): band.border
+- Brook Av (618): columns.between
+- 3 Av-138 St (619): wall.tile, tablet
+- 125 St (621): platform_width, tablet, band.color, band.border, wall.tile
+- 116 St (622): platform_width
+- 103 St (624): platform_width
+- 96 St (625): platform_width
+- 86 St (626): platform_width
+- 77 St (627): platform_width
+- 68 St-Hunter College (628): platform_width, floor, wall.tile
+- 59 St (629): tablet.bg, tablet.border, tablet.fg
+- Grand Central-42 St (631): ceiling
+- 33 St (632): platform_width, band.border, tablet.bg, tablet.border, tablet.fg
+- 28 St (633): platform_width, tablet.bg, tablet.border, tablet.fg
+- 23 St-Baruch College (634): platform_width, tablet.border
+- Astor Pl (636): platform_width, band.border, tablet.border
+- Bleecker St (637): platform_width, band.border
+- Spring St (638): platform_width, band.border
+- Brooklyn Bridge-City Hall (640): tablet.style, tablet.bg, tablet.border, tablet.fg
+- Flushing-Main St (701): wall.tile, band
+- Mets-Willets Point (702): windscreen
+- 111 St (705): canopy.color, canopy.posts, windscreen.color, windscreen.kind
+- Junction Blvd (707): windscreen
+- 61 St-Woodside (712): canopy
+- Queensboro Plaza (718): windscreen
+- Hunters Point Av (720): columns.between
+- Grand Central-42 St (723): band, platform_width, tablet, wall.tile
+- 5 Av (724): wall.tile, tablet
+- Times Sq-42 St (725): band.color, tablet
+- 34 St-Hudson Yards (726): band
+- Grand Central-42 St (901): band.color
+- Times Sq-42 St (902): band, columns.between, tablet, wall.tile
+- Inwood-207 St (A02): platform_width, wall
+- Dyckman St (A03): platform_width, wall.tile
+- 190 St (A05): platform_width
+- 181 St (A06): art.colors, platform_width
+- 175 St (A07): platform_width
+- 168 St (A09): platform_width
+- 163 St-Amsterdam Av (A10): art.colors, platform_width
+- 155 St (A11): platform_width
+- 145 St (A12): platform_width
+- 135 St (A14): platform_width
+- 125 St (A15): ceiling.color, platform_width, wall.tile
+- 116 St (A16): platform_width
+- Cathedral Pkwy (110 St) (A17): art.colors, platform_width
+- 103 St (A18): platform_width
+- 96 St (A19): platform_width
+- 86 St (A20): art, art.colors, platform_width
+- 81 St-Museum of Natural History (A21): art.colors, ceiling, platform_width, wall.tile
+- 72 St (A22): platform_width
+- 59 St-Columbus Circle (A24): platform_width
+- 50 St (A25): platform_width
+- 42 St-Port Authority Bus Terminal (A27): ceiling, columns, floor, platform_width
+- 34 St-Penn Station (A28): platform_width, wall.tile
+- 23 St (A30): platform_width
+- 14 St (A31): platform_width, tablet, wall.tile
+- W 4 St-Wash Sq (A32): platform_width, wall.tile
+- Spring St (A33): platform_width
+- Canal St (A34): platform_width, tablet.bg, tablet.border, wall.tile
+- Chambers St (A36): platform_width
+- Fulton St (A38): band.border, caption.style
+- High St (A40): wall, wall.tile
+- Jay St-MetroTech (A41): platform_width, columns.where
+- Lafayette Av (A43): band.rows
+- Clinton-Washington Avs (A44): band.rows
+- Franklin Av (A45): band.rows, platform_width
+- Nostrand Av (A46): columns.where, columns.color
+- Utica Av (A48): band.rows
+- Broadway Junction (A51): art, band.rows, caption, platform_width
+- 80 St (A59): art
+- 88 St (A60): art
+- Rockaway Blvd (A61): art
+- 104 St (A63): art
+- 111 St (A64): art
+- Ozone Park-Lefferts Blvd (A65): platform_width
+- Roosevelt Island (B06): tablet, caption
+- Lexington Av/63 St (B08): tablet
+- 57 St (B10): tablet, band
+- 62 St (B16): windscreen, canopy.cover
+- Norwood-205 St (D01): tablet
+- Bedford Park Blvd (D03): tablet
+- Kingsbridge Rd (D04): tablet, caption
+- Fordham Rd (D05): caption
+- 182-183 Sts (D06): columns.between
+- Tremont Av (D07): tablet.text, tablet.bg, caption, wall.tile
+- 174-175 Sts (D08): columns.between
+- 161 St-Yankee Stadium (D11): tablet, caption, columns.between
+- 145 St (D13): tablet
+- 7 Av (D14): tablet, caption
+- 47-50 Sts-Rockefeller Ctr (D15): tablet, caption, floor, wall.tile
+- 42 St-Bryant Pk (D16): tablet
+- 34 St-Herald Sq (D17): tablet, caption
+- W 4 St-Wash Sq (D20): tablet, caption.text
+- Broadway-Lafayette St (D21): tablet
+- Grand St (D22): tablet
+- Prospect Park (D26): platform_width
+- Parkside Av (D27): platform_width, ceiling
+- Church Av (D28): platform_width, tablet, band
+- Beverley Rd (D29): platform_width, band, tablet
+- Cortelyou Rd (D30): platform_width, tablet
+- Newkirk Plaza (D31): platform_width
+- Avenue H (D32): platform_width
+- Avenue J (D33): platform_width
+- Avenue M (D34): platform_width
+- Kings Hwy (D35): platform_width, windscreen
+- Avenue U (D37): platform_width
+- Neck Rd (D38): platform_width
+- Sheepshead Bay (D39): platform_width
+- Brighton Beach (D40): platform_width
+- Ocean Pkwy (D41): platform_width, windscreen
+- W 8 St-NY Aquarium (D42): canopy.style
+- Coney Island-Stillwell Av (D43): windscreen
+- World Trade Center (E01): tablet, art
+- Jamaica-179 St (F01): tablet
+- Kew Gardens-Union Tpke (F06): tablet
+- 5 Av/53 St (F12): tablet, caption, columns
+- 2 Av (F14): tablet, art
+- East Broadway (F16): tablet
+- York St (F18): caption, tablet
+- Bergen St (F20): platform_width
+- Carroll St (F21): platform_width
+- Smith-9 Sts (F22): band, canopy.style
+- 4 Av-9 St (F23): tablet.text
+- 7 Av (F24): tablet
+- 15 St-Prospect Park (F25): platform_width
+- Fort Hamilton Pkwy (F26): platform_width
+- Church Av (F27): platform_width, tablet
+- Ditmas Av (F29): platform_width
+- 18 Av (F30): platform_width
+- Avenue I (F31): platform_width
+- Bay Pkwy (F32): platform_width
+- Avenue N (F33): platform_width
+- Avenue P (F34): platform_width, canopy, columns
+- Kings Hwy (F35): platform_width
+- Avenue U (F36): platform_width
+- Avenue X (F38): platform_width
+- Neptune Av (F39): platform_width
+- Jamaica Center-York College (G05): band, caption, tablet
+- Sutphin Blvd-Archer Av-JFK Airport (G06): caption, tablet
+- Jamaica-Van Wyck (G07): band, caption
+- Forest Hills-71 Av (G08): tablet
+- Woodhaven Blvd (G11): caption
+- Jackson Hts-Roosevelt Av (G14): tablet
+- Queens Plaza (G21): tablet
+- Court Sq (G22): tablet
+- 21 St (G24): platform_width, tablet
+- Greenpoint Av (G26): platform_width
+- Nassau Av (G28): platform_width
+- Metropolitan Av (G29): caption, columns.between
+- Broadway (G30): platform_width
+- Flushing Av (G31): platform_width
+- Myrtle-Willoughby Avs (G32): platform_width
+- Bedford-Nostrand Avs (G33): platform_width, tablet
+- Classon Av (G34): platform_width
+- Clinton-Washington Avs (G35): platform_width
+- Fulton St (G36): platform_width
+- Aqueduct-N Conduit Av (H02): platform_width, canopy, canopy.color, canopy.posts, canopy.style
+- Howard Beach-JFK Airport (H03): platform_width, columns, surroundings, canopy.posts
+- Broad Channel (H04): canopy.color, canopy.posts, canopy.style
+- Beach 67 St (H06): platform_width, canopy, art, structure
+- Beach 60 St (H07): platform_width, canopy, art, canopy.cover
+- Beach 44 St (H08): platform_width, canopy, art, canopy.color, canopy.posts, canopy.style
+- Beach 36 St (H09): platform_width, art
+- Beach 25 St (H10): platform_width, canopy, art, canopy.cover
+- Far Rockaway-Mott Av (H11): platform_width
+- Beach 90 St (H12): platform_width, art, structure, canopy.cover
+- Beach 98 St (H13): platform_width, art, canopy.cover
+- Beach 105 St (H14): platform_width, canopy, art
+- 121 St (J12): platform_width
+- 104 St (J14): platform_width
+- Woodhaven Blvd (J15): platform_width
+- 85 St-Forest Pkwy (J16): platform_width, art
+- 75 St-Elderts Ln (J17): platform_width
+- Cypress Hills (J19): platform_width
+- Crescent St (J20): canopy.style, canopy.color, columns
+- Norwood Av (J21): platform_width, columns, art
+- Cleveland St (J22): platform_width, columns, canopy.color
+- Van Siclen Av (J23): platform_width, columns, canopy.posts, art
+- Alabama Av (J24): platform_width, columns
+- Broadway Junction (J27): platform_width, windscreen, tablet, art
+- Chauncey St (J28): platform_width, art
+- Halsey St (J29): platform_width
+- Gates Av (J30): platform_width
+- Kosciuszko St (J31): platform_width, canopy.cover
+- 8 Av (L01): platform_width, tablet, floor, art
+- 6 Av (L02): platform_width, tablet, columns, floor, art
+- 14 St-Union Sq (L03): platform_width, tablet
+- 3 Av (L05): platform_width
+- 1 Av (L06): platform_width
+- Bedford Av (L08): platform_width, tablet
+- Lorimer St (L10): platform_width, band, art, plaque
+- Graham Av (L11): platform_width, features, plaque
+- Grand St (L12): platform_width, plaque
+- Montrose Av (L13): platform_width
+- Morgan Av (L14): platform_width
+- DeKalb Av (L16): platform_width, tablet.text, tablet.bg, tablet.border, tablet.fg
+- Myrtle-Wyckoff Avs (L17): platform_width, art, plaque
+- Halsey St (L19): platform_width, floor, columns.color
+- Wilson Av (L20): platform_width
+- Bushwick Av-Aberdeen St (L21): platform_width, tablet.text
+- Broadway Junction (L22): platform_width, canopy.style, art, features
+- Atlantic Av (L24): platform_width, windscreen, art, canopy.style
+- Sutter Av (L25): platform_width
+- Livonia Av (L26): platform_width, art
+- New Lots Av (L27): platform_width, columns, canopy.color, canopy.style
+- East 105 St (L28): canopy.color, canopy.posts, canopy.style
+- Canarsie-Rockaway Pkwy (L29): platform_width, art
+- Middle Village-Metropolitan Av (M01): platform_width, tablet
+- Forest Av (M05): platform_width
+- Seneca Av (M06): platform_width
+- Myrtle-Wyckoff Avs (M08): platform_width, canopy, windscreen, tablet, art
+- Knickerbocker Av (M09): platform_width
+- Central Av (M10): platform_width
+- Myrtle Av (M11): platform_width
+- Flushing Av (M12): platform_width
+- Lorimer St (M13): platform_width
+- Hewes St (M14): platform_width, art
+- Marcy Av (M16): platform_width
+- Delancey St-Essex St (M18): platform_width
+- Bowery (M19): platform_width, tablet
+- Canal St (M20): platform_width, tablet
+- Chambers St (M21): platform_width
+- Broad St (M23): platform_width, art
+- 8 Av (N02): wall
+- Fort Hamilton Pkwy (N03): platform_width
+- New Utrecht Av (N04): platform_width
+- Bay Pkwy (N07): platform_width
+- Canal St (Q01): platform_width, tablet
+- Astoria-Ditmars Blvd (R01): columns
+- Astoria Blvd (R03): columns
+- 57 St-7 Av (R14): band, tablet
+- Times Sq-42 St (R16): platform_width, tablet
+- 34 St-Herald Sq (R17): platform_width, tablet
+- 14 St-Union Sq (R20): tablet
+- Canal St (R23): platform_width
+- Cortlandt St (R25): platform_width
+- Whitehall St-South Ferry (R27): band, tablet
+- Court St (R28): platform_width, tablet.bg, tablet.border, tablet.fg, tablet.text
+- DeKalb Av (R30): platform_width, section
+- 4 Av-9 St (R33): platform_width
+- Prospect Av (R34): platform_width
+- 25 St (R35): platform_width, tablet.text
+- 45 St (R39): tablet.text
+- 53 St (R40): section
+- 59 St (R41): band.color, tablet.bg, tablet.fg, wall.tile
+- Bay Ridge Av (R42): tablet.text
+- 86 St (R44): wall.tile
+- Bay Ridge-95 St (R45): band.border, tablet.bg, tablet.fg
+- Franklin Av (S01): columns
+- Park Pl (S03): platform_width
+- Botanic Garden (S04): canopy
+- New Dorp (S22): canopy.color
+- Jefferson Av (S24): canopy.color
+- St George (S31): platform_width, section, surroundings, windscreen

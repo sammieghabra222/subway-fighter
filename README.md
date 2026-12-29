@@ -10,7 +10,7 @@ To run it yourself: `npm install`, then `npm run dev` and open the address it pr
 
 ## Where things are
 
-- `src/fleet.js`: which cars run on each line, seat colors and layout, and which stations are above ground (the above-ground list was written by hand)
+- `src/fleet.js`: which cars run on each line, seat colors and layout
 - `src/car.js`: car interiors, except the newer numbered-line cars (2, 4, 5, 7), which are in `src/ntt.js`: `ntt-shell.js` (walls, ceiling, windows), `ntt-fit.js` (seats, poles, doors) and `ntt-prints.js` (strip maps, LED sign, ads, stickers). `src/world.js`: tunnels, elevated track, stations
 - `src/prints.js`: the system map, posters, notices and wall screens in the cars, and the close-up view of the map (M). The map is drawn by `tools/assets/map.mjs`, with lettering fixes in `map-labels.json`
 - `src/crowd.js`: how many people are aboard, where they stand and sit, boarding and leaving, platform crowds. `src/lod.js`: cheaper bodies and clothing colors. `src/ridership.js`: train loads by station and hour, and the New York clock
@@ -25,6 +25,7 @@ To run it yourself: `npm install`, then `npm run dev` and open the address it pr
 ## Sources
 
 - Crowding: a hand-made estimate of entries per station and hour (`tools/assets/ridership.py`), not MTA ridership data
+- What each station looks like: English Wikipedia articles and Wikimedia Commons photos, plus nycsubway.org and SubwayNut pages, listed per station in `tools/assets/stations/`. Colors are read off photos, so they are close, not exact. Platform art is drawn as an abstract mosaic in the real work's colors, not copied
 - Stations, stop order and line colors: MTA static GTFS feed, fall 2026
 - Subway map: an original drawing, laid out by hand from the station list above. Not an MTA map. Lettering in Inter (SIL Open Font License)
 - People and body motion: Microsoft Rocketbox (MIT License, Copyright (c) 2020 Microsoft). The ranting riders are Rocketbox avatars with repainted textures and added clothing, hair and beards (`tools/assets/riders.py`, `riders.mjs`)

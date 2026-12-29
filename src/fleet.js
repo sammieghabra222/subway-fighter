@@ -100,34 +100,6 @@ export const CARS = {
 CARS.R211S = { ...CARS.R211A, label: 'R211S (2021)' };
 CARS.R211T = { ...CARS.R211A, open: true, label: 'R211T open gangway (2021)' };
 
-// Stations that are above ground: elevated, embankment or open cut.
-const ids = (p, a, b, w = 2) => Array.from({ length: b - a + 1 }, (_, i) => p + String(a + i).padStart(w, '0'));
-export const OUTDOOR = new Set([
-  ...ids('', 101, 109),
-  '116',
-  ...ids('', 201, 220),
-  ...ids('', 251, 257),
-  ...ids('', 401, 414),
-  '501',
-  '502',
-  '503',
-  '505',
-  ...ids('', 601, 612),
-  ...ids('', 702, 719),
-  ...ids('A', 59, 65),
-  ...ids('H', 1, 15),
-  ...ids('B', 12, 23),
-  ...ids('D', 26, 43),
-  ...ids('F', 22, 23),
-  ...ids('F', 29, 39),
-  ...ids('J', 12, 31),
-  ...ids('M', 1, 16),
-  'L22',
-  ...ids('L', 24, 29),
-  ...ids('N', 2, 10),
-  ...ids('R', 1, 9),
-  ...ids('S', 1, 31),
-]);
 // Stretches where the train leaves the tunnel to cross the East River.
 const BR = [
   ['Q01', 'R30'],

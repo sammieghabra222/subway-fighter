@@ -488,7 +488,7 @@ export function buildStation(world, info) {
   const isT = (o) => o && 'dDuUbx'.includes(o.c),
     isP = (o) => o && (o.c === 'P' || o.c === 'X');
   els.forEach((o, i) => {
-    if (isT(o) && o !== me) world.trackTo(k, o.x, PLAT);
+    if (isT(o) && o !== me) world.trackTo(k, o.x, PLAT, true);
     if (o.c === 'c' && !out) for (let z = -HL + 1; z < HL; z += 3) column({ kind: 'ibeam', color: '#4a4d50' }, o.x, z, BED, high);
     if (o.c === '|' && !out) {
       if (els[i - 1]) wall(o.x0, -1, BED);
@@ -628,9 +628,12 @@ export function buildStation(world, info) {
           k.box(M.post, bx, FLOOR + (tall ? 1.55 : 0.6), z + 1.25, 0.1, tall ? 3.1 : 1.2, 0.1);
           if (tall && wk !== 'iron_fence') {
             // panels sit in a painted steel frame
-            for (const y of [0.05, 0.82, 2.35]) k.box(M.post, bx - inner * 0.03, FLOOR + y, z, 0.07, 0.08, 2.5);
             k.box(M.post, bx - inner * 0.03, FLOOR + 1.2, z, 0.06, 2.3, 0.06);
           }
+        }
+        if (full && wk !== 'iron_fence') {
+          const [a, b] = cover === 0 ? [-HL, HL] : [Math.max(-HL, czo - HL * cover), Math.min(HL, czo + HL * cover)];
+          for (const y of [0.05, 0.82, 2.35]) k.box(M.post, bx - inner * 0.03, FLOOR + y, (a + b) / 2, 0.07, 0.08, b - a);
         }
       } else if (bx !== null) for (let z = -HL + 1.25; z < HL; z += 2.5) bars(k, M.steel, bx, z, 2.5, 1.15);
       if (o.isl && st.windscreen && wk !== 'none') for (const z of [-34, -12, 12, 34]) if (under(z)) k.tbox(screenM, o.x, FLOOR + 1.1, z + 3, 0.05, 2.2, 3.4, 1.25);

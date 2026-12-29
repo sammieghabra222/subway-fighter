@@ -52,7 +52,7 @@ export class World {
     this.trackTo(bed, 0, SEG);
     bed2.tbox(M.bed, (X + 4.7 + 1.7) / 2, -1.35, 0, X + 3, 0.3, SEG, 3);
     bed2.tbox(M.bed, -(X + 1.3 + 1.7) / 2, -1.35, 0, X - 0.4, 0.3, SEG, 3);
-    this.trackTo(bed2, 4.1, SEG);
+    this.trackTo(bed2, 4.1, SEG, true);
     // open cut: concrete walls up to the street, railings and trees above
     const cut = new Kit(),
       gnd = new Kit(),
@@ -340,9 +340,10 @@ export class World {
   }
 
   // rails and ties for one more track, alongside ours
-  trackTo(k, x, len) {
+  trackTo(k, x, len, flat) {
     const { rail, wood } = this.M;
     for (const t of [-0.72, 0.72]) k.box(rail, x + t, -1.1, 0, 0.07, 0.14, len);
-    for (let z = -len / 2 + 0.4; z < len / 2; z += 0.75) k.box(wood, x, -1.2, z, 2.5, 0.12, 0.24);
+    for (let z = -len / 2 + 0.4; z < len / 2; z += 0.75)
+      flat ? k.add(new THREE.PlaneGeometry(2.5, 0.24), wood, [x, -1.14, z], [-Math.PI / 2, 0, 0]) : k.box(wood, x, -1.2, z, 2.5, 0.12, 0.24);
   }
 }

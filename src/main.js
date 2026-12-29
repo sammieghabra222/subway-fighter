@@ -823,6 +823,7 @@ function frame(now) {
     step: (n = 1, dt = 1 / 30) => {
       for (let i = 0; i < n; i++) tick(dt);
     },
+    place: placeStation,
     draw: () => {
       rr.shadowMap.needsUpdate = true;
       composer.render(0.016);
