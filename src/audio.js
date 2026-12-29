@@ -319,6 +319,33 @@ export class Sound {
     this.noise(0.3, 'lowpass', 460, 80, 1, 0.8, d, this.brown);
     this.tone(86, 34, 0.32, 0.9, 'sine', d);
   }
+  // weapons
+  shot(pos, v = 1) {
+    const d = this.at(pos, 2.2 * v);
+    this.noise(0.05, 'highpass', 1200, 900, 1.2, 0.5, d);
+    this.noise(0.5, 'lowpass', 3800, 120, 1.3, 0.6, d);
+    this.tone(170, 38, 0.24, 1.1, 'sine', d);
+  }
+  slash(pos, v = 1) {
+    this.noise(0.16, 'bandpass', 2600, 5200, 0.3 * v, 2, this.at(pos, 1));
+  }
+  stab(pos, v = 1) {
+    this.thud(0.7 * v, pos, 'body');
+  }
+  draw(pos, kind) {
+    this.noise(0.1, 'highpass', kind === 'gun' ? 1800 : 4200, 6000, 0.25, 1.5, this.at(pos, 1));
+  }
+  click(pos) {
+    this.noise(0.03, 'highpass', 3000, 2600, 0.35, 1, this.at(pos, 1));
+  }
+  reload(pos) {
+    this.click(pos);
+    setTimeout(() => this.click(pos), 350);
+    setTimeout(() => this.click(pos), 900);
+  }
+  clatter(pos) {
+    this.clang(0.3, pos);
+  }
   heart() {
     this.tone(62, 44, 0.15, 0.5);
     this.tone(56, 40, 0.15, 0.36, 'sine', this.bus, 0.22);

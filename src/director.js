@@ -3,6 +3,7 @@ import { Person, curl, CAST, clamp, ease } from './people.js';
 import { land, react, reel, guardDrop, FOE_KIT, foePose, foeLanded } from './moves.js';
 import { Manic } from './manic.js';
 import { Visitors } from './visitors.js';
+import { Fear } from './fear.js';
 const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z),
   R = (a, b) => b + Math.random() * (a - b),
   pick = (a) => a[(Math.random() * a.length) | 0];
@@ -23,6 +24,7 @@ export class Director {
     this.barkT = 0;
     this.manic = new Manic(this);
     this.visitors = new Visitors(this);
+    this.fear = new Fear(this);
   }
   // How often riders who rant at the world turn up, 0 (never) to 1 (late at night: usually one, often two). Set it before
   // the first spawn. spawn(place, { manic: true }) forces one on, { manic: false } forces an ordinary passenger.
@@ -242,6 +244,7 @@ export class Director {
         p.fist = fist;
       }
     }
+    this.fear.tick(dt, P);
     this.manic.tick(dt, P);
     this.crowd?.parties.tick(dt, P, eye);
     this.visitors.tick(dt, P, inStation);
