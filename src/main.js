@@ -25,6 +25,7 @@ const canvas = $('view'),
   rr = new THREE.WebGLRenderer({ canvas, antialias: false, powerPreference: 'high-performance' });
 rr.shadowMap.enabled = true;
 rr.shadowMap.type = THREE.PCFShadowMap;
+rr.shadowMap.autoUpdate = false; // drawn every other frame, see frame()
 rr.toneMapping = THREE.ACESFilmicToneMapping;
 rr.toneMappingExposure = 0.86;
 const cam = new THREE.PerspectiveCamera(74, 1, 0.04, 900);
@@ -52,15 +53,36 @@ function size() {
   composer?.setSize(innerWidth, innerHeight);
 }
 addEventListener('resize', size);
+// Which way a surface faces is worked out from the depth around it. In a gap a pixel or two wide there is no surface to
+// measure, so there it is taken to face you: a guess that shades softly, where a wrong direction would leave black specks.
+const EDGES = `
+  vec3 n = normalize(cross(dpdx, dpdy)), e = normalize(-ce);
+  float off = max(min(dl, dr), min(db, dt));
+  float gap = abs(getViewPosition(uv, c0 + off).z - ce.z) / max(0.05, -ce.z);
+  n = normalize(mix(n, e, smoothstep(0.004, 0.02, gap)));
+  return normalize(n + e * max(0.0, 0.15 - dot(n, e)));`;
 function pipeline() {
   composer?.dispose();
-  const rt = new THREE.WebGLRenderTarget(4, 4, { type: THREE.HalfFloatType, samples: 4 });
+  const rt = new THREE.WebGLRenderTarget(4, 4, {
+    type: THREE.HalfFloatType,
+    samples: 4,
+    depthTexture: new THREE.DepthTexture(4, 4, THREE.UnsignedIntType),
+  });
   composer = new EffectComposer(rr, rt);
   composer.addPass(new RenderPass(scene, cam));
   ao = new GTAOPass(scene, cam, 4, 4);
   ao.blendIntensity = 0.95;
   ao.updateGtaoMaterial({ radius: 0.32, distanceExponent: 1.4, thickness: 0.6, scale: 1.15, samples: 12 });
   ao.enabled = fx;
+  // read depth from the picture just drawn, rather than drawing the whole train a second time to get it
+  for (const m of [ao.gtaoMaterial, ao.pdMaterial]) m.fragmentShader = m.fragmentShader.replace('return normalize(cross(dpdx, dpdy));', EDGES);
+  ao.gtaoMaterial.fragmentShader = ao.gtaoMaterial.fragmentShader.replace('ao = pow(ao, scale);', 'ao = max(pow(ao, scale), 0.5);'); // no black specks in thin gaps
+  const base = ao.render;
+  let depth = null;
+  ao.render = function (r, w, b) {
+    if (depth !== b.depthTexture) this.setGBuffer((depth = b.depthTexture));
+    base.call(this, r, w, b);
+  };
   composer.addPass(ao);
   composer.addPass(new UnrealBloomPass(new THREE.Vector2(4, 4), 0.2, 0.5, 1.05));
   composer.addPass(new OutputPass());
@@ -789,7 +811,8 @@ $('go').onclick = async () => {
   go();
 };
 
-let lt = 0;
+let lt = 0,
+  odd = false;
 function frame(now) {
   requestAnimationFrame(frame);
   let dt = Math.min(0.05, (now - lt) / 1000);
@@ -814,6 +837,7 @@ function frame(now) {
       slow = 0;
     }
   }
+  if ((odd = !odd)) rr.shadowMap.needsUpdate = true;
   composer.render(dt);
 }
 (async () => {
@@ -839,7 +863,10 @@ function frame(now) {
     step: (n = 1, dt = 1 / 30) => {
       for (let i = 0; i < n; i++) tick(dt);
     },
-    draw: () => composer.render(0.016),
+    draw: () => {
+      rr.shadowMap.needsUpdate = true;
+      composer.render(0.016);
+    },
     get g() {
       return G;
     },

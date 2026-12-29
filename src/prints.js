@@ -316,7 +316,7 @@ function sheet() {
   t.anisotropy = 16;
   return t;
 }
-const lit = (map, o) => new THREE.MeshStandardMaterial({ map, emissive: '#fff', emissiveMap: map, emissiveIntensity: 0.1, ...o });
+export const lit = (map, o) => new THREE.MeshStandardMaterial({ map, emissive: '#fff', emissiveMap: map, emissiveIntensity: 0.1, ...o });
 
 // Scratches in the plastic over the panels, and names cut into the windows.
 const scuffs = () =>
@@ -374,7 +374,7 @@ const tags = () =>
       }
   });
 let shared = null;
-function stock() {
+export function stock() {
   if (shared) return shared;
   atlas = sheet();
   const plate = canvas(256, 96, () => {});
@@ -391,7 +391,7 @@ function stock() {
   for (const k in shared) if (shared[k].isMaterial) shared[k].userData.noShadow = true;
   return shared;
 }
-const quad = (w, h, cell) => {
+export const quad = (w, h, cell) => {
   const g = new THREE.PlaneGeometry(w, h);
   if (cell) {
     const [x, y, cw, ch] = CELL[cell],
@@ -402,7 +402,7 @@ const quad = (w, h, cell) => {
 };
 
 // Roughly what number each fleet carries on its plates.
-const NUM = { R62: 1301, R62A: 1651, R142: 6301, R142A: 7591, R188: 7811, R46: 5482, R68: 2500, R68A: 5001, R143: 8101, R160: 8313, R179: 3010, R211A: 4060, R211S: 100, R211T: 4040 };
+export const NUM = { R62: 1301, R62A: 1651, R142: 6301, R142A: 7591, R188: 7811, R46: 5482, R68: 2500, R68A: 5001, R143: 8101, R160: 8313, R179: 3010, R211A: 4060, R211S: 100, R211T: 4040 };
 
 // Hangs everything in the car being built. Static things go into the car's own kit, so they are a handful of draw calls.
 // Returns where the maps are, screens that change as you ride, and the notices on the sliding doors.

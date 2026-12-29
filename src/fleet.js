@@ -62,9 +62,9 @@ const ntt = {
 export const CARS = {
   R62: { ...IRT, ...old, seats: ['#d8432a', '#e8722c', '#f0a92f'], label: 'R62 (1983)' },
   R62A: { ...IRT, ...old, seats: ['#d8432a', '#ea7626', '#f0a92f'], label: 'R62A (1984)' },
-  R142: { ...IRT, ...ntt, seats: ['#8f97c4'], label: 'R142 (1999)', song: true },
-  R142A: { ...IRT, ...ntt, seats: ['#8f97c4'], label: 'R142A (1999)' },
-  R188: { ...IRT, ...ntt, seats: ['#8a95c6'], label: 'R188 (2013)' },
+  R142: { ...IRT, ...ntt, body: 'ntt', seats: ['#8f97c4'], label: 'R142 (1999)', song: true },
+  R142A: { ...IRT, ...ntt, body: 'ntt', seats: ['#8f97c4'], label: 'R142A (1999)' },
+  R188: { ...IRT, ...ntt, body: 'ntt', seats: ['#8a95c6'], label: 'R188 (2013)' },
   R46: {
     ...B75,
     ...old,
