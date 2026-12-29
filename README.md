@@ -11,7 +11,7 @@ To run it yourself: `npm install`, then `npm run dev` and open the address it pr
 ## Where things are
 
 - `src/fleet.js`: which cars run on each line, seat colors and layout, and which stations are above ground (the above-ground list was written by hand)
-- `src/car.js`: car interiors. `src/world.js`: tunnels, elevated track, stations
+- `src/car.js`: car interiors, except the newer numbered-line cars (2, 4, 5, 7), which are in `src/ntt.js`: `ntt-shell.js` (walls, ceiling, windows), `ntt-fit.js` (seats, poles, doors) and `ntt-prints.js` (strip maps, LED sign, ads, stickers). `src/world.js`: tunnels, elevated track, stations
 - `src/prints.js`: the system map, posters, notices and wall screens in the cars, and the close-up view of the map (M). The map is drawn by `tools/assets/map.mjs`, with lettering fixes in `map-labels.json`
 - `src/crowd.js`: how many people are aboard, where they stand and sit, boarding and leaving, platform crowds. `src/lod.js`: cheaper bodies and clothing colors. `src/ridership.js`: train loads by station and hour, and the New York clock
 - `src/director.js`: passengers and attackers. Stages are muttering, erratic, fixated, approach, fight
@@ -31,6 +31,6 @@ To run it yourself: `npm install`, then `npm run dev` and open the address it pr
 - Voices: generated with Kokoro TTS (Apache 2.0). They are not recordings of MTA announcers
 - Train ride, departure, arrival, door and chime recordings (all Creative Commons 0, from freesound.org): "Inside NYC Subway Train 2" by georgisound (466175), "NYC Subway Train Approach Doors Announce Depart" by 8ahpu (238303), "NYC_Subway, ding dong door opening sound" by carroll27 (187314)
 - Other train sounds, and all fight sounds: synthesised in the browser
-- Car interiors: modeled by hand, checked against Wikimedia Commons photos
+- Car interiors: modeled by hand, checked against Wikimedia Commons photos. The newer numbered-line cars follow photos taken aboard in December 2026; their ads and artwork are our own
 
 Not affiliated with the MTA.
