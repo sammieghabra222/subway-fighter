@@ -388,7 +388,8 @@ export class Sound {
           const o = C.createOscillator(),
             a = C.createGain();
           o.frequency.value = hz;
-          a.gain.setValueAtTime(0, t + 0.05);
+          a.gain.setValueAtTime(0, t);
+          a.gain.setValueAtTime(0.0001, t + 0.05);
           a.gain.linearRampToValueAtTime(g * close, t + 0.35);
           a.gain.exponentialRampToValueAtTime(0.0001, t + 1.6 + close * 2.6);
           o.connect(a).connect(this.ears);
