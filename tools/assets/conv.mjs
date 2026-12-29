@@ -6,6 +6,7 @@ import { execFileSync } from 'child_process';
 import fs from 'fs';
 import sharp from 'sharp';
 await MeshoptEncoder.ready;
+const SMALL = !!process.env.SMALL; // SMALL=1 halves the hair texture and squeezes the rest, for extras who are mostly seen in a crowd
 const R = '/home/user/microsoft/microsoft-rocketbox/Assets/Avatars/';
 const io = new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({ 'meshopt.encoder': MeshoptEncoder });
 fs.mkdirSync('out/people', { recursive: true });
@@ -19,6 +20,9 @@ for (const c of process.argv.slice(2)) {
   const T = `${R}${c}/Textures/`,
     files = fs.readdirSync(T);
   for (const a of d.getRoot().listAnimations()) a.dispose();
+  // glasses share the hair material slot but not its texture, so leave them off
+  for (const m of d.getRoot().listMeshes())
+    for (const q of m.listPrimitives()) if (/glasses/.test(q.getMaterial()?.getName())) q.dispose();
   const tex = async (f, size, q) => {
     if (!f) return null;
     const p = `/tmp/w/tx_${b}_${f}.png`;
@@ -26,7 +30,7 @@ for (const c of process.argv.slice(2)) {
     return d
       .createTexture(f)
       .setMimeType('image/webp')
-      .setImage(await sharp(p).webp({ quality: q, alphaQuality: 90 }).toBuffer());
+      .setImage(await sharp(p).webp({ quality: q, alphaQuality: SMALL ? 70 : 90 }).toBuffer());
   };
   for (const m of d.getRoot().listMaterials()) {
     const n = m.getName();
@@ -34,8 +38,8 @@ for (const c of process.argv.slice(2)) {
     const pre = n.replace(/_(head|body|opacity).*/, '');
     const col = files.find((f) => f.includes(k + '_color') && f.startsWith(pre)) || files.find((f) => f.includes(k + '_color'));
     const nor = files.find((f) => f.includes(k + '_normal'));
-    m.setBaseColorTexture(await tex(col, 1024, 82))
-      .setNormalTexture(await tex(nor, 512, 80))
+    m.setBaseColorTexture(await tex(col, SMALL && k != 'body' ? 512 : 1024, SMALL ? 72 : 82))
+      .setNormalTexture(await tex(nor, SMALL ? 256 : 512, 80))
       .setBaseColorFactor([1, 1, 1, 1])
       .setMetallicFactor(0)
       .setRoughnessFactor(k == 'head' ? 0.6 : 0.85)

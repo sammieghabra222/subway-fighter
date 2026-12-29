@@ -21,7 +21,7 @@ export class Director {
   }
   // -- getting on and off
   spawn(place) {
-    const c = this.pool.shift();
+    const c = this.crowd ? this.crowd.cast() : this.pool.shift();
     if (!c) return null;
     const p = new Person(c[0], c[1]);
     p.cast = c;
@@ -33,6 +33,7 @@ export class Director {
     return p;
   }
   assign(p) {
+    if (this.crowd) return this.crowd.assign(p);
     const free = this.car.seats.filter((s) => s.free);
     const wantSeat = free.length && Math.random() < 0.68;
     p.seat = wantSeat ? pick(free) : null;
@@ -64,7 +65,7 @@ export class Director {
     } else {
       p.sit = false;
       p.pos.set(p.stand.x, 0, p.stand.z);
-      p.yaw = Math.atan2(-p.stand.x, R(1, -1));
+      p.yaw = p.stand.yaw ?? Math.atan2(-p.stand.x, R(1, -1));
       p.play(p.idle);
     }
   }
@@ -125,7 +126,7 @@ export class Director {
     p.dispose(this.scene);
     this.people.splice(this.people.indexOf(p), 1);
     if (p.seat) p.seat.free = true;
-    this.pool.push(p.cast);
+    if (!this.crowd) this.pool.push(p.cast);
   }
   station(side, n) {
     // doors just opened
@@ -138,7 +139,7 @@ export class Director {
           this.audio.speak(`ou:${p.voice}:${(Math.random() * CNT.ou) | 0}`, p.pos, 0.9);
           this.leave(p, side, 'm_walk_bruised', 0.8);
         }, 1300);
-      } else if (p.state === 'calm' && !p.boarding && !p.leaving && Math.random() < 0.28)
+      } else if (!this.crowd && p.state === 'calm' && !p.boarding && !p.leaving && Math.random() < 0.28)
         setTimeout(() => !p.gone && p.state === 'calm' && this.leave(p, side), R(1600, 200));
     }
     for (let i = 0; i < n; i++)
@@ -247,7 +248,7 @@ export class Director {
     if (n && d < 7) {
       p.look = n.headPos((p.lk ||= V()));
       p.nerve = (p.nerve || 0) + dt;
-      if (!p.sit && d < 2.3 && !p.path.length && p.nerve > 0.8) {
+      if (!this.crowd && !p.sit && d < 2.3 && !p.path.length && p.nerve > 0.8) {
         const dir = Math.sign(p.pos.z - n.pos.z) || 1,
           z = clamp(p.pos.z + dir * 2.4, -this.car.L / 2 + 0.5, this.car.L / 2 - 0.5);
         if (Math.abs(z - p.pos.z) > 0.5) {
@@ -265,7 +266,7 @@ export class Director {
       p.look = null;
       p.nerve = 0;
       p.lean *= 0.95;
-      if (!p.sit && !p.path.length && p.cur === 'm_idle_nervous_02') p.play(p.idle || 'm_idle_neutral_01');
+      if (!p.sit && !p.path.length && !p.step && p.cur === 'm_idle_nervous_02') p.play(p.idle || 'm_idle_neutral_01');
     }
   }
   go(p, s) {
