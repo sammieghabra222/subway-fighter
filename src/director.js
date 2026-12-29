@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import { Person, curl, CAST, clamp, ease } from './people.js';
 import { land, react, reel, guardDrop, FOE_KIT, foePose, foeLanded } from './moves.js';
 import { Manic } from './manic.js';
+import { Visitors } from './visitors.js';
 const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z),
   R = (a, b) => b + Math.random() * (a - b),
   pick = (a) => a[(Math.random() * a.length) | 0];
@@ -21,6 +22,7 @@ export class Director {
     this.t = 0;
     this.barkT = 0;
     this.manic = new Manic(this);
+    this.visitors = new Visitors(this);
   }
   // How often riders who rant at the world turn up, 0 (never) to 1 (late at night: usually one, often two). Set it before
   // the first spawn. spawn(place, { manic: true }) forces one on, { manic: false } forces an ordinary passenger.
@@ -226,6 +228,7 @@ export class Director {
       }
       if (p.state === 'calm') this.calm(p, dt, loud, P, eye);
       else if (p.state === 'manic') this.manic.update(p, dt, P, eye, inStation);
+      else if (p.state === 'visitor') this.visitors.update(p, dt, P, eye);
       else if (p.state !== 'down' && p.state !== 'beaten') {
         this.crazy(p, dt, P, eye, slot);
         threat += { muttering: 0.1, erratic: 0.3, fixated: 0.7, approach: 0.9, fight: 1 }[p.state] || 0;
@@ -239,6 +242,7 @@ export class Director {
       }
     }
     this.manic.tick(dt, P);
+    this.visitors.tick(dt, P, inStation);
     this.tension += (Math.min(1, threat) - this.tension) * dt * 2;
   }
   cool(p) {
@@ -286,7 +290,7 @@ export class Director {
       }
       p.lean = p.sit ? 0.12 : 0;
     } else {
-      p.look = null;
+      p.look = this.visitors.glance(p, dt);
       p.nerve = 0;
       p.lean *= 0.95;
       if (!p.sit && !p.path.length && !p.step && p.cur === 'm_idle_nervous_02') p.play(p.idle || 'm_idle_neutral_01');
@@ -575,7 +579,7 @@ export class Director {
           const dx = p.pos.x - P.p.x,
             dz = p.pos.z - P.p.z,
             d = Math.hypot(dx, dz);
-          return { p, d, c: (dx * f.x + dz * f.z) / (d || 1), bad: p.state !== 'calm' && p.state !== 'manic' };
+          return { p, d, c: (dx * f.x + dz * f.z) / (d || 1), bad: p.state !== 'calm' && p.state !== 'manic' && p.state !== 'visitor' };
         })
         .filter(
           (h) => h.d < o.reach && h.c > (h.d < 0.6 ? o.cone - 0.4 : o.cone) && (h.bad || (h.c > 0.93 && h.d < 1.2 && o.n < 4)),
@@ -589,6 +593,7 @@ export class Director {
     }
   }
   damage(p, o, P) {
+    if (p.state === 'visitor') return this.visitors.struck(p, o, P);
     if (p.state === 'calm') {
       if (!this.provoke(p, true)) return;
       if (p.seat) {

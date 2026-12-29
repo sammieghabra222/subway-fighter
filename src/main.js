@@ -185,10 +185,15 @@ function start(route, force = {}) {
       },
       msg: say,
       combo,
+      pa: () => performance.now() < (cap.busy || 0),
+      cash: (n) => ($('cash').textContent = '$' + n),
       // what the ranting riders shout, unless an announcement is on screen
       rant: (t, s) => performance.now() > (cap.busy || 0) && (cap(t, s), (cap.busy = 0)),
     });
   player.people = dir.people;
+  player.reachOut = (h, c, b) => dir.visitors.arm(h, c, b);
+  $('cash').textContent = '$' + dir.visitors.cash;
+  if (force.visitors !== undefined) dir.visitors.rate = force.visitors;
   const crowd = new Crowd(dir, car, ride, route, clock, data.stops, force);
   G = {
     clock,
@@ -472,7 +477,7 @@ function tick(dt) {
   const gt = !P.act && P.grabTarget();
   const near = D.hot.some((q) => q.state === 'fight' || q.state === 'approach'),
     st = !near && P.seatTarget();
-  $('hint').textContent = P.seat
+  $('hint').textContent = (!near && D.visitors.prompt()) || (P.seat
     ? P.sitK === 1 && !near
       ? 'C: stand up'
       : ''
@@ -486,7 +491,7 @@ function tick(dt) {
           ? gt.kind === 'pole'
             ? 'E: swing around the pole'
             : 'E: swing from the bar'
-          : '';
+          : '');
   if (P.hp <= 0 && !g.over) finish(false);
 }
 function finish(win) {
@@ -559,6 +564,7 @@ addEventListener('keydown', (e) => {
     k = G.keys;
   if (e.code === 'KeyF') P.kickOut();
   if (e.code === 'KeyE') P.grab();
+  if (e.code === 'KeyG') G.dir.visitors.use();
   if (e.code === 'Space') P.jump();
   if (e.code === 'KeyC') P.seat ? P.stand() : P.sitDown();
   if (e.code.startsWith('Shift')) P.dash((k.KeyD ? 1 : 0) - (k.KeyA ? 1 : 0), (k.KeyS ? 1 : 0) - (k.KeyW ? 1 : 0));

@@ -467,6 +467,7 @@ export class Player {
       legW = 1;
     }
     this.body.grip += ((this.seat ? 0.25 : 1) - this.body.grip) * (1 - Math.exp(-10 * dt));
+    this.reachOut?.(h, C, this.body);
     this.H = this.H || h;
     for (const o of 'LR') this.H[o].lerp(h[o], 1 - Math.exp(-38 * dt));
     this.LW = legW;

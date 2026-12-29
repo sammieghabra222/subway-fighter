@@ -502,6 +502,7 @@ export class Crowd {
       }
       for (const q of hot) away(q.pos.x, q.pos.z, q.state === 'erratic' ? 1.25 : 1.75, 1.7);
       for (const q of ranters) away(q.pos.x, q.pos.z, 0.72, 1.7);
+      dir.visitors.makeWay(p, away, dt);
       for (const q of up) if (q.path.length) away(q.pos.x, q.pos.z, 0.46, 1.6);
       for (const q of floored) for (const k of [0, 0.7, 1.4]) away(q.pos.x - Math.sin(q.yaw) * k, q.pos.z - Math.cos(q.yaw) * k, 0.5, 1.2);
       p.x0 = x0;

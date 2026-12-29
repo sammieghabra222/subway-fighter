@@ -477,6 +477,7 @@ export function buildCar(spec, route, data) {
     poles.push({ x: 0, z, center: true });
   }
   // end walls
+  const gates = [];
   for (const s of [-1, 1]) {
     const z = s * (L / 2 + 0.02),
       gap = spec.open ? 0.72 : 0.4,
@@ -493,11 +494,21 @@ export function buildCar(spec, route, data) {
       kit.box(M.floor, 0, -0.04, z + s * 0.3, gap * 2, 0.09, 0.6);
       kit.box(M.ceil, 0, 2.04, z + s * 0.3, gap * 2, 0.04, 0.6);
     } else {
-      kit.box(M.steel, 0, 0.5, z, 0.8, 1.0, 0.04);
-      kit.box(M.steel, 0, 1.78, z, 0.8, 0.24, 0.04);
-      for (const t of [-1, 1]) kit.box(M.steel, t * 0.33, 1.33, z, 0.14, 0.68, 0.04);
-      kit.box(M.glass, 0, 1.33, z, 0.52, 0.68, 0.012);
-      kit.box(M.bar, 0.27, 1.02, z - s * 0.04, 0.03, 0.14, 0.05);
+      // the door to the next car, ours and theirs, on its own so that it can slide (see ends below)
+      for (const [far, dz] of [[0, z], [1, z + s * 0.71]]) {
+        const k = new Kit(),
+          t0 = far ? -s : s;
+        k.box(M.steel, 0, 0.5, 0, 0.8, 1.0, 0.04);
+        k.box(M.steel, 0, 1.78, 0, 0.8, 0.24, 0.04);
+        for (const t of [-1, 1]) k.box(M.steel, t * 0.33, 1.33, 0, 0.14, 0.68, 0.04);
+        k.box(M.glass, 0, 1.33, 0, 0.52, 0.68, 0.012);
+        k.box(M.bar, 0.27, 1.02, -t0 * 0.04, 0.03, 0.14, 0.05);
+        const o = k.build(false);
+        o.position.z = dz;
+        o.userData.end = s;
+        gates.push(o);
+        group.add(o);
+      }
     }
   }
   const stat = kit.build();
@@ -540,6 +551,8 @@ export function buildCar(spec, route, data) {
       o.castShadow = false;
     });
     c.position.z = s * (L + (spec.open ? 0.62 : 0.75));
+    const g = gates.find((o) => o.userData.end === s)?.clone(); // and the door at their far end
+    if (g) c.add(g);
     group.add(c);
   }
   return {
@@ -556,6 +569,10 @@ export function buildCar(spec, route, data) {
     H,
     leaves,
     lampM,
+    // slide the doors at one end (-1 or 1) open: k from 0 to 1
+    ends(s, k) {
+      for (const o of gates) if (o.userData.end === s) o.position.x = -0.76 * k;
+    },
     setDoors(side, k) {
       for (const o of leaves)
         if (o.userData.side === side) o.position.z = o.userData.z0 - o.userData.dir * k * (doorW / 2 - 0.03);

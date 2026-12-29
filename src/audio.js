@@ -1,5 +1,5 @@
 import { bytes, json } from './assets.js';
-const PACKS = ['voice'];
+const PACKS = ['voice', 'voice-vendors'];
 // Train, station and fight sounds are synthesised; every spoken line comes from the voice pack.
 export class Sound {
   async init() {
