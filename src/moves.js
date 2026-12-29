@@ -66,7 +66,7 @@ const COMBOS = [
 ].map(([s, name, bonus]) => ({ name, bonus, keys: s.split(' ').map((k) => [k.replace(/[._]$/, ''), k.match(/[._]$/)?.[0]]) }));
 
 // smooth curve through timed keys, at rest at both ends
-function track(keys, t, guard) {
+export function track(keys, t, guard) {
   const at = (i, k) => (keys[i][1] === null ? guard[k] : keys[i][k + 1]),
     n = keys.length;
   let i = 0;
@@ -112,7 +112,7 @@ export function aimsHigh(P, p, d = 1.1) {
   const neck = p?.neckY ?? 1.4;
   return P.camera.position.y + Math.tan(P.pitch) * Math.max(0.6, d) > neck;
 }
-function begin(P, name, side) {
+export function begin(P, name, side) {
   const m = MOVES[name],
     t = facing(P);
   P.st -= m.st;
@@ -195,16 +195,17 @@ export function pose(A, t, h, ft, body) {
 }
 export function blow(A, P) {
   const m = MOVES[A.move];
-  return { dmg: m.dmg * (P.y > 0.1 ? 1.4 : 1), reach: m.reach, cone: m.cone, knock: m.knock, n: m.n, move: A.move, side: A.side, act: A };
+  return { dmg: m.dmg * (P.y > 0.1 ? 1.4 : 1), reach: m.reach, cone: m.cone, knock: m.knock, n: m.n, move: A.move, side: A.side, act: A, weapon: m.weapon };
 }
 
 // -- landing: head or body, combos, and how they take it
 export function land(D, P, p, o) {
+  if (o.weapon === 'gun') return o; // the ray already knows where it went in
   const m = MOVES[o.move],
     d = Math.hypot(p.pos.x - P.p.x, p.pos.z - P.p.z),
     high = o.move === 'head' || (o.move !== 'body' && o.move !== 'push' && aimsHigh(P, p, d));
   o = { ...o, zone: high ? 'head' : 'body', leg: m.leg };
-  if (!high && !m.leg) o.dmg *= 0.9;
+  if (!high && !m.leg && !m.weapon) o.dmg *= 0.9;
   if (o.act.counted) return o;
   o.act.counted = true;
   const c = P.combo && P.combo.on === p ? P.combo : (P.combo = { on: p, seq: [], n: 0 });

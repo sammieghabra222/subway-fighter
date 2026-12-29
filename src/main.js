@@ -13,6 +13,7 @@ import { Player } from './player.js';
 import { Director } from './director.js';
 import { Sound } from './audio.js';
 import { json } from './assets.js';
+import { Loadout, CARRY } from './loadout.js';
 import { Crowd } from './crowd.js';
 import { loadPrints, Reader } from './prints.js';
 import { loadLods } from './lod.js';
@@ -38,6 +39,7 @@ let scene,
   ready = false,
   sel = null,
   when = 'now',
+  carry = 'none',
   sens = 1,
   reader = null, // the map, held up to your face
   fx = !Q.has('nofx');
@@ -228,6 +230,8 @@ function start(route, force = {}) {
     });
   player.people = dir.people;
   player.reachOut = (h, c, b) => dir.visitors.arm(h, c, b);
+  const kind = force.carry ?? carry;
+  if (kind !== 'none') player.weapon = new Loadout(player, dir, scene, kind);
   $('cash').textContent = '$' + dir.visitors.cash;
   if (force.visitors !== undefined) dir.visitors.rate = force.visitors;
   const crowd = new Crowd(dir, car, ride, route, clock, data.stops, force);
@@ -332,6 +336,7 @@ function teardown() {
   reader?.close();
   sound?.hush();
   G.dir.over = true;
+  G.player.weapon?.dispose();
   G.dir.people.forEach((p) => {
     p.dispose(scene);
   });
@@ -440,6 +445,7 @@ function tick(dt) {
       g.stops++;
       D.stage = g.stops;
       P.hp = Math.min(100, P.hp + 14);
+      P.weapon?.resupply();
       $('sc').textContent = g.stops;
       signs();
       sound?.brake();
@@ -504,6 +510,10 @@ function tick(dt) {
   g.fog.far = 130 + o * 470;
   rr.toneMappingExposure = 0.96 - day * 0.2;
   // people
+  if (P.weapon) {
+    P.weapon.reading = !!reader?.on;
+    P.weapon.doorsOpen = g.door > 0.05;
+  }
   P.block = !!g.keys.KeyQ && !P.seat;
   P.update(dt, g.over ? {} : g.keys, -g.ax, g.sway, (A, o) => D.strike(P, A, o));
   D.update(dt, P, g.sway, r.phase === 'dwell', cam);
@@ -515,7 +525,8 @@ function tick(dt) {
   }
   $('hp').style.transform = `scaleX(${clamp(P.hp / 100)})`;
   $('st').style.transform = `scaleX(${clamp(P.st / 100)})`;
-  $('hurt').style.opacity = clamp((P.hp < 30 ? 0.4 : 0) + P.shake * 0.85);
+  $('hurt').style.opacity = clamp((P.hp < 30 ? 0.4 : 0) + Math.max(P.shake * 0.85, (P.sore?.k || 0) * 1.1));
+  $('hurt').className = P.sore?.kind || '';
   const gt = !P.act && P.grabTarget();
   const near = D.hot.some((q) => q.state === 'fight' || q.state === 'approach'),
     st = !near && P.seatTarget();
@@ -537,9 +548,21 @@ function tick(dt) {
   // a map within reach. Being hit, or walking off, takes your nose out of it
   g.map = !g.over && !near ? reader?.near(car, cam, P.forward()) : null;
   if (g.map && !P.act) $('hint').textContent = ['M: look at the map', $('hint').textContent].filter(Boolean).join('  ·  ');
+  arm(P.weapon, near);
   if (reader?.on && (g.over || P.hp < g.mapHp || (g.keys.KeyW || g.keys.KeyA || g.keys.KeyS || g.keys.KeyD))) reader.close();
   g.mapHp = P.hp;
   if (P.hp <= 0 && !g.over) finish(false);
+}
+function arm(w, near) {
+  // what is being carried, beside the health bars
+  const t = w ? w.label.join('|') : '';
+  if (t !== arm.was) {
+    arm.was = t;
+    $('arm').hidden = !w;
+    [$('arm').firstChild.textContent, $('arm').lastChild.textContent] = w?.label || ['', ''];
+  }
+  const h = w?.hint(near);
+  if (h) $('hint').textContent = [h, $('hint').textContent].filter(Boolean).join('  ·  ');
 }
 function finish(win) {
   const g = G,
@@ -630,6 +653,8 @@ addEventListener('keydown', (e) => {
   if (reader?.on) reader.close();
   if (e.code === 'KeyF') P.kickOut();
   if (e.code === 'KeyE') P.grab();
+  if (e.code === 'KeyX') P.weapon?.toggle();
+  if (e.code === 'KeyR') P.weapon?.reload();
   if (e.code === 'KeyG') G.dir.visitors.use();
   if (e.code === 'Space') P.jump();
   if (e.code === 'KeyC') P.seat ? P.stand() : P.sitDown();
@@ -744,6 +769,26 @@ function times() {
     T.append(l);
   }
 }
+function carrying() {
+  // remembered between visits, where the browser lets us
+  try {
+    const k = localStorage.getItem('carry');
+    if (Object.hasOwn(CARRY, k)) carry = k;
+  } catch {}
+  for (const [k, n] of Object.entries(CARRY)) {
+    const l = document.createElement('label'),
+      i = document.createElement('input');
+    Object.assign(i, { type: 'radio', name: 'carry', value: k, checked: k === carry });
+    i.onchange = () => {
+      carry = k;
+      try {
+        localStorage.setItem('carry', k);
+      } catch {}
+    };
+    l.append(i, n);
+    $('carry').append(l);
+  }
+}
 function go() {
   const b = $('go');
   b.disabled = !(ready && sel);
@@ -806,6 +851,7 @@ function frame(now) {
   byId = Object.fromEntries(data.routes.map((r) => [r.id, r]));
   menu();
   times();
+  carrying();
   await loadPeople((p) => {
     $('go').textContent = `Loading ${Math.round(p * 100)}%`;
   });

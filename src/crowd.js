@@ -8,6 +8,7 @@ import { dress, outfit, setLevel, bake, uTime } from './lod.js';
 import { PLAT } from './world.js';
 import { Solo, onShift, platformPhones, outfitted, soloPose, soloPre, workwear } from './solo.js';
 import { Parties } from './parties.js';
+import { fearPre, fearPose } from './fear.js';
 
 // extra passengers, office clothes mostly, so a rush-hour car has more faces in it
 CAST.push(
@@ -343,6 +344,9 @@ export class Crowd {
     const { dir, car } = this,
       H = car.H;
     if (this.shut || dir.over) return this.parties.miss(w);
+    const no = manic ? 0 : dir.fear.balk(w, d);
+    if (no === 1) return void this.jobs.push({ t: R(1.9, 0.8), f: () => this.board(w, side, d) }); // let's see how that goes
+    if (no) return this.parties.miss(w);
     this.next = { cast: w ? w.cast : this.cast(), door: d };
     const p = dir.spawn(false, { manic, party: w?.member });
     this.next = null;
@@ -381,6 +385,8 @@ export class Crowd {
     const { car, dir } = this,
       H = car.H,
       z = p.pos.z;
+    d = dir.fear.door(p, d, side);
+    if (d === null) return; // no way out that does not go past the trouble
     this.freeUp(p);
     if (p.seat) {
       p.seat.free = true;
@@ -499,7 +505,7 @@ export class Crowd {
         dx = tx - x0,
         dz = tz - z0,
         d = Math.hypot(dx, dz),
-        go = Math.min(d * 2.2, 0.85) * dt;
+        go = (p.fear?.mode === 'flee' ? Math.min(d * 5, p.fear.pace) : Math.min(d * 2.2, 0.85)) * dt;
       if (d > 0.004) {
         p.pos.x += (dx / d) * go;
         p.pos.z += (dz / d) * go;
@@ -576,6 +582,7 @@ export class Crowd {
       v.x += (vx - v.x) * k;
       v.z += (vz - v.z) * k;
       const s = Math.hypot(v.x, v.z);
+      if (dir.fear.step(p, v, s, dt)) continue;
       if (s > 0.42 && !p.step) p.step = true;
       else if (s < 0.14 && p.step) {
         p.step = false;
@@ -585,10 +592,6 @@ export class Crowd {
       else if (p.nerve > 1 && p.cur === p.idle && !p.hold) p.play('m_idle_nervous_02');
       if (hot.length && p.look) p.face(p.look.x, p.look.z, 1 - Math.exp(-1.6 * dt));
       else if (!p.step && p.stand.yaw !== undefined) p.face(p.pos.x + Math.sin(p.stand.yaw), p.pos.z + Math.cos(p.stand.yaw), 1 - Math.exp(-2 * dt));
-      if (p.step && hot.length && Math.random() < dt * 0.25 && dir.t - dir.barkT > 6) {
-        dir.barkT = dir.t;
-        dir.audio.speak(`cr:0:${(Math.random() * 7) | 0}`, p.pos, 0.75);
-      }
     }
     // wedged in tight, you feel it too, but you can always shove through
     let touch = false;
@@ -727,9 +730,11 @@ Person.prototype.update = function (dt, sway, eye) {
     } else if (held || this.held) this.arm.L = this.arm.R = 0;
     this.held = !!h;
   } else this.holdW = 0;
+  fearPre(this);
   soloPre(this);
   base.call(this, dt, sway, eye);
   soloPose(this, dt, this.holdW > 0 ? h : null);
+  fearPose(this, dt);
   if (h && this.holdW > 0.4)
     for (let f = 0; f < 5; f++)
       for (const j of ['', '1', '2']) {

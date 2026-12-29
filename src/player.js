@@ -155,6 +155,7 @@ export class Player {
     this.dodge = 0;
     this.seat = null;
     this.sitK = 0;
+    this.weapon = null; // a Loadout, if they got on carrying something
   }
   look(dx, dy) {
     this.yaw -= dx;
@@ -215,6 +216,7 @@ export class Player {
     this.rise = { x: s.x, z: s.z, k: this.sitK };
   }
   punch() {
+    if (this.weapon?.use()) return; // see loadout.js
     if (this.seat) this.stand();
     throwPunch(this);
   }
@@ -267,22 +269,31 @@ export class Player {
     this.v.x += ((ix / l) * c + (iz / l) * s) * 5.6;
     this.v.z += ((iz / l) * c - (ix / l) * s) * 5.6;
   }
-  hurt(d, from) {
+  // through is how much gets past a block; kind is 'knife' or 'shot' when it is worse than a fist, side the way a cut travels
+  hurt(d, from, { through = 0.15, kind, side = 1 } = {}) {
     const f = this.forward(),
       t = V().copy(from).sub(this.p).setY(0).normalize();
-    if (this.block && f.dot(t) > 0.3) {
+    if (this.block && kind !== 'shot' && f.dot(t) > 0.3) {
       const parry = this.blockT < 0.22;
       this.audio.thud(0.4);
       this.shake = Math.max(this.shake, 0.2);
       this.st = Math.max(0, this.st - (parry ? 0 : d * 0.8));
-      if (!parry) this.hp -= d * 0.15;
+      if (!parry) {
+        this.hp -= d * through;
+        if (kind) this.sore = { kind, k: 0.55 };
+      }
       return parry ? 'parry' : 'block';
     }
     if (this.seat) this.stand();
     this.hp -= d;
     this.shake = Math.min(1, 0.35 + d / 28);
     this.kick.set((Math.random() - 0.5) * 0.3, 0.13 + d * 0.006, (Math.random() - 0.5) * 0.3);
-    this.v.addScaledVector(t, -d * 0.13);
+    this.v.addScaledVector(t, -d * (kind === 'knife' ? 0.05 : 0.13));
+    if (kind) {
+      // a cut jerks you aside, a bullet folds you back
+      this.sore = { kind, k: 1 };
+      kind === 'knife' ? this.kick.set(-side * 0.24, -0.1, side * 0.24) : this.kick.set((Math.random() - 0.5) * 0.24, 0.4, (Math.random() < 0.5 ? -1 : 1) * 0.2);
+    }
     this.onHit(d);
     return 'hit';
   }
@@ -318,6 +329,7 @@ export class Player {
   }
   update(dt, keys, push, sway, strike) {
     this.keys = keys;
+    this.weapon?.tick(dt);
     tickMoves(this, dt);
     const A = this.act,
       c = Math.cos(this.yaw),
@@ -425,6 +437,7 @@ export class Player {
     }
     const rk = this.rise ? ease(clamp(this.rise.k)) : 0;
     this.shake = Math.max(0, this.shake - dt * 2.2);
+    if (this.sore && (this.sore.k -= dt * (this.sore.kind === 'shot' ? 0.75 : 1.3)) <= 0) this.sore = null;
     this.kick.multiplyScalar(Math.exp(-8 * dt));
     const n = () => (Math.random() - 0.5) * this.shake * 0.05;
     this.tilt += (-ix * 0.012 + roll - this.tilt) * (1 - Math.exp(-14 * dt));
@@ -468,9 +481,11 @@ export class Player {
     }
     this.body.grip += ((this.seat ? 0.25 : 1) - this.body.grip) * (1 - Math.exp(-10 * dt));
     this.reachOut?.(h, C, this.body);
+    this.weapon?.hold(h, C, dt, this.body);
     this.H = this.H || h;
     for (const o of 'LR') this.H[o].lerp(h[o], 1 - Math.exp(-38 * dt));
     this.LW = legW;
     this.body.update(C, this.H, ft, legW, this.seat && this.sitK > 0.35 ? this.seat : null);
+    this.weapon?.place(this.body, C);
   }
 }

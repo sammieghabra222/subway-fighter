@@ -151,6 +151,7 @@ export function makeModel(name) {
   });
   o.traverse((x) => {
     if (x.isBone || /^Bip01/.test(x.name)) bones[x.name] = x;
+    if (/_(Hand$|Finger)/.test(x.name)) x.userData.rest = x.quaternion.clone(); // open hand, for putInHand in weapons.js
     if (x.isMesh) {
       x.castShadow = true;
       x.receiveShadow = true;

@@ -1,5 +1,5 @@
 import { bytes, json } from './assets.js';
-const PACKS = ['voice', 'voice-groups', 'voice-vendors'];
+const PACKS = ['voice', 'voice-groups', 'voice-vendors', 'voice-fear'];
 // Train, station and fight sounds are synthesised; every spoken line comes from the voice pack.
 export class Sound {
   async init() {
@@ -8,7 +8,13 @@ export class Sound {
     this.out.gain.value = 0.9;
     const cp = C.createDynamicsCompressor();
     cp.threshold.value = -14;
-    this.out.connect(cp).connect(C.destination);
+    // after a gunshot everything but the ringing in your ears goes through this and comes out dull
+    this.dull = C.createBiquadFilter();
+    this.dull.type = 'lowpass';
+    this.dull.frequency.value = 20000;
+    this.ears = C.createGain();
+    this.ears.connect(C.destination);
+    this.out.connect(this.dull).connect(cp).connect(C.destination);
     const mk = (sec, f) => {
       const b = C.createBuffer(2, C.sampleRate * sec, C.sampleRate);
       for (let k = 0; k < 2; k++) f(b.getChannelData(k));
@@ -203,6 +209,7 @@ export class Sound {
     return g;
   }
   listener(p, f) {
+    this.ear = { x: p.x, z: p.z };
     const L = this.c.listener;
     if (L.positionX) {
       L.positionX.value = p.x;
@@ -318,6 +325,137 @@ export class Sound {
     const d = this.at(pos, 1.5);
     this.noise(0.3, 'lowpass', 460, 80, 1, 0.8, d, this.brown);
     this.tone(86, 34, 0.32, 0.9, 'sine', d);
+  }
+  // ---- weapons. Layers with a shared start time, so nothing depends on timers
+  burst(d, at, dur, type, f0, f1, vol, q = 1, buf = this.white) {
+    const C = this.c,
+      t = C.currentTime + at,
+      s = C.createBufferSource(),
+      b = C.createBiquadFilter(),
+      g = C.createGain();
+    s.buffer = buf;
+    b.type = type;
+    b.Q.value = q;
+    b.frequency.setValueAtTime(f0, t);
+    b.frequency.exponentialRampToValueAtTime(f1, t + dur);
+    g.gain.setValueAtTime(vol, t);
+    g.gain.exponentialRampToValueAtTime(0.0008, t + dur);
+    s.connect(b).connect(g).connect(d);
+    s.start(t, Math.random() * 2, dur + 0.05);
+  }
+  shot(pos, v = 1) {
+    // a pistol in a closed steel box: the crack, the blast behind it, the car ringing, then the ends of the car answering
+    const C = this.c,
+      t = C.currentTime,
+      e = this.ear,
+      near = pos && e ? Math.hypot(pos.x - e.x, pos.z - e.z) : 0,
+      close = Math.max(0, 1 - near / 14) * Math.min(1, v),
+      d = this.at(pos, 2 * v);
+    this.burst(d, 0, 0.012, 'highpass', 900, 700, 2.6, 0.4);
+    this.burst(d, 0.001, 0.07, 'bandpass', 3400, 1300, 1.9, 0.5);
+    this.burst(d, 0.002, 0.34, 'lowpass', 5200, 160, 1.7, 0.5);
+    this.tone(210, 34, 0.26, 1.4, 'sine', d);
+    for (const [f, g, l] of [
+      [337, 0.13, 0.8],
+      [618, 0.1, 0.62],
+      [1141, 0.08, 0.5],
+      [1873, 0.055, 0.4],
+      [2917, 0.035, 0.3],
+    ])
+      this.tone(f * (0.99 + Math.random() * 0.02), f * 0.994, l, g, 'sine', d, 0.004);
+    for (const [at, g] of [
+      [0.021, 0.7],
+      [0.047, 0.5],
+      [0.083, 0.36],
+      [0.131, 0.24],
+      [0.19, 0.15],
+    ])
+      this.burst(this.out, at, 0.16, 'bandpass', 1500 - at * 4000, 420, g * v * 0.8, 0.6);
+    this.burst(this.out, 0.05, 1.5, 'lowpass', 950, 110, 0.5 * v, 0.5, this.brown);
+    if (close > 0.15) {
+      // what it does to your ears: everything else goes dull, and there is a whine that takes a few seconds to leave
+      const f = this.dull.frequency;
+      f.cancelScheduledValues(t);
+      f.setValueAtTime(Math.min(f.value, 20000), t);
+      f.setValueAtTime(Math.max(700, 9000 - close * 8600), t + 0.3);
+      f.exponentialRampToValueAtTime(20000, t + 1.2 + close * 2.6);
+      if (t >= (this.ringing || 0)) {
+        this.ringing = t + 1.6;
+        for (const [hz, g] of [
+          [6350, 0.03],
+          [4120, 0.014],
+        ]) {
+          const o = C.createOscillator(),
+            a = C.createGain();
+          o.frequency.value = hz;
+          a.gain.setValueAtTime(0, t);
+          a.gain.setValueAtTime(0.0001, t + 0.05);
+          a.gain.linearRampToValueAtTime(g * close, t + 0.35);
+          a.gain.exponentialRampToValueAtTime(0.0001, t + 1.6 + close * 2.6);
+          o.connect(a).connect(this.ears);
+          o.start(t);
+          o.stop(t + 4.5);
+        }
+      }
+    }
+  }
+  slash(pos, v = 1) {
+    // thin air over an edge, higher and shorter than a fist
+    const d = this.at(pos, 1);
+    this.burst(d, 0, 0.2, 'bandpass', 1700, 5600, 1 * v, 2.2);
+    this.burst(d, 0.03, 0.13, 'highpass', 5200, 7800, 0.26 * v, 0.8);
+  }
+  stab(pos, v = 1) {
+    // cloth giving way, and a dull knock behind it
+    const d = this.at(pos, 1.1 * v);
+    this.burst(d, 0, 0.05, 'bandpass', 2600, 1200, 0.5, 0.9);
+    this.burst(d, 0.012, 0.13, 'lowpass', 900, 160, 0.95, 0.8);
+    this.tone(120, 44, 0.16, 0.7, 'sine', d, 0.01);
+  }
+  draw(pos, kind) {
+    const d = this.at(pos, 1);
+    this.burst(d, 0, 0.16, 'bandpass', 900, 1900, 0.22, 0.8); // out from under clothes
+    if (kind === 'gun') {
+      this.tick(d, 0.2, 1500, 0.34);
+      this.burst(d, 0.24, 0.07, 'bandpass', 2100, 1500, 0.2, 1.4);
+      this.tick(d, 0.33, 1150, 0.42);
+    } else {
+      this.burst(d, 0.1, 0.09, 'highpass', 3800, 6800, 0.16, 1);
+      this.tick(d, 0.19, 2700, 0.42); // the blade locks
+      this.tone(5230, 5190, 0.24, 0.035, 'sine', d, 0.19);
+    }
+  }
+  tick(d, at, f, v = 0.3) {
+    // small hard metal parts meeting
+    this.burst(d, at, 0.022, 'bandpass', f * 1.5, f, v, 1.2);
+    this.tone(f * 1.9, f * 1.84, 0.045, v * 0.24, 'sine', d, at);
+    this.tone(f * 0.42, f * 0.34, 0.03, v * 0.3, 'sine', d, at);
+  }
+  click(pos) {
+    this.tick(this.at(pos, 1.5), 0, 2300, 0.6);
+  }
+  reload(pos) {
+    // magazine out, magazine in, slide back and forward
+    const d = this.at(pos, 1);
+    this.tick(d, 0, 1900, 0.3);
+    this.burst(d, 0.04, 0.14, 'bandpass', 1400, 900, 0.16, 1);
+    this.burst(d, 0.5, 0.1, 'bandpass', 900, 1500, 0.16, 1);
+    this.tick(d, 0.6, 1050, 0.55);
+    this.burst(d, 0.92, 0.09, 'bandpass', 1700, 2600, 0.24, 1.2);
+    this.tick(d, 1.02, 1350, 0.55);
+  }
+  clatter(pos, v = 1, small) {
+    // on a hard floor: a knock and a rattle. small is a spent cartridge
+    const d = this.at(pos, v);
+    let t = 0,
+      g = small ? 0.2 : 0.8;
+    for (let i = 0; i < 4; i++) {
+      const f = small ? 4300 + Math.random() * 900 : 820 + Math.random() * 500;
+      this.tick(d, t, f, g);
+      if (!small) this.tone(2350 + Math.random() * 700, 2300, 0.12, g * 0.14, 'sine', d, t);
+      t += (small ? 0.09 : 0.11) * (1 - i * 0.24) + Math.random() * 0.02;
+      g *= 0.52;
+    }
   }
   heart() {
     this.tone(62, 44, 0.15, 0.5);
