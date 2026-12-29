@@ -1,0 +1,7 @@
+# Edge servers may keep a file for one minute, so a new version reaches players
+# soon after it is published. Browsers check for a newer copy on each visit.
+customHeaders:
+  - pattern: '**'
+    headers:
+      - key: 'Cache-Control'
+        value: 'public, max-age=0, s-maxage=60, must-revalidate'
