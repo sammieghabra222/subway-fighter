@@ -100,6 +100,7 @@ export class Loadout {
     this.low = 0; // 1 = pointed at the floor
     this.tight = 0;
     this.beat = 0;
+    this.quiet = 0; // seconds in hand with nobody to use it on
     this.heat = 0; // how much the last few shots have spoiled the aim
     this.jump = 0; // recoil, 1 just after a shot
     this.n = 0;
@@ -301,6 +302,9 @@ export class Loadout {
     if (this.kind === 'knife') openKnife(this.obj, ease(clamp(this.k * 2.4 - 1.4))); // it opens on the way up
     if (P.hp <= 0) return this.fall(dt);
     if (P.seat && this.drawn) this.putAway();
+    // nobody left to point it at: back in the pocket, or nobody will ever get on this car again
+    if (!this.drawn || this.load || this.next || this.dir.people.some((p) => fairGame(p) && p.pos.distanceTo(P.p) < 9)) this.quiet = 0;
+    else if ((this.quiet += dt) > 7) this.putAway();
     if (this.live && (this.live !== P.act || this.live.hit.size)) {
       if (this.live.hit.size) this.audio.stab([...this.live.hit][0].pos, this.live.move === 'stab' ? 1 : 0.6);
       this.live = null;

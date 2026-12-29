@@ -729,6 +729,12 @@ export class Fear {
     const D = this.dir;
     if (this.dw < 1.5 || D.over || C.ride.i === C.ride.pat.s.length - 1) return;
     const left = 8.2 + C.extra - this.dw;
+    if (this.quotaAt !== this.stop) {
+      // some always stay, stuck or stubborn: a car that empties for good at the first fight leaves nobody to ride with
+      this.quotaAt = this.stop;
+      const n = D.people.filter((p) => p.state === 'calm' && !p.leaving && !p.boarding).length;
+      this.quota = Math.round(Math.min(n * 0.3, Math.max(0, n - 5)));
+    }
     for (const p of [...D.people]) {
       const f = p.fear;
       if (p.state !== 'calm' || p.leaving || f.v < 0.3) continue;
@@ -741,12 +747,13 @@ export class Fear {
       const d = this.door(p, 99);
       if (d === null || d === 99) continue;
       const eta = Math.abs(d - p.pos.z) / 1.7 + 1.2;
-      if (eta > left) continue;
+      if (eta > left || (this.quota < 1 && p.party?.g.quit !== this.stop)) continue;
       f.quit = this.stop;
       // friends go together, or not at all
       const g = p.party?.g,
         go = g ? (g.quit === this.stop ? g.quits : ((g.quit = this.stop), (g.quits = Math.random() < 0.8))) : f.films ? Math.random() < 0.3 : Math.random() < 0.8;
       if (!go) continue;
+      this.quota--;
       f.wait = this.dw + R(1.2, 0.05);
       C.jobs.push({ t: f.wait - this.dw, f: () => !p.gone && p.state === 'calm' && !p.leaving && !p.boarding && !C.shut && this.hurry(p, C, d) });
     }
@@ -794,7 +801,7 @@ export class Fear {
       o = m ? m.g : w || {};
     if (o.balk === undefined || worst > o.balkAt + 0.15) {
       o.balkAt = worst;
-      o.balk = Math.random() < (worst - 0.22) * 1.35 ? 2 : 1;
+      o.balk = Math.random() < Math.min(0.35, (worst - 0.22) * 0.6) ? 2 : 1;
       o.wait = 0;
     }
     if (o.balk === 1 && ++o.wait > (m ? 6 : 3)) o.balk = 0;
