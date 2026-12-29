@@ -243,6 +243,26 @@ export function dress(p, look) {
     }
   }
   p.level = 0;
+  thrifty(full[0].skeleton);
+}
+
+// Riders at a distance move at a few frames a second, so on most frames their bones are exactly where they were.
+// Then there is nothing to work out or send to the graphics card again.
+function thrifty(sk) {
+  const n = sk.bones.length,
+    was = new Float64Array(n * 16).fill(NaN);
+  sk.update = function () {
+    let same = true;
+    for (let i = 0, o = 0; i < n; i++, o += 16) {
+      const e = sk.bones[i].matrixWorld.elements;
+      for (let k = 0; k < 16; k++)
+        if (was[o + k] !== e[k]) {
+          was[o + k] = e[k];
+          same = false;
+        }
+    }
+    if (!same) THREE.Skeleton.prototype.update.call(sk);
+  };
 }
 export function setLevel(p, l, shadow = true) {
   // -1 hides them

@@ -24,6 +24,7 @@ const canvas = $('view'),
   rr = new THREE.WebGLRenderer({ canvas, antialias: false, powerPreference: 'high-performance' });
 rr.shadowMap.enabled = true;
 rr.shadowMap.type = THREE.PCFShadowMap;
+rr.shadowMap.autoUpdate = false; // drawn every other frame, see frame()
 rr.toneMapping = THREE.ACESFilmicToneMapping;
 rr.toneMappingExposure = 0.86;
 const cam = new THREE.PerspectiveCamera(74, 1, 0.04, 900);
@@ -52,13 +53,24 @@ function size() {
 addEventListener('resize', size);
 function pipeline() {
   composer?.dispose();
-  const rt = new THREE.WebGLRenderTarget(4, 4, { type: THREE.HalfFloatType, samples: 4 });
+  const rt = new THREE.WebGLRenderTarget(4, 4, {
+    type: THREE.HalfFloatType,
+    samples: 4,
+    depthTexture: new THREE.DepthTexture(4, 4, THREE.UnsignedIntType),
+  });
   composer = new EffectComposer(rr, rt);
   composer.addPass(new RenderPass(scene, cam));
   ao = new GTAOPass(scene, cam, 4, 4);
   ao.blendIntensity = 0.95;
   ao.updateGtaoMaterial({ radius: 0.32, distanceExponent: 1.4, thickness: 0.6, scale: 1.15, samples: 12 });
   ao.enabled = fx;
+  // read depth from the picture just drawn, rather than drawing the whole train a second time to get it
+  const base = ao.render;
+  let depth = null;
+  ao.render = function (r, w, b) {
+    if (depth !== b.depthTexture) this.setGBuffer((depth = b.depthTexture));
+    base.call(this, r, w, b);
+  };
   composer.addPass(ao);
   composer.addPass(new UnrealBloomPass(new THREE.Vector2(4, 4), 0.2, 0.5, 1.05));
   composer.addPass(new OutputPass());
@@ -744,7 +756,8 @@ $('go').onclick = async () => {
   go();
 };
 
-let lt = 0;
+let lt = 0,
+  odd = false;
 function frame(now) {
   requestAnimationFrame(frame);
   let dt = Math.min(0.05, (now - lt) / 1000);
@@ -769,6 +782,7 @@ function frame(now) {
       slow = 0;
     }
   }
+  if ((odd = !odd)) rr.shadowMap.needsUpdate = true;
   composer.render(dt);
 }
 (async () => {
@@ -793,7 +807,10 @@ function frame(now) {
     step: (n = 1, dt = 1 / 30) => {
       for (let i = 0; i < n; i++) tick(dt);
     },
-    draw: () => composer.render(0.016),
+    draw: () => {
+      rr.shadowMap.needsUpdate = true;
+      composer.render(0.016);
+    },
     get g() {
       return G;
     },
