@@ -1,0 +1,150 @@
+{
+ "roommates": {"kind":"friends","roles":[{"s":"f","v":"af_bella","cast":["female_adult_08","female_adult_12","female_adult_01"]},{"s":"f","v":"af_nova","cast":["female_adult_14","female_adult_05","female_adult_09"]}],
+  "hey":["Hey! What is wrong with you?","Oh my God, leave her alone!"],"stop":["Stop. Stop it, it's not worth it!","Come on, let's just get off here!"],
+  "scenes":[
+   [[0,"He sent the renewal. Guess."],[1,"Two hundred more."],[0,"Four-fifty."],[1,"Four-fifty? The oven is storage!"],[0,"He says the building has character."],[1,"The building has a mouse, and the mouse has a routine."],[0,"Honestly, the mouse is the best roommate we've had."]],
+   [[0,"So he shows up with a spreadsheet."],[1,"To the date?"],[0,"Of his exes. With a column called lessons."],[1,"No. What did you do?"],[0,"I asked what the color coding meant."],[1,"And?"],[0,"I was already in it. In yellow."]],
+   [[1,"Did you water my plant while I was away?"],[0,"Define water."],[1,"You had one job."],[0,"I talked to it every day. It just didn't like what I had to say."]]
+  ]},
+ "metsguys": {"kind":"friends","roles":[{"s":"m","v":"am_michael","cast":["male_adult_20","male_adult_12","male_adult_04"]},{"s":"m","v":"am_puck","cast":["male_adult_16","male_adult_18","male_adult_07"]}],
+  "hey":["Yo! Yo, back up off him!","Hey, hey! What are you doing?"],"stop":["Chill, chill! Look at me. Walk away.","Bro, no. Not today. Let's go."],
+  "scenes":[
+   [[0,"I'm done with the Mets."],[1,"You said that in April."],[0,"In April I was angry. Now I'm at peace."],[1,"You're wearing the socks."],[0,"The socks were a gift."],[1,"From who?"],[0,"From me."]],
+   [[1,"So the left one falls out, bounces twice, and goes right onto the tracks."],[0,"Just the left?"],[1,"Just the left. Then a rat walks up and looks at it."],[0,"He take it?"],[1,"He thought about it. Then he left it there."],[0,"That's how you know they don't hold a charge."]],
+   [[0,"My landlord fixed the heat."],[1,"Finally! How is it?"],[0,"It's ninety. In every room. I'm sleeping next to an open window in a tank top."],[1,"Did you call him?"],[0,"He said, you asked for heat."]]
+  ]},
+ "ikea": {"kind":"couple","roles":[{"s":"m","v":"am_fenrir","cast":["male_adult_04","male_adult_07","male_adult_20"]},{"s":"f","v":"af_heart","cast":["female_adult_01","female_adult_05","female_adult_12"]}],
+  "hey":["Hey! Get your hands off her!","Don't touch him! Somebody help!"],"stop":["Babe, stop. Please. Look at me.","Stop it! He's not worth it, come on!"],
+  "scenes":[
+   [[1,"What do you want for dinner?"],[0,"Anything."],[1,"Okay, Thai."],[0,"Not Thai."],[1,"So not anything."],[0,"Anything in the family of dumplings."],[1,"You could have just opened with dumplings."]],
+   [[0,"If we move in together, we save eleven hundred a month."],[1,"That's very romantic."],[0,"And I love you."],[1,"In that order?"],[0,"The number was just fresh in my head."]],
+   [[1,"Your mother asked if I eat enough."],[0,"That means she likes you."],[1,"Then she asked if you eat enough."],[0,"That means she's worried about the first answer."]]
+  ]},
+ "gtrain": {"kind":"couple","roles":[{"s":"f","v":"af_kore","cast":["female_adult_12","female_adult_14","female_adult_08"]},{"s":"m","v":"am_adam","cast":["male_adult_12","male_adult_09","male_adult_16"]}],
+  "hey":["What are you doing? Leave him alone!","Whoa, whoa! That's my girlfriend!"],"stop":["No! We are leaving. Right now.","Hey, hey. Breathe. Come here."],
+  "scenes":[
+   [[1,"She lives off the G."],[0,"So it's long distance."],[1,"It's four miles."],[0,"On the G, that's a relationship with a time zone."],[1,"She's my sister. I just want my air mattress back."]],
+   [[0,"You told them we'd be there at seven."],[1,"We'll be there at seven."],[0,"It's seven-twenty."],[1,"Then we'll be there at seven for a very long time."],[0,"I'm telling them it was the train."],[1,"It's always the train. That's what it's for."]]
+  ]},
+ "office": {"kind":"work","roles":[{"s":"f","v":"af_sarah","cast":["business_female_02","female_adult_15","female_adult_09"]},{"s":"m","v":"am_eric","cast":["business_male_01","male_adult_03","business_male_04"]},{"s":"f","v":"af_alloy","cast":["female_adult_05","female_adult_09","female_adult_14"]}],
+  "hey":["Excuse me! Leave them alone!","Hey! Back off, right now!","Stop it! What is the matter with you?"],"stop":["This is not who you are. Sit down.","Okay, that's enough. Walk away.","Please, let's just change cars."],
+  "scenes":[
+   [[1,"He replied all."],[0,"To the whole floor?"],[1,"To the whole company. To say, please stop replying all."],[2,"And then London replied all."],[0,"I turned my phone off and ate a yogurt in the stairwell."],[2,"That was you? I thought somebody was crying."],[0,"It can be two things."]],
+   [[2,"She said we're a family."],[1,"Never good."],[2,"Then she cancelled the holiday party."],[0,"To be fair, my family did that too."],[1,"Last year's party was one cheese."],[2,"One cheese and a slideshow."]],
+   [[0,"If one more person says circle back, I'm getting off and living at this station."],[1,"Let's put a pin in that."],[0,"I will end you."],[2,"Can we take it offline?"]]
+  ]},
+ "kitchen": {"kind":"work","roles":[{"s":"m","v":"am_onyx","cast":["male_adult_12","delivery_male_01","male_adult_20"]},{"s":"f","v":"af_river","cast":["female_adult_08","female_adult_01","female_adult_12"]}],
+  "hey":["Hey! Hey! Back up!","Are you serious right now? Leave him alone!"],"stop":["We got work tomorrow. Let it go.","No no no. Sit down. I'm not closing without you."],
+  "scenes":[
+   [[0,"Table nine sent back the soup."],[1,"Why?"],[0,"Too wet."],[1,"What did chef say?"],[0,"Nothing. He just looked at the soup for a long time."],[1,"I felt that."]],
+   [[1,"I can't feel my feet."],[0,"That's how you know it was a double."],[1,"You doing anything tomorrow?"],[0,"I'm going to lie on the floor and look at the fan."],[1,"Living the dream."]]
+  ]},
+ "campus": {"kind":"students","roles":[{"s":"m","v":"am_liam","cast":["male_adult_16","male_adult_09","male_adult_04"]},{"s":"f","v":"af_jessica","cast":["female_adult_12","female_adult_08","female_adult_01"]},{"s":"f","v":"af_sky","cast":["female_adult_14","female_adult_01","female_adult_08"]}],
+  "hey":["Yo, what the hell, man!","Leave them alone! Oh my God!","Somebody pull the thing! Do something!"],"stop":["Dude, stop, people are filming!","Can we please just go?","Stop! You have a final tomorrow!"],
+  "scenes":[
+   [[1,"Did you do your part of the project?"],[0,"I made the title slide."],[1,"It says Group Three. We're group five."],[0,"I left room for growth."],[2,"I'm going to email the professor."],[0,"Saying what?"],[2,"Goodbye, mostly."]],
+   [[2,"I had three naps today."],[1,"That's just sleeping badly."],[2,"No, each one had its own intention."],[0,"Which one was during my presentation?"],[2,"The healing one."]],
+   [[0,"If I get an eighty-one on the final, I pass."],[1,"What did you get on the midterm?"],[0,"My name. I got my name right."],[2,"That's a foundation."]]
+  ]},
+ "nightout": {"kind":"night","roles":[{"s":"f","v":"af_aoede","cast":["female_adult_01","female_adult_15","female_adult_12"]},{"s":"f","v":"af_nicole*0.25+af_bella*0.35+af_river*0.4","cast":["female_adult_08","female_adult_14","female_adult_05"]},{"s":"m","v":"am_echo","cast":["male_adult_04","male_adult_18","male_adult_16"]}],
+  "hey":["Hey! Don't you touch her!","Oh, absolutely not! Back up!","Yo! What is your problem?"],"stop":["Babe, no! Not in these shoes!","We are getting pizza. We are not doing this.","Stop, stop, stop. It's over. Come on."],
+  "scenes":[
+   [[0,"Where is your other shoe?"],[1,"It's with Diane."],[0,"Who's Diane?"],[1,"From the bathroom line. She's going through a lot."],[2,"So you gave her a shoe?"],[1,"She gave me perspective."]],
+   [[2,"Okay. Pizza vote. Hands up."],[0,"Two hands."],[1,"I don't have hands anymore, I have pizza sensors."],[2,"Dollar slice or real slice?"],[0,"It's one-fifty now."],[1,"Don't say that. Not tonight."]],
+   [[1,"The DJ played the same song for forty minutes."],[2,"It was three songs."],[1,"It was one song with moods."],[0,"I cried at two of them."]]
+  ]},
+ "momson": {"kind":"family","roles":[{"s":"f","v":"af_kore*0.4+af_alloy*0.6","cast":["female_adult_09","business_female_02"]},{"s":"m","v":"am_liam*0.5+am_echo*0.5","cast":["male_adult_16","male_adult_04","male_adult_20"]}],
+  "hey":["That is my son! Get away from him!","Hey! That's my mom!"],"stop":["You stop that this instant!","Mom! Mom, please, let it go."],
+  "scenes":[
+   [[0,"Your cousin called me."],[1,"Which one?"],[0,"The one who calls."],[1,"Mom."],[0,"I'm only saying, he has a phone, you have a phone."],[1,"I live with you."],[0,"And still."]],
+   [[1,"You don't have to hold my sleeve."],[0,"The train moves."],[1,"I'm thirty-one."],[0,"The train doesn't know that."]],
+   [[0,"What is that you're listening to?"],[1,"It's a podcast. Two guys talking."],[0,"You have two uncles for that."]]
+  ]},
+ "elders": {"kind":"couple","h":[7,22],"roles":[{"s":"m","v":"am_onyx*0.5+am_santa*0.5","cast":["business_male_04","male_adult_03"]},{"s":"f","v":"af_alloy*0.6+bf_emma*0.4","cast":["business_female_02","female_adult_09"]}],
+  "hey":["Hey! Pick on somebody your own age!","Shame on you! Shame!"],"stop":["Come on, old girl. Let it go.","Harold, sit down. Your knee!"],
+  "scenes":[
+   [[0,"That used to be a bakery."],[1,"Everything used to be a bakery."],[0,"That one had the rye."],[1,"You didn't like the rye."],[0,"I liked that it was there."]],
+   [[1,"What did the doctor say?"],[0,"He says walk more."],[1,"So why are we on the train?"],[0,"I walked to the train."]]
+  ]},
+ "primas": {"kind":"friends","lang":"es","roles":[{"s":"f","v":"ef_dora","cast":["female_adult_05","female_adult_08","female_adult_12"]},{"s":"m","v":"em_alex","cast":["male_adult_07","male_adult_18","male_adult_20"]}],
+  "hey":[["¡Oye! ¡Déjalo en paz!","Hey! Leave him alone!"],["¡Epa! ¿Qué te pasa?","Hey! What's wrong with you?"]],"stop":[["Ya, ya. Vámonos de aquí.","Enough. Let's get out of here."],["¡Tranquila! No vale la pena.","Easy! It's not worth it."]],
+  "scenes":[
+   [[1,"¿Y el jefe qué te dijo?","And what did the boss say?"],[0,"Que llegué siete minutos tarde.","That I was seven minutes late."],[1,"¿Y tú qué le dijiste?","And what did you tell him?"],[0,"Que el tren llegó siete minutos tarde y yo venía adentro.","That the train was seven minutes late and I was inside it."],[1,"Muy bien dicho.","Well said."]],
+   [[0,"Mi mamá mandó una maleta con comida.","My mother sent a suitcase full of food."],[1,"¿Una maleta entera?","A whole suitcase?"],[0,"Veintitrés kilos. Tres son de queso.","Fifty pounds. Seven of them are cheese."],[1,"Yo paso el sábado. A saludar a tu mamá, digo.","I'll come by Saturday. To say hi to your mom, I mean."],[0,"Mi mamá está en otro país.","My mom is in another country."],[1,"Entonces a saludar al queso.","Then to say hi to the cheese."]],
+   [[0,"Me subieron la renta otra vez.","They raised my rent again."],[1,"¿Y arreglaron el ascensor?","And did they fix the elevator?"],[0,"Arreglaron el letrero que dice que no funciona.","They fixed the sign that says it's broken."]]
+  ]},
+ "flushing": {"kind":"friends","lang":"zh","roles":[{"s":"f","v":"zf_xiaoxiao","cast":["female_adult_12","female_adult_08"]},{"s":"m","v":"zm_yunxi","cast":["male_adult_09"]}],
+  "hey":[["喂!你干什么!","Hey! What are you doing!"],["别碰她!","Don't touch her!"]],"stop":[["算了算了,我们走吧。","Forget it, let's go."],["别打了!快停下!","Stop fighting! Stop!"]],
+  "scenes":[
+   [[1,"我妈问我,你吃了没有。","My mom asked me if I'd eaten."],[0,"那边现在几点?","What time is it over there?"],[1,"早上四点。","Four in the morning."],[0,"她四点起来问你吃饭?","She got up at four to ask if you ate?"],[1,"我说吃了。她说,吃得不够。","I said yes. She said, not enough."]],
+   [[0,"这家店排队要两个小时。","The line at that place is two hours."],[1,"好吃吗?","Is it good?"],[0,"不知道,我排了一个半小时就饿走了。","No idea. I got too hungry after an hour and a half and left."],[1,"那我们还是回家煮面吧。","Then let's just go home and make noodles."]]
+  ]},
+ "jackson": {"kind":"family","lang":"hi","roles":[{"s":"f","v":"hf_alpha","cast":["female_adult_12","female_adult_08"]},{"s":"m","v":"hm_omega","cast":["male_adult_15","male_adult_07"]}],
+  "hey":[["अरे! छोड़ो उसे!","Hey! Let go of him!"],["अरे भाई, ये क्या कर रहे हो?","Hey brother, what are you doing?"]],"stop":[["बस करो! चलो यहाँ से।","Enough! Let's go."],["रहने दो, जाने दो।","Leave it, let it go."]],
+  "scenes":[
+   [[0,"तुमने दूध लिया?","Did you get the milk?"],[1,"दूध नहीं लिया। आम ले लिए।","No milk. I got mangoes."],[0,"कितने आम?","How many mangoes?"],[1,"दो डिब्बे। सेल थी।","Two crates. There was a sale."],[0,"और चाय किसमें बनेगी, आम में?","And we'll make tea with what, mangoes?"]],
+   [[1,"पाँच मिनट में पहुँच जाएँगे।","We'll be there in five minutes."],[0,"तुम यही बीस मिनट पहले बोले थे।","You said that twenty minutes ago."],[1,"तब भी पाँच ही मिनट थे।","It was five minutes then, too."]]
+  ]},
+ "lyon": {"kind":"tourist","lang":"fr","roles":[{"s":"f","v":"ff_siwis","cast":["female_adult_08","female_adult_14"]},{"s":"f","v":"ff_siwis*0.6+bf_emma*0.4","cast":["female_adult_01","female_adult_09"]}],
+  "hey":[["Mais ça va pas, non ?","Are you out of your mind?"],["Hé ! Laissez-la tranquille !","Hey! Leave her alone!"]],"stop":[["Arrête ! On descend, viens.","Stop! We're getting off, come on."],["Laisse tomber, s'il te plaît.","Let it go, please."]],
+  "scenes":[
+   [[0,"C'est express ou pas express ?","Is it express or not express?"],[1,"Le monsieur a dit oui.","The man said yes."],[0,"Oui à quoi ?","Yes to what?"],[1,"Je ne sais pas. Il avait l'air sûr de lui.","I don't know. He seemed confident."],[0,"Compte les arrêts, je surveille la carte.","You count the stops, I'll watch the map.","map"]],
+   [[1,"Tu as vu ? Personne ne regarde personne.","Did you see? Nobody looks at anybody."],[0,"C'est comme à Paris.","It's like Paris."],[1,"Non. Ici, ils sont polis quand ils t'ignorent.","No. Here they're polite when they ignore you."],[0,"J'adore cette ville.","I love this city."]]
+  ]},
+ "bologna": {"kind":"tourist","lang":"it","roles":[{"s":"f","v":"if_sara","cast":["female_adult_12","female_adult_05"]},{"s":"m","v":"im_nicola","cast":["male_adult_02","male_adult_18"]}],
+  "hey":[["Ehi! Lascialo stare!","Hey! Leave him alone!"],["Ma che fai? Sei matto?","What are you doing? Are you crazy?"]],"stop":[["Basta! Andiamo via, subito!","Enough! We're leaving, now!"],["Lascia perdere, dai, vieni.","Let it go, come on."]],
+  "scenes":[
+   [[1,"Quanto hai pagato quel caffè?","How much did you pay for that coffee?"],[0,"Sette dollari.","Seven dollars."],[1,"Sette? C'era dentro anche la tazza?","Seven? Was the cup included?"],[0,"Era grande come un secchio.","It was the size of a bucket."],[1,"Allora domani ne prendiamo uno in due.","Then tomorrow we share one."]],
+   [[0,"Guarda, guarda! Il treno accanto va più veloce!","Look, look! The train next to us is going faster!","window"],[1,"Facci una foto!","Take a picture of us!","photo"],[0,"È venuta mossa.","It came out blurry."],[1,"Perfetto. Così sembra vero.","Perfect. That makes it look real."]]
+  ]},
+ "recife": {"kind":"tourist","lang":"pt","roles":[{"s":"f","v":"pf_dora","cast":["female_adult_08","female_adult_01"]},{"s":"m","v":"pm_alex","cast":["male_adult_12","male_adult_04"]}],
+  "hey":[["Ei! Larga ele!","Hey! Let go of him!"],["Que isso, cara? Para com isso!","What is this, man? Stop it!"]],"stop":[["Chega! Vamos embora!","Enough! Let's go!"],["Calma, calma. Deixa pra lá.","Easy, easy. Let it go."]],
+  "scenes":[
+   [[1,"Eu estou usando três casacos.","I'm wearing three coats."],[0,"Aqui dentro está trinta graus.","It's eighty-five degrees in here."],[1,"Lá fora está zero. Eu não sei quem eu sou.","It's freezing outside. I don't know who I am."],[0,"Tira um, pelo menos.","Take one off, at least."],[1,"E carregar? Nunca.","And carry it? Never."]],
+   [[0,"Quantas estações faltam?","How many stops to go?","map"],[1,"Quatro. Ou nove.","Four. Or nine."],[0,"Como assim, quatro ou nove?","What do you mean, four or nine?"],[1,"Depende se o trem está de bom humor.","Depends if the train is in a good mood."]]
+  ]},
+ "osaka": {"kind":"tourist","lang":"ja","roles":[{"s":"f","v":"jf_alpha","cast":["female_adult_12","female_adult_08"]},{"s":"m","v":"jm_kumo","cast":["male_adult_09"]}],
+  "hey":[["ちょっと!やめてください!","Hey! Please stop!"],["何するんですか!","What are you doing!"]],"stop":[["もういいから、行こう。","That's enough, let's go."],["やめて!危ないよ!","Stop! It's dangerous!"]],
+  "scenes":[
+   [[0,"今の放送、わかった?","Did you understand that announcement?"],[1,"全然。英語だった?","Not at all. Was it English?"],[0,"たぶん。","Probably."],[1,"みんな動かないから、大丈夫だよ。","Nobody's moving, so we're fine."]],
+   [[1,"見て、窓の外!","Look, out the window!","window"],[0,"真っ暗だけど。","It's pitch black."],[1,"ニューヨークの真っ暗だよ。","It's New York pitch black."],[0,"じゃあ、写真撮ろう。","Then let's take a picture.","photo"]]
+  ]},
+ "leeds": {"kind":"tourist","roles":[{"s":"f","v":"bf_emma","cast":["female_adult_09","female_adult_14"]},{"s":"m","v":"bm_george","cast":["male_adult_03","male_adult_16"]}],
+  "hey":["Excuse me! Leave him alone!","Oi! That's quite enough!"],"stop":["Stop it, you're on holiday!","Leave it, love. Leave it."],
+  "scenes":[
+   [[1,"Right. We want downtown, which is south, which is down."],[0,"So why is the number going up?"],[1,"It isn't meant to do that.",0,"map"],[0,"Shall we ask someone?"],[1,"Let's give it one more stop."],[0,"That's what you said in Queens."]],
+   [[0,"I saw a rat carrying a whole croissant."],[1,"Not a whole one."],[0,"A whole one, Peter. He had plans."],[1,"Better breakfast than ours."]],
+   [[1,"Nobody's said mind the gap."],[0,"I minded it anyway."],[1,"It was enormous."]]
+  ]},
+ "ohio": {"kind":"tourist","roles":[{"s":"m","v":"am_adam*0.5+am_michael*0.5","cast":["male_adult_18","business_male_04"]},{"s":"f","v":"af_heart*0.5+af_sarah*0.5","cast":["female_adult_01","female_adult_09"]}],
+  "hey":["Hey now! Hey! Cut that out!","Sir! Sir! You stop that!"],"stop":["Honey, come on. This isn't the vacation.","Just come sit by me. Please."],
+  "scenes":[
+   [[1,"Is my bag zipped?"],[0,"Your bag is zipped."],[1,"Check it again."],[0,"You're wearing it on your front, hon. You can see it."],[1,"I can see it. I can't trust it."]],
+   [[0,"That's four stops since the hotel."],[1,"I got five."],[0,"Did you count the hotel?",0,"map"],[1,"You have to count the hotel!"]],
+   [[1,"I said good morning to that lady."],[0,"What'd she say?"],[1,"She took out one earphone, looked at me, and put it back in."],[0,"That's a hug, here."]]
+  ]},
+ "madrid": {"kind":"tourist","lang":"es","roles":[{"s":"m","v":"em_santa","cast":["male_adult_07","business_male_04"]},{"s":"f","v":"ef_dora*0.65+if_sara*0.35","cast":["female_adult_05","female_adult_14"]}],
+  "hey":[["¡Eh! ¡Suéltala!","Hey! Let go of her!"],["¡Pero bueno! ¡Déjale!","What on earth! Leave him alone!"]],"stop":[["Venga, déjalo ya. Vámonos.","Come on, drop it. Let's go."],["¡Para! ¡Que estamos de vacaciones!","Stop! We're on vacation!"]],
+  "scenes":[
+   [[1,"¿Este va hacia arriba o hacia abajo?","Does this one go up or down?","map"],[0,"Va hacia adelante.","It goes forward."],[1,"Qué gracioso.","Very funny."],[0,"Si vemos el mar, nos bajamos.","If we see the ocean, we get off."]],
+   [[0,"Huele a pretzel.","It smells like pretzel."],[1,"Llevas uno en el bolsillo.","You have one in your pocket."],[0,"Es para luego.","It's for later."],[1,"Ese luego fue ayer.","That later was yesterday."]]
+  ]},
+ "asks": {
+  "local":{"m":"am_michael*0.4+am_onyx*0.6","f":"af_river*0.5+af_kore*0.5"},
+  "scenes":[
+   {"who":"lyon","s":"m","lines":[[0,"Excuse me, sir. Is this the express?"],["L","It was. Now it's a local. Nobody knows why."],[0,"So it stops everywhere?"],["L","Everywhere, and a couple places it's not supposed to."]]},
+   {"who":"bologna","s":"f","lines":[[1,"Sorry, please. Which is the best pizza in New York?"],["L","Whichever one's closest when you're hungry."],[0,"But we are from Italy."],["L","Then lower your expectations and raise your cholesterol."]]},
+   {"who":"recife","s":"m","lines":[[0,"Hi! Uptown is this side, or the other side?"],["L","Where you trying to go?"],[0,"To the park. The big one."],["L","You want the signs, not the colors. Letter or number, then uptown. You'll be fine."],[0,"Thank you! You are the first person to talk to us!"],["L","Don't tell anybody."]]},
+   {"who":"osaka","s":"f","lines":[[1,"Excuse me. Is it okay to eat here?"],["L","Technically, yes. Emotionally? Depends what it is."],[1,"Rice ball."],["L","Rice ball's fine, sweetheart."]]},
+   {"who":"leeds","s":"f","to":"Times Sq","lines":[[0,"Sorry to bother you. Does this one go to Times Square?"],["L","Stay on. When everybody pushes at once, that's Times Square."],[0,"Lovely. Thank you."],["L","And don't pay for a picture with the big red guy."]]},
+   {"who":"ohio","s":"m","no":"Times Sq","lines":[[1,"Excuse me, does this go to Times Square?"],["L","Not anymore it doesn't. Get off, check the map, start over."],[1,"Is it far?"],["L","It's not far. It's just not this."]]},
+   {"who":"madrid","s":"f","lines":[[0,"Perdona, sorry. Coney Island, is very far?"],["L","Take a D, F, N or Q and stay on till it runs out of city."],[0,"Until the end?"],["L","If you see a roller coaster, you made it."]]},
+   {"who":"ohio","s":"f","lines":[[0,"Ma'am, how do I know which end of the platform to get out?"],["L","You don't. You come up on the wrong corner like the rest of us."],[0,"Every time?"],["L","Thirty years, every time."]]}
+  ],
+  "you":[
+   {"who":"lyon","q":"Excuse me, you live here? This is the good direction?","yes":"Ah, thank you! You are very kind.","no":"Okay. Thank you anyway."},
+   {"who":"leeds","r":1,"q":"Sorry, you look like you know what you're doing. Is this one the express?","yes":"Brilliant. Cheers.","no":"Right. Never mind, then."},
+   {"who":"ohio","r":1,"q":"Hi! Sorry! Are we going the right way? We just want to see the bridge.","yes":"Oh, bless you. Thank you so much.","no":"That's okay! You have a good one!"},
+   {"who":"bologna","q":"Excuse me, how many stops for the center?","yes":"Thank you! Grazie!","no":"Ah. Maybe he does not know."}
+  ]}
+}

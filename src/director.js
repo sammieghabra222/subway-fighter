@@ -41,6 +41,7 @@ export class Director {
     const p = new Person(c[0], c[1]);
     p.cast = c;
     p.dir = this;
+    if (opt.party) this.crowd.parties.join(p, opt.party); // riding with friends: see parties.js
     this.scene.add(p.root);
     this.people.push(p);
     this.assign(p);
@@ -239,6 +240,7 @@ export class Director {
       }
     }
     this.manic.tick(dt, P);
+    this.crowd?.parties.tick(dt, P, eye);
     this.tension += (Math.min(1, threat) - this.tension) * dt * 2;
   }
   cool(p) {
@@ -267,6 +269,7 @@ export class Director {
         n = q;
       }
     }
+    if (this.crowd?.parties.calm(p, dt, n, d, P, eye)) return;
     if (n?.state === 'manic') return this.manic.witness(p, n, d, dt);
     if (n && d < 7) {
       p.look = n.headPos((p.lk ||= V()));

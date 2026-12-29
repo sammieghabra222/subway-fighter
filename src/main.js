@@ -187,6 +187,17 @@ function start(route, force = {}) {
       combo,
       // what the ranting riders shout, unless an announcement is on screen
       rant: (t, s) => performance.now() > (cap.busy || 0) && (cap(t, s), (cap.busy = 0)),
+      // people talking close by, in their own language with a translation underneath
+      talk: (t, en, lang, s) => {
+        if (performance.now() < (cap.busy || 0)) return;
+        cap(t, s);
+        cap.busy = 0;
+        const c = $('cap'),
+          a = Object.assign(document.createElement('span'), { lang, textContent: t });
+        c.replaceChildren(a);
+        if (en) c.append(Object.assign(document.createElement('small'), { textContent: en }));
+      },
+      announcing: () => performance.now() < (cap.busy || 0),
     });
   player.people = dir.people;
   const crowd = new Crowd(dir, car, ride, route, clock, data.stops, force);

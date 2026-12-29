@@ -1188,7 +1188,7 @@ const a1 = V(),
   q1 = new THREE.Quaternion();
 // loudness of a clip 50 times a second, 0 to 1, for moving the jaw
 const heard = new WeakMap();
-function loudness(b) {
+export function loudness(b) {
   let e = heard.get(b);
   if (e) return e;
   const d = b.getChannelData(0),

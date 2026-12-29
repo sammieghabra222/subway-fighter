@@ -5,7 +5,7 @@ import fs from 'fs';
 const [, , list = '/tmp/w/anims.txt', pack = 'anims'] = process.argv;
 const names = fs.readFileSync(list, 'utf8').trim().split('\n');
 const io = new NodeIO();
-const FPS = 20,
+const FPS = +(process.env.FPS || 20),
   idx = [],
   bufs = [];
 let off = 0;
