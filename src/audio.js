@@ -1,4 +1,5 @@
 import { bytes, json } from './assets.js';
+const PACKS = ['voice'];
 // Train, station and fight sounds are synthesised; every spoken line comes from the voice pack.
 export class Sound {
   async init() {
@@ -113,7 +114,14 @@ export class Sound {
       }
       loop('real', o, 'lowpass', 6000);
     }
-    [this.ix, this.pack] = await Promise.all([json('voice.json'), bytes('voice.bin')]);
+    // voice.bin first, then any extra packs. In every index a clip is [offset, length, caption]
+    this.ix = {};
+    await Promise.all(
+      PACKS.map(async (n) => {
+        const [ix, bin] = await Promise.all([json(n + '.json'), bytes(n + '.bin')]);
+        for (const k in ix) this.ix[k] = [...ix[k], bin];
+      }),
+    );
     this.cache = {};
     this.q = Promise.resolve();
     this.joint = 0;
@@ -129,7 +137,7 @@ export class Sound {
   async buf(k) {
     const e = this.ix[k];
     if (!e) return null;
-    return (this.cache[k] ||= this.c.decodeAudioData(this.pack.slice(e[0], e[0] + e[1])));
+    return (this.cache[k] ||= this.c.decodeAudioData(e[3].slice(e[0], e[0] + e[1])));
   }
   // queue lines on the train's speakers, one after another
   announce(list, onLine) {
