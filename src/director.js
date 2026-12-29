@@ -5,6 +5,7 @@ import { Manic } from './manic.js';
 import { Visitors } from './visitors.js';
 import { Fear } from './fear.js';
 import { Armed } from './armed.js';
+import { fairGame } from './loadout.js';
 const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z),
   R = (a, b) => b + Math.random() * (a - b),
   pick = (a) => a[(Math.random() * a.length) | 0];
@@ -599,6 +600,7 @@ export class Director {
           (h) => h.d < o.reach && h.c > (h.d < 0.6 ? o.cone - 0.4 : o.cone) && (h.bad || (h.c > 0.93 && h.d < 1.2 && o.n < 4)),
         )
         .sort((a, b) => b.bad - a.bad || a.d - b.d);
+    if (o.weapon) hits = hits.filter((h) => fairGame(h.p)); // a blade only ever finds somebody who is attacking
     // in a packed car, a swing at somebody who is fighting you does not start a second fight with a bystander
     if (this.people.some((p) => (p.state === 'fight' || p.state === 'approach') && p.pos.distanceTo(P.p) < 2.4)) hits = hits.filter((h) => h.bad);
     for (const h of hits.slice(0, Math.max(0, o.n - A.hit.size))) {

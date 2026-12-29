@@ -155,6 +155,7 @@ export class Player {
     this.dodge = 0;
     this.seat = null;
     this.sitK = 0;
+    this.weapon = null; // a Loadout, if they got on carrying something
   }
   look(dx, dy) {
     this.yaw -= dx;
@@ -215,6 +216,7 @@ export class Player {
     this.rise = { x: s.x, z: s.z, k: this.sitK };
   }
   punch() {
+    if (this.weapon?.use()) return; // see loadout.js
     if (this.seat) this.stand();
     throwPunch(this);
   }
@@ -327,6 +329,7 @@ export class Player {
   }
   update(dt, keys, push, sway, strike) {
     this.keys = keys;
+    this.weapon?.tick(dt);
     tickMoves(this, dt);
     const A = this.act,
       c = Math.cos(this.yaw),
@@ -478,9 +481,11 @@ export class Player {
     }
     this.body.grip += ((this.seat ? 0.25 : 1) - this.body.grip) * (1 - Math.exp(-10 * dt));
     this.reachOut?.(h, C, this.body);
+    this.weapon?.hold(h, C, dt, this.body);
     this.H = this.H || h;
     for (const o of 'LR') this.H[o].lerp(h[o], 1 - Math.exp(-38 * dt));
     this.LW = legW;
     this.body.update(C, this.H, ft, legW, this.seat && this.sitK > 0.35 ? this.seat : null);
+    this.weapon?.place(this.body, C);
   }
 }

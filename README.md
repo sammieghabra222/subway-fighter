@@ -20,6 +20,7 @@ To run it yourself: `npm install`, then `npm run dev` and open the address it pr
 - `src/visitors.js`: sellers, people asking for change, musicians and dancers, and what the G key does with them (`src/visitor-props.js`, lines in `src/visits.json`; made by `tools/assets/visitors.py`, `visitors.mjs` and `visitors_say.py`). `dir.visitors.spawn("candy")` brings one in
 - `src/weapons.js`: the knives and the pistol, their damage, and how a hand holds them. `src/armed.js`: attackers who carry one. `dir.armed.arm(person, 'gun')` hands one over
 - `src/player.js`: movement, punches, kicks, pole and bar swings
+- `src/loadout.js`: the player's own weapon, picked under "Carrying" on the menu (nothing, knife or gun; `GAME.start(id, { carry: 'gun' })` in tests). X takes it out or puts it away, click slashes or fires, S or W + click stabs, R reloads. It works only on people who are attacking: `fairGame` decides who that is. The numbers are `MINE` in `src/weapons.js`
 - `src/audio.js`: recorded and synthesised train sounds, and the announcement speakers
 - `tools/assets/`: scripts that produced `public/assets` (they expect source files under `/tmp`)
 
