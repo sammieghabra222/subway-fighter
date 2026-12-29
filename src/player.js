@@ -327,7 +327,7 @@ export class Player {
         }
       }
   }
-  update(dt, keys, push, sway, strike) {
+  update(dt, keys, sway, strike) {
     this.keys = keys;
     this.weapon?.tick(dt);
     tickMoves(this, dt);
@@ -336,6 +336,7 @@ export class Player {
       s = Math.sin(this.yaw);
     let ix = (keys.KeyD ? 1 : 0) - (keys.KeyA ? 1 : 0),
       iz = (keys.KeyS ? 1 : 0) - (keys.KeyW ? 1 : 0);
+    this.walking = !!(ix || iz);
     const l = Math.hypot(ix, iz) || 1,
       sp = (this.block ? 1.1 : 2.5) * (A?.plant ?? 1);
     const swinging = A && (A.type === 'pole' || A.type === 'bar'),
@@ -355,7 +356,7 @@ export class Player {
       } else if (Math.abs(w) > 1.75) this.yaw += w - Math.sign(w) * 1.75;
     } else if (!swinging) {
       this.v.x += (((ix / l) * c + (iz / l) * s) * sp - this.v.x) * k;
-      this.v.z += (((iz / l) * c - (ix / l) * s) * sp + push * 0.28 - this.v.z) * k;
+      this.v.z += (((iz / l) * c - (ix / l) * s) * sp - this.v.z) * k; // the train never moves you: only your feet do
       this.p.addScaledVector(this.v, dt);
     }
     this.blockT = this.block ? this.blockT + dt : 0;

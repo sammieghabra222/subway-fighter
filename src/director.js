@@ -183,14 +183,15 @@ export class Director {
   get hot() {
     return this.people.filter((p) => ['muttering', 'erratic', 'fixated', 'approach', 'fight'].includes(p.state));
   }
-  provoke(p, quick) {
+  // an ordinary passenger, hit once too often, hits back
+  provoke(p) {
     if (p.state !== 'calm' || p.leaving || p.boarding) return false;
     const s = this.stage;
     p.state = 'muttering';
     p.t = 0;
     p.power = 1 + s * 0.13;
-    p.hp = p.max = Math.round((quick ? 34 : 40) + s * 6);
-    p.dur = quick ? 0.1 : R(6, 4) * Math.max(0.45, 1 - s * 0.06);
+    p.hp = p.max = Math.round(34 + s * 6);
+    p.dur = 0.1;
     p.twitch = 0.6;
     p.anger = 0;
     p.style = pick(['boxer', 'wild', 'kicker', 'shover']);
@@ -211,12 +212,11 @@ export class Director {
     if (!inStation && !this.over) {
       this.next -= dt;
       if (this.next < 0 && hot.length < max) {
-        const c = this.people.filter((p) => p.state === 'calm' && !p.leaving && !p.boarding && !this.fear.shaken(p) && Math.abs(p.pos.z - P.p.z) > 1.6);
-        if (c.length) {
-          this.provoke(pick(c));
-          this.wave++;
-        }
-        this.next = Math.max(4, R(19, 12) - this.stage * 1.6);
+        // only ever one of the riders who shout at the world. Ordinary passengers do not start fights
+        const p = this.manic.ready(P);
+        if (p) this.manic.turn(p, P);
+        else this.manic.fetch();
+        this.next = p ? Math.max(4, R(19, 12) - this.stage * 1.6) : 4;
       }
     }
     let threat = 0;
@@ -609,10 +609,25 @@ export class Director {
       this.damage(h.p, o, P);
     }
   }
+  // an ordinary passenger caught by a blow: hurt, frightened, and out of there. They have no wish to fight you
+  bumped(p, o, P) {
+    p.knock = (p.knock || V()).set(p.pos.x - P.p.x, 0, p.pos.z - P.p.z).normalize().multiplyScalar(p.sit ? 0 : Math.min(1.6, o.knock || 1));
+    p.recoil = 0.4;
+    p.recoilS = R(0.4, -0.4);
+    this.audio.thud(0.6, p.pos, o.zone);
+    this.bark(p, 'hu', 0.9);
+    this.fear.struck(p, P);
+    this.hooks.msg?.('That passenger was minding their own business');
+  }
   damage(p, o, P) {
     if (p.state === 'visitor') return this.visitors.struck(p, o, P);
     if (p.state === 'calm') {
-      if (!this.provoke(p, true)) return;
+      if (p.leaving || p.boarding) return;
+      if (this.t - (p.hitAt ?? -99) > 12) p.hits = 0;
+      p.hitAt = this.t;
+      p.hits = (p.hits || 0) + 1;
+      if (p.hits < 3) return this.bumped(p, o, P);
+      this.provoke(p);
       if (p.seat) {
         p.seat.free = true;
         p.seat = null;
@@ -622,7 +637,7 @@ export class Director {
       p.path = [];
       this.go(p, 'fight');
       p.cd = 0.8;
-      this.hooks.msg?.('That passenger was minding their own business');
+      this.hooks.msg?.('You kept hitting them. Now they are defending themselves');
     } else if (p.state !== 'fight') {
       if (p.seat) {
         p.seat.free = true;

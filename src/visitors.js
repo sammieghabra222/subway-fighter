@@ -413,7 +413,7 @@ export class Visitors {
         T.g?.gain.setTargetAtTime(this.pa ? 0.25 : p.visit.act.kind === 'show' ? 1.3 : 1.1, D.audio.c.currentTime, 0.3); // turned down under announcements
       }
       // nobody walks through them
-      if (!P.seat && !P.act && !p.leaving && !p.boarding) {
+      if (P.walking && !P.seat && !P.act && !p.leaving && !p.boarding) {
         const dx = P.p.x - p.pos.x,
           dz = P.p.z - p.pos.z,
           d = Math.hypot(dx, dz);
@@ -430,7 +430,7 @@ export class Visitors {
     });
     this.fall(dt);
     this.eating(dt, P);
-    this.gates(dt, all);
+    this.gates(dt, all.concat(D.manic.all));
   }
   gates(dt, all) {
     // the doors between cars slide open for whoever is passing through

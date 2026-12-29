@@ -14,7 +14,7 @@ To run it yourself: `npm install`, then `npm run dev` and open the address it pr
 - `src/car.js`: car interiors, except the newer numbered-line cars (2, 4, 5, 7), which are in `src/ntt.js`: `ntt-shell.js` (walls, ceiling, windows), `ntt-fit.js` (seats, poles, doors) and `ntt-prints.js` (strip maps, LED sign, ads, stickers). `src/world.js`: tunnels, elevated track, stations
 - `src/prints.js`: the system map, posters, notices and wall screens in the cars, and the close-up view of the map (M). The map is drawn by `tools/assets/map.mjs`, with lettering fixes in `map-labels.json`
 - `src/crowd.js`: how many people are aboard, where they stand and sit, boarding and leaving, platform crowds. `src/lod.js`: cheaper bodies and clothing colors. `src/ridership.js`: train loads by station and hour, and the New York clock
-- `src/director.js`: passengers and attackers. Stages are muttering, erratic, fixated, approach, fight
+- `src/director.js`: passengers and attackers. Only the manic riders (`src/manic.js`) ever start a fight. Stages are muttering, erratic, fixated, approach, fight
 - `src/manic.js`: the riders who rant at the world: their routines, moods, voices, belongings (`src/manic-props.js`) and how bystanders react. `src/rants.json` holds everything they say
 - `src/parties.js`: people who ride together, visitors, their talk and how they react as a group; what they wear and hold is in `src/party-props.js`. `src/talk.json` holds every line with its translation (voices: `tools/assets/talk_say.py`)
 - `src/fear.js`: how ordinary riders take fright, from looking away to getting down on the floor, and who runs for the doors (voices: `tools/assets/fear_say.py`)

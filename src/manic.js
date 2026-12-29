@@ -8,7 +8,7 @@ const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z),
   mix = (a) => [...a].sort(() => Math.random() - 0.5);
 
 // The riders who shout at the world. They have been living rough, they have a lot to say, and very little of it is about
-// the player. Each one lives in the state 'manic', working through routines from rants.json: a routine is a generator that
+// the player. Nobody else on the train ever starts a fight. Each one lives in the state 'manic', working through routines from rants.json: a routine is a generator that
 // moves the body, while the lines of the rant play on top of it. Some eventually turn on the player and go into the
 // director's usual erratic > fixated > approach > fight chain; hitting one skips straight to the fight.
 //
@@ -50,6 +50,10 @@ export class Manic {
   get all() {
     return this.dir.people.filter((p) => p.manic);
   }
+  // the ones on their feet, or able to be
+  get up() {
+    return this.all.filter((p) => !p.leaving && p.state !== 'down' && p.state !== 'beaten');
+  }
   // the ones making enough noise to be looked at
   get loud() {
     return this.all.filter(
@@ -59,17 +63,14 @@ export class Manic {
   // ---- when one gets on
   due(place) {
     if (this.rate <= 0) return false;
-    const s = this.dir.stage,
-      n = this.all.length;
+    const s = this.dir.stage;
     if (this.at !== s) {
-      // one decision for each stop: nearly always somebody by the second one
+      // one decision for each stop: always somebody from the second one on, and more of them the longer you ride
       this.at = s;
-      this.want = Math.random() < (this.seen ? 0.6 * this.rate : s >= 2 ? 1 : s ? 0.3 + this.rate * 0.7 : this.rate);
-      this.two = this.rate > 0.75 && Math.random() < this.rate * 0.6;
+      this.want = s >= 2 || Math.random() < 0.3 + this.rate * 0.7;
+      this.cap = (s < 2 ? 1 : s < 5 ? 2 : 3) + (this.rate > 0.75 && Math.random() < this.rate * 0.6 ? 1 : 0);
     }
-    if (!this.want || n >= (this.two ? 2 : 1)) return false;
-    this.want = this.two && !n;
-    return true;
+    return this.want && this.up.length < Math.min(this.cap, 3);
   }
   spawn(place) {
     const c = this.pool.shift(),
@@ -82,7 +83,7 @@ export class Manic {
     p.dir = D;
     p.state = 'manic';
     p.idle = 'm_idle_nervous_03';
-    const gentle = Math.random() < 0.3;
+    const gentle = Math.random() < 0.2; // harmless, unless you give them a reason
     p.manic = {
       who: c[2],
       L,
@@ -90,6 +91,7 @@ export class Manic {
       deck: [],
       heat: 0.2,
       ire: 0,
+      gentle,
       fuse: this.fuse() * (gentle ? 5 : 1),
       stare: 0,
       stops: 0,
@@ -259,16 +261,43 @@ export class Manic {
     M.ire += h * dt;
     if (M.asleep || inStation || this.dir.over || this.dir.t < 12 || p.sit) return false;
     if (M.ire < M.fuse || this.dir.hot.length >= Math.min(4, 1 + Math.floor(this.dir.stage / 2))) return false;
+    this.turn(p, P);
+    return true;
+  }
+  // somebody who might turn on you now, if there is anybody
+  ready(P) {
+    const l = this.up.filter((p) => p.state === 'manic' && !p.boarding && !p.manic.asleep && !p.manic.gentle && this.dir.t > (p.manic.calmTill || 0) && Math.abs(p.pos.z - P.p.z) > 1.6);
+    return l.length ? pick(l) : null;
+  }
+  // nobody aboard who would: one may come through from the next car, where the doors between cars are not locked
+  fetch() {
+    const D = this.dir,
+      { L } = D.car;
+    if (this.rate <= 0 || !D.visitors.through || D.crowd?.dwell || this.up.length >= 2 || this.up.some((p) => p.boarding || !p.manic.gentle)) return null;
+    const p = this.spawn(false);
+    if (!p) return null;
+    const z0 = this.all.length % 2 ? 1 : -1,
+      e = p.seat ? D.seatFront(p.seat) : p.stand,
+      x = (Math.sign(e.x) || 1) * 0.3;
+    p.pos.set(0, 0, z0 * (L / 2 + 1.7));
+    p.yaw = z0 > 0 ? Math.PI : 0;
+    p.boarding = true;
+    p.walk([{ x: 0, z: z0 * (L / 2 + 0.3) }, { x: 0, z: z0 * (L / 2 - 1.2) }, { x, z: e.z }, e], 1.05, 'm_walk_neutral', () => {
+      p.boarding = false;
+      D.sitDown(p);
+    });
+    return p;
+  }
+  turn(p, P) {
     this.stats(p);
     this.dir.go(p, 'erratic');
     this.dir.wave++;
     p.twitch = 1;
-    p.anger = M.P.seat ? 0.6 : 1.4;
+    p.anger = P.seat ? 0.6 : 1.4;
     p.dur = R(10, 7);
     p.nextAct = 0;
     p.rolled = false;
     p.ignored = 0;
-    return true;
   }
   // out of the routine, whatever they were in the middle of
   drop(p, to) {
@@ -300,6 +329,7 @@ export class Manic {
     p.state = 'manic';
     M.ire = 0;
     M.fuse = 0.4 + this.fuse() * 2;
+    M.calmTill = this.dir.t + 20;
     this.home(p);
     M.g = null;
     M.heat = 0.5;

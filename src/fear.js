@@ -121,6 +121,15 @@ export class Fear {
     E.until = this.t + 7;
     this.startle(pos);
   }
+  // the player hit this one: they want to be anywhere else, and so do the people beside them
+  struck(p, P) {
+    this.alarm('fight', P.p);
+    this.source('you', P.p).until = this.t + 6;
+    const f = p.fear || make(p);
+    f.v = Math.max(f.v, 0.85);
+    f.shock = f.jolt = 1;
+    f.d = f.n = 0;
+  }
   source(who, pos) {
     let S = this.src.get(who);
     if (!S) this.src.set(who, (S = { who, pos, person: null, kind: '', sev: 0, rad: 1, room: 0, until: 0, on: 0, armed: '', since: this.t, idle: 1 }));

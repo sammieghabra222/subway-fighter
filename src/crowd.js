@@ -593,10 +593,10 @@ export class Crowd {
       if (hot.length && p.look) p.face(p.look.x, p.look.z, 1 - Math.exp(-1.6 * dt));
       else if (!p.step && p.stand.yaw !== undefined) p.face(p.pos.x + Math.sin(p.stand.yaw), p.pos.z + Math.cos(p.stand.yaw), 1 - Math.exp(-2 * dt));
     }
-    // wedged in tight, you feel it too, but you can always shove through
+    // walking into people slows you down, but you can always shove through. Standing still, nobody moves you: they go around
     let touch = false;
     const core = 0.36 - Math.min(0.2, (this.stuck || 0) * 0.3);
-    if (!P.seat && !P.act)
+    if (P.walking && !P.seat && !P.act)
       for (const q of still) {
         const dx = P.p.x - q.pos.x,
           dz = P.p.z - q.pos.z,

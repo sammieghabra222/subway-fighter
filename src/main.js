@@ -515,7 +515,7 @@ function tick(dt) {
     P.weapon.doorsOpen = g.door > 0.05;
   }
   P.block = !!g.keys.KeyQ && !P.seat;
-  P.update(dt, g.over ? {} : g.keys, -g.ax, g.sway, (A, o) => D.strike(P, A, o));
+  P.update(dt, g.over ? {} : g.keys, g.sway, (A, o) => D.strike(P, A, o));
   D.update(dt, P, g.sway, r.phase === 'dwell', cam);
   g.crowd.detail(g);
   if (sound?.c) sound.listener(cam.position, P.forward());
