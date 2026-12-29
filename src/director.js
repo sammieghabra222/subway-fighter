@@ -34,6 +34,7 @@ export class Director {
     }
     this.tension += (Math.min(1, threat) - this.tension) * dt * 2;
   }
+  cool(p) { p.state = 'calm'; p.twitch = 0; p.slam = null; p.anger = 0; p.ignored = 0; p.rolled = false; p.lean = 0; p.idle = 'm_idle_neutral_04'; const away = clamp(p.pos.z + pick([-1, 1]) * R(4, 2), -this.car.L / 2 + .7, this.car.L / 2 - .7); p.walk([{ x: R(.3, -.3), z: away }], .9, 'm_walk_neutral', () => p.play(p.idle)); this.hooks.msg?.('They lost interest in you'); }
   calm(p, dt, loud, P, eye) { // bystanders notice, look, then give the person room
     if (p.leaving || p.boarding) return; let n = null, d = 99; for (const q of loud) { const k = q.pos.distanceTo(p.pos); if (k < d) { d = k; n = q; } }
     if (n && d < 7) { p.look = n.headPos(p.lk ||= V()); p.nerve = (p.nerve || 0) + dt; if (!p.sit && d < 2.3 && !p.path.length && p.nerve > .8) { const dir = Math.sign(p.pos.z - n.pos.z) || 1, z = clamp(p.pos.z + dir * 2.4, -this.car.L / 2 + .5, this.car.L / 2 - .5); if (Math.abs(z - p.pos.z) > .5) { p.walk([{ x: p.pos.x * .8, z }], 1.5, 'm_walk_fast_01', () => { p.play('m_idle_nervous_02'); }); if (Math.random() < .35 && this.t - this.barkT > 6) { this.barkT = this.t; this.audio.speak(`cr:0:${Math.random() * 7 | 0}`, p.pos, .75); } } } p.lean = p.sit ? .12 : 0; }
@@ -47,7 +48,10 @@ export class Director {
       if (p.t > .6 && this.t - (p.barkAt || -9) > R(5, 3.4)) this.bark(p, 'mu', .55); p.lean = .1 + Math.sin(p.t * 3) * .06;
       if (p.t > p.dur) { if (p.seat) { p.seat.free = true; p.seat = null; } p.sit = false; p.lean = 0; p.twitch = 1; p.legs = 0; p.dur = R(11, 7) * Math.max(.4, 1 - this.stage * .07); this.go(p, 'erratic'); p.nextAct = 0; }
     } else if (p.state === 'erratic') { // stage 2: up on their feet, pacing, shouting, hitting the poles
-      p.nextAct -= dt; if (this.t - (p.barkAt || -9) > R(4.2, 2.6)) this.bark(p, 'mu', 1.05); if (stare) p.anger += dt * 1.6; p.anger += dt * .22;
+      p.nextAct -= dt; if (this.t - (p.barkAt || -9) > R(4.2, 2.6)) this.bark(p, 'mu', 1.05); const quiet = P.seat && !stare; if (stare) { p.anger += dt * 1.6; p.ignored = 0; } if (!quiet) p.anger += dt * .22;
+      if (quiet) { // seated and not staring: they have less reason to pick you, and may let it go
+        p.t -= dt * .55; p.ignored = (p.ignored || 0) + dt; if (p.ignored > 7 && !p.rolled) { p.rolled = true; if (Math.random() < Math.max(.2, .7 - this.stage * .08)) return this.cool(p); }
+      }
       if (p.nextAct < 0) { const r = Math.random(); p.stopWalk(); if (r < .5) { const z = clamp(p.pos.z + R(4.5, 1.8) * (Math.random() < .3 ? Math.sign(P.p.z - p.pos.z) : pick([-1, 1])), -L / 2 + .7, L / 2 - .7); p.walk([{ x: R(.28, -.28), z: p.pos.z }, { x: R(.28, -.28), z }], R(1.35, .75), pick(['m_walk_drunk', 'm_walk_fast_01']), () => { p.nextAct = 0; }); p.nextAct = 5; } else if (r < .68) { const o = this.car.poles.reduce((a, b) => Math.hypot(b.x - p.pos.x, b.z - p.pos.z) < Math.hypot(a.x - p.pos.x, a.z - p.pos.z) ? b : a); p.slam = { o, t: 0, n: 0 }; p.play('m_idle_angry_01'); p.nextAct = 2; } else { p.play(pick(['m_dancing_aggressive', 'm_gestic_talk_angry_02', 'm_gestic_laugh_extreme', 'm_drunk_gestic_01', 'm_idle_shake_arms_01']), { speed: 1.15 }); p.nextAct = R(3.6, 2); } }
       if (p.slam) { const s = p.slam; s.t += dt; p.face(s.o.x, s.o.z, 1 - Math.exp(-8 * dt)); const near = Math.hypot(s.o.x - p.pos.x, s.o.z - p.pos.z) < 1.2; if (near) { const x = (s.t * 1.9) % 1; p.arm.R = .95; p.armT.R.set(s.o.x, 1.35 + .35 * Math.sin(x * Math.PI), s.o.z).lerp(V(p.pos.x, 1.7, p.pos.z), .25 + .3 * Math.sin(x * Math.PI)); if (Math.floor(s.t * 1.9) > s.n) { s.n++; this.audio.clang(.75, s.o); } } if (s.t > 1.9) p.slam = null; }
       if (p.t > p.dur || p.anger > 3.4) { p.slam = null; p.stopWalk(); this.go(p, 'fixated'); p.play('m_idle_angry_02', { fade: .5, speed: .5 }); p.twitch = 0; p.dur = R(2.6, 1.7); p.barked = false; }
@@ -67,7 +71,7 @@ export class Director {
       A.t += dt; const w = A.wind, h = .13, x = A.t < w ? -ease(A.t / w) : A.t < w + h ? -1 + 2 * ((A.t - w) / h) : 1 - ease(clamp((A.t - w - h) / A.rec)), tgt = V().copy(eye); tgt.y -= .06; const s = A.side;
       if (A.kind === 'kick') { p.leg = clamp(x < 0 ? -x * .75 : .5 + x); p.legT.copy(base).addScaledVector(f, x < 0 ? .3 : .3 + .68 * x); p.legT.y = x < 0 ? .1 + .42 * -x : .52 + .5 * x; p.lean = -.22 * Math.abs(x); }
       else { const set = q => { const back = V().copy(base).addScaledVector(f, .02).addScaledVector(r, (q === 'L' ? 1 : -1) * (A.kind === 'hook' ? .52 : .26)); back.y = A.kind === 'hook' ? 1.6 : 1.3; if (x < 0) p.armT[q].lerp(back, -x); else p.armT[q].lerp(A.kind === 'shove' ? tgt.clone().setY(1.36) : tgt, x); p.arm[q] = 1; }; A.kind === 'shove' ? (set('L'), set('R')) : set(s); p.lean = .08 + .24 * x; p.leanS = (s === 'L' ? -1 : 1) * .42 * x; }
-      if (!A.done && A.t > w + h * .75) { A.done = true; this.audio.whoosh(.6); if (d < A.reach && !(P.act && (P.act.type === 'pole' || P.act.type === 'bar'))) { const o = P.hurt(A.dmg * p.power, p.pos); if (o === 'parry') { p.stun = 1.3; p.recoil = .5; this.audio.thud(.9, p.pos); this.hooks.msg?.('Parried'); } else if (o === 'hit') this.audio.thud(1); } }
+      if (!A.done && A.t > w + h * .75) { A.done = true; this.audio.whoosh(.6); if (d < A.reach && !(P.act && (P.act.type === 'pole' || P.act.type === 'bar'))) { const o = A.kind === 'kick' && P.y > .22 ? 'miss' : P.hurt(A.dmg * p.power, p.pos); if (o === 'parry') { p.stun = 1.3; p.recoil = .5; this.audio.thud(.9, p.pos); this.hooks.msg?.('Parried'); } else if (o === 'hit') this.audio.thud(1); } }
       if (A.t > w + h + A.rec) { p.atk = null; p.leanS = 0; p.cd = R(1.35, .5) / (1 + this.stage * .11); }
       return;
     }

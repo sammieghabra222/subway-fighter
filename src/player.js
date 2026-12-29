@@ -16,26 +16,32 @@ export class Body {
     this.T = { L: V(-.2, -.3, -.42), R: V(.2, -.3, -.42) }; this.F = { L: V(-.12, -1.2, -.2), R: V(.12, -1.2, -.2) }; this.legW = 0; this.q = new THREE.Quaternion(); this.grip = 1;
   }
   // hands and feet are placed in camera space, so they always sit where the player expects
-  update(cam, hands, feet, legW) {
+  update(cam, hands, feet, legW, seat) {
     for (const [k, x] of Object.entries(this.b)) if (/Arm|Forearm|Hand|Thigh|Calf|Foot|Clavicle|Spine/.test(k)) x.quaternion.copy(this.rest[k]);
-    const yaw = cam.rotation.y; this.rig.rotation.y = yaw + Math.PI; const back = .1 + legW * .1; this.rig.position.set(cam.position.x + Math.sin(yaw) * back, cam.position.y - this.headY - .06, cam.position.z + Math.cos(yaw) * back);
+    const yaw = seat ? seat.yaw + Math.PI : cam.rotation.y; this.rig.rotation.y = yaw + Math.PI; const back = .1 + legW * .1; this.rig.position.set(cam.position.x + Math.sin(yaw) * back, cam.position.y - this.headY - .06, cam.position.z + Math.cos(yaw) * back);
     this.rig.updateWorldMatrix(true, true); this.legs.forEach(m => m.visible = legW > .02); curl(this.b, this.grip);
     const t = V(), h = V();
     for (const s of 'LR') { const k = s === 'L' ? -1 : 1; t.copy(hands[s]).applyMatrix4(cam.matrixWorld); h.set(k * .75, -.8, .1).transformDirection(cam.matrixWorld); limb(this.b[`Bip01_${s}_UpperArm`], this.b[`Bip01_${s}_Forearm`], this.b[`Bip01_${s}_Hand`], t, h, 1); }
-    if (legW > .02) for (const s of 'LR') { t.copy(feet[s]).applyMatrix4(cam.matrixWorld); h.set(0, 1, -.4).transformDirection(cam.matrixWorld); limb(this.b[`Bip01_${s}_Thigh`], this.b[`Bip01_${s}_Calf`], this.b[`Bip01_${s}_Foot`], t, h, legW); }
+    if (legW > .02) for (const s of 'LR') { t.copy(feet[s]).applyMatrix4(cam.matrixWorld); seat ? h.set(Math.sin(seat.yaw) * .8, 1, Math.cos(seat.yaw) * .8) : h.set(0, 1, -.4).transformDirection(cam.matrixWorld); limb(this.b[`Bip01_${s}_Thigh`], this.b[`Bip01_${s}_Calf`], this.b[`Bip01_${s}_Foot`], t, h, legW); }
   }
 }
 
 export class Player {
   constructor(camera, scene, car, audio) {
     Object.assign(this, { camera, car, audio }); camera.rotation.order = 'YXZ'; this.body = new Body(camera, 'male_adult_06'); scene.add(this.body.rig);
-    this.p = V(0, 0, 0); this.v = V(); this.yaw = 0; this.pitch = 0; this.hp = 100; this.st = 100; this.y = 0; this.vy = 0; this.act = null; this.side = 'R'; this.bob = 0; this.shake = 0; this.kick = V(); this.tilt = 0; this.block = false; this.blockT = 0; this.onHit = () => { }; this.dodge = 0;
+    this.p = V(0, 0, 0); this.v = V(); this.yaw = 0; this.pitch = 0; this.hp = 100; this.st = 100; this.y = 0; this.vy = 0; this.act = null; this.side = 'R'; this.bob = 0; this.shake = 0; this.kick = V(); this.tilt = 0; this.block = false; this.blockT = 0; this.onHit = () => { }; this.dodge = 0; this.seat = null; this.sitK = 0;
   }
   look(dx, dy) { this.yaw -= dx; this.pitch = clamp(this.pitch - dy, -1.35, 1.35); }
   forward(o = V()) { return o.set(-Math.sin(this.yaw), 0, -Math.cos(this.yaw)); }
   start(type, dur, extra = {}) { this.act = { type, t: 0, dur, hit: new Set(), ...extra }; }
-  punch() { if (this.act || this.st < 6) return; this.side = this.side === 'L' ? 'R' : 'L'; this.st -= 7; this.start('punch', .36, { side: this.side }); this.audio.whoosh(.5); }
-  kickOut() { if (this.act || this.st < 18) return; this.st -= 20; this.start('kick', .62); this.audio.whoosh(.8); }
+  jump() { if (this.seat) return this.stand(); if (this.act || this.y > 0 || this.st < 8) return; this.st -= 7; this.vy = 3.05; this.y = .001; this.audio.whoosh(.25); }
+  seatTarget() { // the closest open seat within reach, favouring the one being looked at
+    if (this.seat || this.act || this.y > 0) return null; const f = this.forward(); let best = null, bs = 1.15; for (const s of this.car.seats) { if (!s.free) continue; const dx = s.x - this.p.x, dz = s.z - this.p.z, d = Math.hypot(dx, dz), sc = d - .35 * (dx * f.x + dz * f.z) / (d || 1); if (d < 1.25 && sc < bs) { bs = sc; best = s; } } return best;
+  }
+  sitDown() { const s = this.seatTarget(); if (!s) return false; s.free = false; this.seat = s; this.from = { x: this.p.x, z: this.p.z }; this.sitK = 0; this.turning = true; this.v.set(0, 0, 0); this.block = false; return true; }
+  stand() { const s = this.seat; if (!s) return; s.free = true; this.seat = null; this.p.x = s.x + Math.sin(s.yaw) * .5; this.p.z = s.z + Math.cos(s.yaw) * .5; this.rise = { x: s.x, z: s.z, k: this.sitK }; }
+  punch() { if (this.seat) this.stand(); if (this.act || this.st < 6) return; this.side = this.side === 'L' ? 'R' : 'L'; this.st -= 7; this.start('punch', .36, { side: this.side }); this.audio.whoosh(.5); }
+  kickOut() { if (this.seat) this.stand(); if (this.act || this.st < 18) return; this.st -= 20; this.start('kick', .62); this.audio.whoosh(.8); }
   grabTarget() {
     const f = this.forward(), P = this.p; let best = null, bd = 1.05;
     for (const o of this.car.poles) { const dx = o.x - P.x, dz = o.z - P.z, d = Math.hypot(dx, dz); if (d < bd && (dx * f.x + dz * f.z) / (d || 1) > .25) { bd = d; best = { kind: 'pole', o }; } }
@@ -44,14 +50,15 @@ export class Player {
     return null;
   }
   grab() {
-    if (this.act || this.st < 15) return; const g = this.grabTarget(); if (!g) { if (this.y === 0) { this.vy = 2.9; this.y = .001; } return; } this.st -= 18; this.audio.clang(.35); this.audio.whoosh(1);
+    if (this.seat) this.stand(); if (this.act || this.st < 15) return; const g = this.grabTarget(); if (!g) return; this.st -= 18; this.audio.clang(.35); this.audio.whoosh(1);
     if (g.kind === 'pole') { const a0 = Math.atan2(this.p.x - g.o.x, this.p.z - g.o.z), s = Math.sin(this.yaw - a0) >= 0 ? 1 : -1; this.start('pole', .82, { o: g.o, a0, s, y0: this.yaw, r: Math.max(.5, Math.hypot(this.p.x - g.o.x, this.p.z - g.o.z)) }); }
     else this.start('bar', .86, { o: g.o, dir: Math.sign(this.forward().z), z0: this.p.z, x0: this.p.x });
   }
-  dash(ix, iz) { if (this.act || this.st < 14 || this.dodge > 0) return; this.st -= 15; this.dodge = .3; const l = Math.hypot(ix, iz) || 1; if (!ix && !iz) iz = 1; const c = Math.cos(this.yaw), s = Math.sin(this.yaw); this.v.x += (ix / l * c + iz / l * s) * 5.6; this.v.z += (iz / l * c - ix / l * s) * 5.6; }
+  dash(ix, iz) { if (this.seat) this.stand(); if (this.act || this.st < 14 || this.dodge > 0) return; this.st -= 15; this.dodge = .3; const l = Math.hypot(ix, iz) || 1; if (!ix && !iz) iz = 1; const c = Math.cos(this.yaw), s = Math.sin(this.yaw); this.v.x += (ix / l * c + iz / l * s) * 5.6; this.v.z += (iz / l * c - ix / l * s) * 5.6; }
   hurt(d, from) {
     const f = this.forward(), t = V().copy(from).sub(this.p).setY(0).normalize();
     if (this.block && f.dot(t) > .3) { const parry = this.blockT < .22; this.audio.thud(.4); this.shake = Math.max(this.shake, .2); this.st = Math.max(0, this.st - (parry ? 0 : d * .8)); if (!parry) this.hp -= d * .15; return parry ? 'parry' : 'block'; }
+    if (this.seat) this.stand();
     this.hp -= d; this.shake = Math.min(1, .35 + d / 28); this.kick.set((Math.random() - .5) * .3, .13 + d * .006, (Math.random() - .5) * .3); this.v.addScaledVector(t, -d * .13); this.onHit(d); return 'hit';
   }
   collide() {
@@ -62,7 +69,9 @@ export class Player {
   update(dt, keys, push, sway, strike) {
     const A = this.act, c = Math.cos(this.yaw), s = Math.sin(this.yaw); let ix = (keys.KeyD ? 1 : 0) - (keys.KeyA ? 1 : 0), iz = (keys.KeyS ? 1 : 0) - (keys.KeyW ? 1 : 0); const l = Math.hypot(ix, iz) || 1, sp = this.block ? 1.1 : 2.5;
     const swinging = A && (A.type === 'pole' || A.type === 'bar'), k = 1 - Math.exp(-(this.dodge > 0 ? 3 : 9) * dt); this.dodge -= dt;
-    if (!swinging) { this.v.x += ((ix / l * c + iz / l * s) * sp - this.v.x) * k; this.v.z += ((iz / l * c - ix / l * s) * sp + push * .28 - this.v.z) * k; this.p.addScaledVector(this.v, dt); }
+    if (this.seat && this.sitK > .6 && (ix || iz)) this.stand();
+    if (this.seat) { const q = this.seat; this.sitK = Math.min(1, this.sitK + dt * 2.2); const u = ease(this.sitK); this.p.x = this.from.x + (q.x - this.from.x) * u; this.p.z = this.from.z + (q.z - this.from.z) * u; const w = Math.atan2(Math.sin(q.yaw + Math.PI - this.yaw), Math.cos(q.yaw + Math.PI - this.yaw)); if (this.turning) { this.yaw += w * (1 - Math.exp(-9 * dt)); if (this.sitK === 1) this.turning = false; } else if (Math.abs(w) > 1.75) this.yaw += w - Math.sign(w) * 1.75; }
+    else if (!swinging) { this.v.x += ((ix / l * c + iz / l * s) * sp - this.v.x) * k; this.v.z += ((iz / l * c - ix / l * s) * sp + push * .28 - this.v.z) * k; this.p.addScaledVector(this.v, dt); }
     this.blockT = this.block ? this.blockT + dt : 0; this.st = Math.min(100, this.st + dt * (this.block ? 9 : 21));
     if (this.y > 0) { this.vy -= 9.5 * dt; this.y = Math.max(0, this.y + this.vy * dt); if (this.y === 0) this.shake = Math.max(this.shake, .1); }
     // hands and feet, in camera space
@@ -70,17 +79,24 @@ export class Player {
     const g = this.block, h = { L: V(g ? -.085 : -.19 + bx, (g ? -.12 : -.27) + by, g ? -.33 : -.43), R: V(g ? .085 : .2 + bx, (g ? -.13 : -.29) + by, g ? -.31 : -.39) }, ft = { L: V(-.12, -1.35, -.1), R: V(.12, -1.35, -.1) }; let legW = 0, roll = 0, dp = 0, dy = 0, dyaw = 0;
     if (A) {
       A.t += dt; const t = clamp(A.t / A.dur);
-      if (A.type === 'punch') { const x = t < .3 ? ease(t / .3) : 1 - ease((t - .3) / .7), o = A.side, sg = o === 'L' ? -1 : 1; h[o].lerp(V(sg * .015, -.07, -.79), x); h[o === 'L' ? 'R' : 'L'].z += .05 * x; roll = -sg * .022 * x; dyaw = sg * .035 * x; if (t > .2 && t < .55) strike(A, { dmg: o === 'L' ? 10 : 14, reach: 1.45, cone: .8, knock: 1.1, n: 1 }); }
-      if (A.type === 'kick') { const x = t < .4 ? ease(t / .4) : 1 - ease((t - .4) / .6); legW = Math.min(1, x * 3); ft.R.set(.12, -1.1, -.35).lerp(V(.05, -.36, -1.02), x); dp = -.1 * x; if (t > .3 && t < .6) strike(A, { dmg: 20, reach: 1.75, cone: .78, knock: 3.6, n: 2 }); }
+      if (A.type === 'punch') { const x = t < .3 ? ease(t / .3) : 1 - ease((t - .3) / .7), o = A.side, sg = o === 'L' ? -1 : 1; h[o].lerp(V(sg * .015, -.07, -.79), x); h[o === 'L' ? 'R' : 'L'].z += .05 * x; roll = -sg * .022 * x; dyaw = sg * .035 * x; if (t > .2 && t < .55) strike(A, { dmg: (o === 'L' ? 10 : 14) * (this.y > .1 ? 1.4 : 1), reach: 1.45, cone: .8, knock: 1.1, n: 1 }); }
+      if (A.type === 'kick') { const x = t < .4 ? ease(t / .4) : 1 - ease((t - .4) / .6); legW = Math.min(1, x * 3); ft.R.set(.12, -1.1, -.35).lerp(V(.05, -.36, -1.02), x); dp = -.1 * x; if (t > .3 && t < .6) strike(A, { dmg: this.y > .1 ? 28 : 20, reach: 1.75, cone: .78, knock: 3.6, n: 2 }); }
       if (A.type === 'pole') { const u = ease(t), an = A.a0 + A.s * u * Math.PI * 2, r = A.r + Math.sin(t * Math.PI) * .12; this.p.x = A.o.x + Math.sin(an) * r; this.p.z = A.o.z + Math.cos(an) * r; if (Math.abs(this.p.x) > this.car.H - .3) this.p.x = Math.sign(this.p.x) * (this.car.H - .3); dyaw = A.s * u * Math.PI * 2; roll = A.s * .2 * Math.sin(t * Math.PI); legW = Math.sin(t * Math.PI); ft.L.set(-.05, -.5, -.95); ft.R.set(.2, -.42, -1.0); this.cy = 0; const pw = V(A.o.x, 1.6, A.o.z); this.gripAt = pw; if (t > .12 && t < .92) strike(A, { dmg: 26, reach: 1.6, cone: -.2, knock: 4.2, n: 6 }); }
       if (A.type === 'bar') { const u = t < .75 ? ease(t / .75) : 1; const tx = clamp(A.o.x, -.42, .42); this.p.x = A.x0 + (tx - A.x0) * Math.min(1, t * 3); this.p.z = A.z0 + A.dir * u * 2.5; dy = -.12 * Math.sin(Math.min(1, t * 2.2) * Math.PI) + .16 * Math.sin(clamp((t - .3) / .7) * Math.PI); dp = .22 * Math.sin(t * Math.PI); legW = Math.min(1, Math.sin(t * Math.PI) * 1.7); const x = Math.sin(clamp(t * 1.25) * Math.PI); ft.L.set(-.12, -.95 + .5 * x, -.5 - .5 * x); ft.R.set(.12, -.95 + .55 * x, -.5 - .52 * x); this.gripAt = V(A.o.x, A.o.y, this.p.z + A.dir * .12); if (t > .2 && t < .85) strike(A, { dmg: 34, reach: 1.75, cone: .55, knock: 5.2, n: 4 }); }
       if (t >= 1) { if (A.type === 'bar') this.v.z = A.dir * 2.2; this.act = null; this.gripAt = null; }
     }
-    this.collide();
+    if (!this.seat) this.collide();
+    const seated = this.seat ? ease(this.sitK) : 0; this.low = (this.low || 0) + (seated - (this.low || 0)) * (1 - Math.exp(-(this.seat ? 30 : 8) * dt));
+    if (this.rise) { this.rise.k -= dt * 3; if (this.rise.k <= 0) this.rise = null; } const rk = this.rise ? ease(clamp(this.rise.k)) : 0;
     this.shake = Math.max(0, this.shake - dt * 2.2); this.kick.multiplyScalar(Math.exp(-8 * dt)); const n = () => (Math.random() - .5) * this.shake * .05;
     this.tilt += ((-ix * .012 + roll) - this.tilt) * (1 - Math.exp(-14 * dt));
-    const C = this.camera; C.position.set(this.p.x + sway.x * .5 + n(), EYE + this.y + by * .8 + dy + n(), this.p.z); C.rotation.set(this.pitch + dp + this.kick.y + sway.p + n(), this.yaw + dyaw + this.kick.x + n(), this.tilt + this.kick.z + sway.x * .7); C.updateMatrixWorld(true);
+    const C = this.camera; C.position.set(this.p.x + (this.rise ? (this.rise.x - this.p.x) * rk : 0) + sway.x * .5 + n(), EYE - .45 * this.low + this.y + by * .8 + dy + n(), this.p.z + (this.rise ? (this.rise.z - this.p.z) * rk : 0)); C.rotation.set(this.pitch + dp + this.kick.y + sway.p + n(), this.yaw + dyaw + this.kick.x + n(), this.tilt + this.kick.z + sway.x * .7); C.updateMatrixWorld(true);
     if (this.gripAt) { const inv = V().copy(this.gripAt).applyMatrix4(C.matrixWorldInverse); for (const o of ['L', 'R']) { const q = inv.clone(); if (q.length() > .72) q.setLength(.72); q.x += o === 'L' ? -.05 : .05; if (A?.type === 'pole') { q.x = inv.x; q.y += o === 'L' ? .1 : -.14; } h[o].copy(q); } }
-    this.H = this.H || h; for (const o of 'LR') this.H[o].lerp(h[o], 1 - Math.exp(-38 * dt)); this.LW = legW; this.body.update(C, this.H, ft, legW);
+    if (this.seat && this.sitK > .35) { // hands on your knees, feet on the floor
+      const q = this.seat, fx = Math.sin(q.yaw), fz = Math.cos(q.yaw), put = (o, side, fwd, y) => o.set(q.x + fx * fwd + fz * side, y, q.z + fz * fwd - fx * side).applyMatrix4(C.matrixWorldInverse);
+      put(h.L, .13, .33, .66); put(h.R, -.13, .33, .66); put(ft.L, .12, .42, .09); put(ft.R, -.12, .42, .09); legW = 1;
+    }
+    this.body.grip += ((this.seat ? .25 : 1) - this.body.grip) * (1 - Math.exp(-10 * dt));
+    this.H = this.H || h; for (const o of 'LR') this.H[o].lerp(h[o], 1 - Math.exp(-38 * dt)); this.LW = legW; this.body.update(C, this.H, ft, legW, this.seat && this.sitK > .35 ? this.seat : null);
   }
 }
