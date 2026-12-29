@@ -244,6 +244,21 @@ export function dress(p, look) {
   }
   p.level = 0;
   thrifty(full[0].skeleton);
+  skipBones(p.model);
+}
+
+// The renderer looks through everything visible for things to draw, and 80 bones a head adds up to thousands.
+// Hidden bones still move the body, so hide every bone that has nothing hanging from it, until something does.
+function skipBones(o) {
+  let used = !o.isBone;
+  for (const c of o.children) if (skipBones(c)) used = true;
+  if (!o.isBone) return true;
+  o.visible = used;
+  o.add = function (...a) {
+    for (let b = o; b?.isBone; b = b.parent) b.visible = true;
+    return THREE.Object3D.prototype.add.apply(o, a);
+  };
+  return used;
 }
 
 // Riders at a distance move at a few frames a second, so on most frames their bones are exactly where they were.
