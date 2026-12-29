@@ -13,22 +13,22 @@ const IRT = { len: 15.56, half: 1.24, doors: 3, doorW: 1.27 };   // numbered lin
 const B60 = { len: 18.4, half: 1.44, doors: 4, doorW: 1.27 };    // 60 ft lettered-line cars
 const B75 = { len: 22.77, half: 1.44, doors: 4, doorW: 1.27 };   // 75 ft lettered-line cars
 
-const old = { era: 'old', seat: 'bucket', layout: 'bench', wall: '#d9d2c0', floor: '#5b5650', motor: 'dc', sign: 'roll' };
-const ntt = { era: 'new', seat: 'bench', layout: 'bench', wall: '#e9ebec', floor: '#3d4148', motor: 'ac', sign: 'strip' };
+const old = { era: 'old', seat: 'bucket', layout: 'bench', wall: '#b9b5ad', steelWall: true, guard: 'rail', floor: '#29282b', motor: 'dc', sign: 'roll' };
+const ntt = { era: 'new', seat: 'bench', layout: 'bench', wall: '#e9ebec', guard: 'bars', floor: '#2d2d33', led: '#ff3b30', motor: 'ac', sign: 'strip' };
 
 export const CARS = {
-  R62:   { ...IRT, ...old, seats: ['#d9582a', '#e06a2c'], label: 'R62 (1983)', wall: '#ddd6c6' },
-  R62A:  { ...IRT, ...old, seats: ['#dd5f22', '#e8782a'], label: 'R62A (1984)' },
-  R142:  { ...IRT, ...ntt, seats: ['#4b67b0'], label: 'R142 (1999)', song: true },
-  R142A: { ...IRT, ...ntt, seats: ['#4b67b0'], label: 'R142A (1999)' },
-  R188:  { ...IRT, ...ntt, seats: ['#4a63a6'], label: 'R188 (2013)' },
-  R46:   { ...B75, ...old, seats: ['#e2742a', '#e9b23a'], layout: 'L', wall: '#d8c9a4', wood: true, label: 'R46 (1975)' },
-  R68:   { ...B75, ...old, seats: ['#dd6326', '#eaa93a'], layout: 'L', label: 'R68 (1986)' },
-  R68A:  { ...B75, ...old, seats: ['#dd6326', '#eaa93a'], layout: 'L', wall: '#dcd7ca', label: 'R68A (1988)' },
-  R143:  { ...B60, ...ntt, seats: ['#3f5fa8'], label: 'R143 (2001)' },
-  R160:  { ...B60, ...ntt, seats: ['#3b5ba5'], sign: 'find', label: 'R160 (2005)', song: true },
-  R179:  { ...B60, ...ntt, seats: ['#35549c'], sign: 'find', loop: true, label: 'R179 (2016)' },
-  R211A: { ...B60, ...ntt, doorW: 1.47, seats: ['#2456a6'], priority: '#e0ac1c', sign: 'screen', loop: true, yellow: true, doorLights: true, wall: '#f1f3f4', floor: '#353a44', label: 'R211A (2021)' },
+  R62:   { ...IRT, ...old, seats: ['#d8432a', '#e8722c', '#f0a92f'], label: 'R62 (1983)' },
+  R62A:  { ...IRT, ...old, seats: ['#d8432a', '#ea7626', '#f0a92f'], label: 'R62A (1984)' },
+  R142:  { ...IRT, ...ntt, seats: ['#8f97c4'], label: 'R142 (1999)', song: true },
+  R142A: { ...IRT, ...ntt, seats: ['#8f97c4'], label: 'R142A (1999)' },
+  R188:  { ...IRT, ...ntt, seats: ['#8a95c6'], label: 'R188 (2013)' },
+  R46:   { ...B75, ...old, seats: ['#dc4b2a', '#ec7c2b', '#e9a93a'], layout: 'L', wall: '#cdbf9c', steelWall: false, guard: 'wood', wood: true, label: 'R46 (1975)' },
+  R68:   { ...B75, ...old, seats: ['#e2552b', '#ee8a35', '#e8702b'], layout: 'L', label: 'R68 (1986)' },
+  R68A:  { ...B75, ...old, seats: ['#e2552b', '#ee8a35', '#eba03a'], layout: 'L', label: 'R68A (1988)' },
+  R143:  { ...B60, ...ntt, seats: ['#8ea6d6'], label: 'R143 (2001)' },
+  R160:  { ...B60, ...ntt, seats: ['#8aa3d8'], sign: 'find', label: 'R160 (2005)', song: true },
+  R179:  { ...B60, ...ntt, seats: ['#4a68b4'], sign: 'find', loop: true, label: 'R179 (2016)' },
+  R211A: { ...B60, ...ntt, doorW: 1.47, seats: ['#1d2b5c'], priority: '#e0ac1c', sign: 'screen', loop: true, decals: true, doorLights: true, led: '#cfd2ff', wall: '#f1f3f4', floor: '#2a2c42', label: 'R211A (2021)' },
 };
 CARS.R211S = { ...CARS.R211A, label: 'R211S (2021)' };
 CARS.R211T = { ...CARS.R211A, open: true, label: 'R211T open gangway (2021)' };

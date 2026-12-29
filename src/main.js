@@ -72,9 +72,10 @@ function tick(dt) {
     r.v = 0; r.a = 0; const hold = r.i === last ? Infinity : 8.5; if (!g.told && r.t > .4) { g.told = true; if (r.i === last) { sound?.announce([old ? 'm:clast' : 'm:last'], cap); } else sound?.announce(old ? ['m:cnext', 'c:' + nm(r.i + 1), 250, 'chime', 'm:cdoors'] : [`b:${g.route.id}:${r.pat.to}`, 200, 'n:' + nm(r.i + 1), 250, 'chime', 'm:doors'], cap); }
     if (r.i === last && r.t > 5 && !g.done) { g.done = true; finish(true); }
     if (r.t > hold && g.doorT !== -1) { g.doorT = -1; sound?.doors(false); }
-    if (r.t > hold + 2.2) { r.phase = 'run'; r.i++; r.t = 0; g.told = g.arr = g.moved = false; signs(); if (D.stage === 0) D.next = Math.min(D.next, 7); }
+    if (r.t > hold + 2.2) { r.phase = 'run'; sound?.depart(); r.i++; r.t = 0; g.told = g.arr = g.brk = g.moved = false; signs(); if (D.stage === 0) D.next = Math.min(D.next, 7); }
   } else {
     const end = r.move(dt); if (!g.moved && r.s > r.P[r.i - 1] + 118) { g.moved = true; placeStation(r.i); }
+    if (!g.brk && r.left < 8.8) { g.brk = true; sound?.arrive(); }
     if (!g.arr && r.left < 13.5) { g.arr = true; sound?.announce(old ? ['m:cthis', 'c:' + nm(r.i)] : ['f:' + nm(r.i)], cap); }
     if (end) { r.phase = 'dwell'; r.t = 0; r.v = 0; g.side = g.stSide; g.doorT = 1; g.told = false; g.stops++; D.stage = g.stops; P.hp = Math.min(100, P.hp + 14); $('sc').textContent = g.stops; signs(); sound?.brake(); setTimeout(() => { if (G === g) { sound?.doors(true); D.station(g.side, 2 + (Math.random() * 3 | 0)); } }, 500); }
   }

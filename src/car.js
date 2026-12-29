@@ -59,10 +59,11 @@ export function buildCar(spec, route, data) {
     steel: S({ color: '#c4c7ca', metalness: .5, roughness: .62, roughnessMap: br, envMapIntensity: 1.5 }),
     pole: S({ color: spec.yellow ? '#f2c313' : '#dfe2e6', metalness: spec.yellow ? .1 : 1, roughness: spec.yellow ? .38 : .17 }),
     bar: S({ color: '#dfe2e6', metalness: 1, roughness: .17 }),
-    wall: S({ color: spec.wall, roughness: isNew ? .38 : .5, side: THREE.DoubleSide }),
+    wall: spec.steelWall ? S({ color: spec.wall, metalness: .55, roughness: .55, roughnessMap: br, envMapIntensity: 1.4, side: THREE.DoubleSide }) : S({ color: spec.wall, roughness: isNew ? .38 : .5, side: THREE.DoubleSide }),
+    shell: S({ color: '#d8cfb8', roughness: .5 }),
     end: spec.wood ? S({ map: canvas(512, 512, (g, w, h) => { g.fillStyle = '#8a5c33'; g.fillRect(0, 0, w, h); for (let i = 0; i < 420; i++) { g.strokeStyle = i % 3 ? 'rgba(60,32,12,.22)' : 'rgba(205,150,95,.2)'; g.lineWidth = 1 + Math.random() * 3; const x = Math.random() * w; g.beginPath(); g.moveTo(x, 0); g.bezierCurveTo(x + 16, h * .3, x - 16, h * .6, x + 6, h); g.stroke(); } }), roughness: .45 }) : null,
     ceil: S({ color: isNew ? '#f4f5f5' : '#e6e0d0', roughness: .42, side: THREE.DoubleSide }),
-    floor: S({ map: speckle(spec.floor, isNew ? ['#8a93a3', '#20242b', '#b9c0cc', '#5a6270'] : ['#8d867a', '#38342e', '#b1a892', '#6d675d'], 11000), roughness: isNew ? .42 : .55 }),
+    floor: S({ map: speckle(spec.floor, ['#17171a', '#3b3b42', '#55555e', '#0f0f12'], 9000), roughness: .36 }),
     rubber: S({ color: '#17181a', roughness: .85 }),
     dark: S({ color: '#2b2d30', roughness: .7, metalness: .3 }),
     glass: new THREE.MeshPhysicalMaterial({ color: '#8fa3a8', transparent: true, opacity: .1, roughness: .04, metalness: 0, envMapIntensity: .7, side: THREE.DoubleSide, depthWrite: false }),
@@ -70,7 +71,7 @@ export function buildCar(spec, route, data) {
     flick: new THREE.MeshBasicMaterial({ color: '#fff6e2' }),
     sill: S({ color: '#e8c21c', roughness: .7 }),
   };
-  if (!M.end) M.end = M.wall; M.light.userData.noShadow = M.flick.userData.noShadow = true;
+  if (!M.end) M.end = spec.era === 'old' ? M.steel : M.wall; M.light.userData.noShadow = M.flick.userData.noShadow = true;
   M.light.color.multiplyScalar(2.2); M.flick.color.multiplyScalar(2.2);
   const seatM = spec.seats.map(c => S({ color: c, roughness: .34, side: THREE.DoubleSide }));
   const prioM = spec.priority ? S({ color: spec.priority, roughness: .34, side: THREE.DoubleSide }) : seatM[0];
@@ -119,26 +120,30 @@ export function buildCar(spec, route, data) {
         // conversational seating: a pair of forward- or back-facing seats by the window, then a bench along the wall
         const flip = (bi + (s > 0 ? 1 : 0)) % 2, dir = flip ? 1 : -1, z0 = flip ? a + pad : b - pad;
         const py = dir > 0 ? 0 : Math.PI, back = z0;
-        for (let k = 0; k < 2; k++) put(s * (H - .27 - k * .45), back + dir * .03, py, k ? 0 : 1);
+        for (let k = 0; k < 2; k++) put(s * (H - .27 - k * .45), back + dir * .03, py, spec.wood ? 2 : (bi + 1) % 2 ? 0 : 2);
         kit.box(M.steel, s * (H - .48), .5, back - dir * .0, .94, .86, .03);
         blocks.push([s > 0 ? H - .96 : -H, s > 0 ? H : -H + .96, Math.min(back, back + dir * .5), Math.max(back, back + dir * .5)]);
         const from = back + dir * 1.12, left = room - 1.12, m = Math.floor(left / .45);
-        for (let k = 0; k < m; k++) put(s * (H - .075), from + dir * (.225 + k * .45), wallYaw, (k + 1) % 3 === 0 ? 1 : 0);
+        for (let k = 0; k < m; k++) put(s * (H - .075), from + dir * (.225 + k * .45), wallYaw, spec.wood || s > 0 ? k % 2 : (k + 1) % 2);
+        kit.box(M.shell, s * (H - .29), .345, (from + from + dir * m * .45) / 2, .5, .06, m * .45 + .04); kit.box(M.shell, s * (H - .48), .345, back + dir * .25, .92, .06, .46); if (spec.wood) kit.box(M.end, s * (H - .48), .5, back - dir * .025, .94, .84, .02);
         const e = from + dir * m * .45; blocks.push([s > 0 ? H - .5 : -H, s > 0 ? H : -H + .5, Math.min(from, e), Math.max(from, e)]);
         kit.box(M.dark, s * (H - .2), .2, (from + e) / 2, .34, .28, Math.abs(e - from));
         kit.pipe(M.pole, [[s * (H - .97), .02, back], [s * (H - .97), 1, back], [s * (H - .97), 1.98, back], [s * (H - .8), 2.21, back]]); poles.push({ x: s * (H - .97), z: back });
       } else {
         const m = Math.floor(room / .45), st = c - m * .45 / 2;
-        for (let k = 0; k < m; k++) put(s * (H - .075), st + (k + .5) * .45, wallYaw, spec.era === 'old' ? (k >> 1) : 0, spec.priority && (k === 0 || k === m - 1) ? prioM : null);
+        for (let k = 0; k < m; k++) put(s * (H - .075), st + (k + .5) * .45, wallYaw, spec.era === 'old' ? (k < 2 || k >= m - 2 ? 2 : (bi + (s > 0 ? 1 : 0)) % 2) : 0, spec.priority && (k === 0 || k === m - 1) ? prioM : null);
         blocks.push([s > 0 ? H - .5 : -H, s > 0 ? H : -H + .5, st, st + m * .45]); kit.box(M.dark, s * (H - .17), .2, c, .3, .3, m * .45);
-        if (isNew) kit.box(M.steel, s * (H - .2), .34, c, .38, .03, m * .45);
+        kit.box(isNew ? M.steel : M.shell, s * (H - .29), isNew ? .34 : .345, c, .5, isNew ? .03 : .06, m * .45 + .03);
       }
       // windscreens at the doorways
       for (const [e, t] of [[a, 1], [b, -1]]) {
         if ((bi === 0 && e === a) || (bi === bays.length - 1 && e === b)) continue;
         const z = e + t * .035;
-        kit.box(M.steel, s * (H - .24), .58, z, .46, .74, .022); if (isNew) kit.box(M.glass, s * (H - .24), 1.27, z, .44, .6, .012);
-        kit.pipe(M.pole, [[s * (H - .5), .02, z], [s * (H - .5), 1.0, z], [s * (H - .5), 1.75, z], [s * (H - .42), 2.12, z], [s * (H - .32), 2.2, z]]);
+        const X = x => s * (H - x), P = pts => kit.pipe(M.pole, pts.map(([x, y]) => [X(x), y, z]), .015);
+        P([[.5, .3], [.5, 1.0], [.5, 1.75], [.42, 2.12], [.32, 2.2]]); kit.tube(M.pole, [X(.5), 0, z], [X(.5), .32, z], .015);
+        if (spec.guard === 'bars') { P([[.5, 1.0], [.44, 1.22], [.3, 1.28], [.04, 1.28]]); for (let i = 0; i < 5; i++) kit.tube(M.pole, [X(.5), .42 + i * .13, z], [X(.03), .54 + i * .15, z], .011); }
+        else if (spec.guard === 'wood') { kit.box(M.end, X(.25), .62, z, .47, .78, .03); P([[.02, 1.03], [.38, 1.03], [.5, .94], [.51, .6], [.5, .3], [.38, .21], [.02, .21]]); }
+        else P([[.02, .98], [.3, .95], [.45, .82], [.52, .6], [.5, .44]]);
         poles.push({ x: s * (H - .5), z });
       }
       // overhead grab bar
@@ -147,6 +152,7 @@ export function buildCar(spec, route, data) {
       // ad cards in the cove
       if (w > 1.4 && !(isNew && s < 0)) for (let i = 0, m = Math.floor(w / 1.25); i < m; i++) { const mt = adMats[(adI++) % adMats.length]; const q = new THREE.PlaneGeometry(1.12, .27); q.rotateX(.42); q.rotateY(-s * Math.PI / 2); kit.add(q, mt, [s * (H - .075), 1.985, a + w * (i + .5) / m]); }
     });
+    if (spec.decals) for (const d of doorZ) for (const t of [-1, 0, 1]) { const g = new THREE.ConeGeometry(.09, .22, 3); g.scale(1, 1, .02); g.rotateX(-Math.PI / 2); g.rotateY(s * -Math.PI / 2); kit.add(g, M.sill, [s * (H - .3), .004, d + t * .38]); }
     for (const d of doorZ) { // door headers and pockets
       kit.box(M.steel, s * (H + .02), 2.0, d, .1, .16, doorW + .1); kit.box(M.sill, s * (H - .03), .002, d, .07, .006, doorW);
       for (const t of [-1, 1]) kit.box(M.steel, s * (H + .01), .98, d + t * (doorW / 2 + .025), .08, 1.96, .05);
@@ -213,7 +219,7 @@ function signs(spec, route, data, group, bays, doorZ) {
       }
     }]);
     const tick = canvas(1024, 96, () => { });
-    list.push([tick, (g, w, h) => { g.fillStyle = '#0a0806'; g.fillRect(0, 0, w, h); g.fillStyle = '#ff9a1f'; g.textBaseline = 'middle'; const t = `${state.at ? 'THIS IS ' : 'NEXT STOP: '}${N(state.i).toUpperCase()}`; fit(g, t, w - 50, 56); g.textAlign = 'center'; g.fillText(t, w / 2, h / 2 + 2); g.globalCompositeOperation = 'destination-out'; g.globalAlpha = .55; for (let x = 0; x < w; x += 5) g.fillRect(x, 0, 1.4, h); for (let y = 0; y < h; y += 5) g.fillRect(0, y, w, 1.4); g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1; }]);
+    list.push([tick, (g, w, h) => { g.fillStyle = '#0a0806'; g.fillRect(0, 0, w, h); g.fillStyle = spec.led; g.textBaseline = 'middle'; const t = `${state.at ? 'THIS IS ' : 'NEXT STOP: '}${N(state.i).toUpperCase()}`; fit(g, t, w - 50, 56); g.textAlign = 'center'; g.fillText(t, w / 2, h / 2 + 2); g.globalCompositeOperation = 'destination-out'; g.globalAlpha = .55; for (let x = 0; x < w; x += 5) g.fillRect(x, 0, 1.4, h); for (let y = 0; y < h; y += 5) g.fillRect(0, y, w, 1.4); g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1; }]);
     for (const s of [-1, 1]) {
       bays.forEach(([a, b], i) => { if (b - a < 1.9 || s > 0) return; const w = Math.min(2.2, b - a - .3); plane(w, w * .086, glow(strip, spec.sign === 'strip' ? .85 : 1.25), [s * (H - .006), 1.845, (a + b) / 2], -s * Math.PI / 2); });
       plane(.95, .09, glow(tick, 1.7), [0, 2.1, s * (L / 2 - .012)], s > 0 ? Math.PI : 0);
