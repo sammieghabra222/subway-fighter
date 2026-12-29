@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import { canvas, speckle, brushed, bullet, fit, ad, FONT } from './textures.js';
 import { hang, PIER } from './prints.js';
+import { buildNtt } from './ntt.js';
 
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
 export class Kit {
@@ -76,7 +77,7 @@ export class Kit {
   }
 }
 
-function seatGeo(kind, w) {
+export function seatGeo(kind, w) {
   const bucket = kind === 'bucket';
   const prof = [
     [0.4, 0.33],
@@ -133,6 +134,7 @@ function seatGeo(kind, w) {
 }
 
 export function buildCar(spec, route, data) {
+  if (spec.body === 'ntt') return buildNtt(spec, route, data);
   const { len: L, half: H, doors, doorW } = spec,
     isNew = spec.era === 'new';
   const group = new THREE.Group(),
