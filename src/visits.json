@@ -1,0 +1,443 @@
+{
+ "sellers": {
+  "rosa": {
+   "voice": "ef_dora",
+   "speed": 0.95,
+   "call": [
+    "Chocolate, chicle.",
+    "Chocolates, galletas, chicles.",
+    "Candy, two dollars.",
+    "Chocolate, chicle, caramelo. Two dollars."
+   ],
+   "churros": [
+    "Churros. Churros frescos.",
+    "Churros, two dollars."
+   ],
+   "offer": [
+    "¿Chocolate?",
+    "¿Chicle?",
+    "Candy? Two dollars.",
+    "¿Un chocolate, amigo?"
+   ],
+   "thanks": [
+    "Gracias. Que Dios le bendiga.",
+    "Muchas gracias. Thank you.",
+    "Gracias, muy amable."
+   ],
+   "no": [
+    "Gracias igual.",
+    "Está bien. Gracias."
+   ],
+   "broke": [
+    "No se preocupe. Otro día."
+   ],
+   "pardon": [
+    "Permiso.",
+    "Con permiso. Gracias."
+   ],
+   "hurt": [
+    "¡Ay! ¡Por favor!",
+    "¡No! ¿Por qué?"
+   ]
+  },
+  "luz": {
+   "voice": "ef_dora*0.55+af_kore*0.45",
+   "speed": 0.98,
+   "call": [
+    "Chicle, chocolate, galletas.",
+    "Chocolates. Dos dólares.",
+    "Chocolate, gum, candy.",
+    "Dulces, chocolates. A la orden."
+   ],
+   "churros": [
+    "Churros, churros.",
+    "Churros. Dos dólares."
+   ],
+   "offer": [
+    "¿Dulces?",
+    "¿Chocolate? Two dollars.",
+    "¿Galletas?",
+    "Gum? Chocolate?"
+   ],
+   "thanks": [
+    "Gracias. Que le vaya bonito.",
+    "Thank you. God bless you.",
+    "Muchas gracias, joven."
+   ],
+   "no": [
+    "No hay problema.",
+    "Gracias. Buen viaje."
+   ],
+   "broke": [
+    "Tranquilo. Para la próxima."
+   ],
+   "pardon": [
+    "Con permiso.",
+    "Excuse me. Gracias."
+   ],
+   "hurt": [
+    "¡Ay! ¡Mis cosas!",
+    "¡Basta, por favor!"
+   ]
+  },
+  "nelly": {
+   "voice": "ef_dora*0.6+pf_dora*0.4",
+   "speed": 1.02,
+   "call": [
+    "Chocolate. Chicle. Un dulcecito.",
+    "Chicles, chocolates.",
+    "Chocolate, two dollars. Gum, two dollars.",
+    "Galletas, chocolate, chicle."
+   ],
+   "churros": [
+    "Churros calientitos.",
+    "Fresh churros. Two dollars."
+   ],
+   "offer": [
+    "¿Un chocolatito?",
+    "Chocolate? Gum?",
+    "¿Chicle, chocolate?",
+    "¿Un dulcecito?"
+   ],
+   "thanks": [
+    "Dios le pague. Gracias.",
+    "Thank you so much. Que tenga buen día.",
+    "Gracias, gracias. Cuídese."
+   ],
+   "no": [
+    "Gracias, igual.",
+    "Okay. Thank you."
+   ],
+   "broke": [
+    "No importa. Gracias por mirar."
+   ],
+   "pardon": [
+    "Permisito.",
+    "Permiso, por favor."
+   ],
+   "hurt": [
+    "¡Ay! ¿Qué hace?",
+    "¡Déjeme, por favor!"
+   ]
+  },
+  "dani": {
+   "voice": "em_alex",
+   "speed": 1.02,
+   "call": [
+    "Chocolate, chicle, two dollars.",
+    "Candy, gum, chocolate. Two dollars.",
+    "Chocolates, chicles. A la orden.",
+    "Chocolate con maní. Two dollars."
+   ],
+   "churros": [
+    "Churros, churros. Two dollars.",
+    "Churros frescos."
+   ],
+   "water": [
+    "Agua fría, agua. Two dollars.",
+    "Ice cold water. Two dollars.",
+    "Water, water. Cold water.",
+    "Agua, agua fría."
+   ],
+   "offer": [
+    "Chocolate? Two dollars.",
+    "¿Chocolate, chicle?",
+    "¿Algo dulce?",
+    "Something sweet?"
+   ],
+   "offerw": [
+    "Cold water?",
+    "¿Agua fría?"
+   ],
+   "thanks": [
+    "Gracias, jefe. Have a good one.",
+    "Thank you. Appreciate it.",
+    "Gracias. Que le vaya bien."
+   ],
+   "no": [
+    "All good. Gracias.",
+    "No problem."
+   ],
+   "broke": [
+    "It's okay. Next time."
+   ],
+   "pardon": [
+    "Permiso.",
+    "Excuse me. Sorry."
+   ],
+   "hurt": [
+    "¡Ey! ¡Tranquilo!",
+    "¡No, no, por favor!"
+   ]
+  }
+ },
+ "asking": {
+  "walt": {
+   "voice": "am_onyx*0.5+bm_lewis*0.5",
+   "speed": 0.93,
+   "scripts": [
+    [
+     "Excuse me, everybody. Sorry to bother you on your ride.",
+     "I did two tours overseas. I came home, and I'm still working on the coming home part.",
+     "There's a room for me on the first of the month. I'm forty dollars short of it.",
+     "If you can help, thank you. If you can't, a smile is good too."
+    ],
+    [
+     "Good people, I won't take long. My name's Walt.",
+     "I was a mechanic in the service. If your bike squeaks, I can tell you why from here.",
+     "Right now I'm saving for a room with a door that locks. That's the whole dream.",
+     "Anything at all. And if not, you all get home safe."
+    ]
+   ],
+   "give": [
+    "Thank you, sir. I mean that.",
+    "God bless you. That's a cup of soup and a coffee.",
+    "You didn't have to do that. Thank you.",
+    "That puts me closer. Thank you, son."
+   ],
+   "ty": [
+    "Thank you kindly.",
+    "Bless you.",
+    "That's all right. You have a good day."
+   ],
+   "bye": [
+    "Thank you for listening, folks. Have a good day."
+   ],
+   "pardon": [
+    "Excuse me, friend. Just coming through."
+   ],
+   "broke": [
+    "You looked. That counts."
+   ],
+   "hurt": [
+    "Whoa! Easy! I don't want any trouble!",
+    "Ah! Okay! I'm going, I'm going!"
+   ]
+  },
+  "june": {
+   "voice": "af_nicole*0.25+bf_emma*0.35+af_kore*0.4",
+   "speed": 0.95,
+   "scripts": [
+    [
+     "Hi, everyone. I'm sorry to interrupt. I'll be quick.",
+     "I'm between shelters this week. The one that has a bed won't take my dog.",
+     "His name is Biscuit. He's with a friend today, and he eats better than I do.",
+     "A dollar, a granola bar, anything helps. Thank you for listening."
+    ],
+    [
+     "Sorry to bother you, folks. I hate doing this.",
+     "I had an apartment until March. Then I had a hospital bill, and then I didn't have an apartment.",
+     "I'm on a list for a place. I'm number eleven. Last month I was number thirty.",
+     "If you can spare something, bless you. If you can't, wish me number ten."
+    ]
+   ],
+   "give": [
+    "Oh, thank you. My dog thanks you too.",
+    "Bless your heart. Really.",
+    "That's so kind. You just made my whole day.",
+    "Thank you, honey. You take care of yourself."
+   ],
+   "ty": [
+    "Thank you so much.",
+    "Bless you.",
+    "No worries at all. Have a good one."
+   ],
+   "bye": [
+    "Thanks for hearing me out. Have a good day, everybody."
+   ],
+   "pardon": [
+    "Sorry, hon. Could I squeeze by?"
+   ],
+   "broke": [
+    "Oh, don't you worry. I know how it is."
+   ],
+   "hurt": [
+    "Oh! Please! Please don't!",
+    "Ow! I'm leaving! I'm leaving!"
+   ]
+  },
+  "ray": {
+   "voice": "am_michael*0.5+am_fenrir*0.5",
+   "speed": 0.97,
+   "scripts": [
+    [
+     "Ladies and gentlemen, I apologize for the interruption. I know it's been a long day.",
+     "I cooked in the same kitchen for nineteen years. It closed in the spring, with no notice.",
+     "I'm not trying to get rich. I'm trying to eat tonight and make an interview in the morning.",
+     "If you can spare something, thank you. If not, get home safe."
+    ],
+    [
+     "Sorry to bother you, folks. One minute, and I'll let you get back to your phones.",
+     "My daughter starts college this fall. She thinks I'm staying with a buddy. I'm staying on this train.",
+     "I've got a job starting on the ninth. I just need to get to the ninth.",
+     "So if you've got a little change, I'd be grateful. And if you don't, no hard feelings."
+    ]
+   ],
+   "give": [
+    "Thank you, brother. I won't forget that.",
+    "My man. God bless you.",
+    "That's dinner right there. Thank you.",
+    "I appreciate you. When I'm back on my feet, I'm passing that on."
+   ],
+   "ty": [
+    "Appreciate you.",
+    "God bless.",
+    "All good. Enjoy your day."
+   ],
+   "bye": [
+    "Thank you all for your time. Have a blessed day."
+   ],
+   "pardon": [
+    "Excuse me, boss. Just getting by."
+   ],
+   "broke": [
+    "Hey, me too. All love."
+   ],
+   "hurt": [
+    "Hey! Hey! I'm not here to fight you!",
+    "Man, what was that for? I'm going."
+   ]
+  }
+ },
+ "music": {
+  "voice": "em_santa",
+  "speed": 1.0,
+  "open": [
+   "Buenas, señoras y señores. Una canción para el camino."
+  ],
+  "bye": [
+   "Gracias. Que les vaya bonito.",
+   "Muchas gracias. Thank you, New York."
+  ],
+  "give": [
+   "Gracias, caballero. Muy amable.",
+   "¡Eso! Muchas gracias.",
+   "Thank you, my friend."
+  ],
+  "ty": [
+   "Gracias.",
+   "Muy amable."
+  ],
+  "broke": [
+   "No pasa nada. Gracias por escuchar."
+  ],
+  "pardon": [
+   "Con permiso."
+  ],
+  "hurt": [
+   "¡Ay! ¡La guitarra no!"
+  ]
+ },
+ "show": {
+  "a": {
+   "voice": "am_puck",
+   "speed": 1.12
+  },
+  "b": {
+   "voice": "af_heart",
+   "speed": 1.1
+  },
+  "open": [
+   [
+    "a",
+    "Ladies and gentlemen! What time is it?"
+   ],
+   [
+    "b",
+    "Showtime!"
+   ],
+   [
+    "a",
+    "Watch your heads, watch your feet. We're professionals. Mostly."
+   ]
+  ],
+  "bye": [
+   [
+    "a",
+    "That's our time! If you liked it, show some love. If you didn't, smile anyway."
+   ]
+  ],
+  "give": [
+   [
+    "a",
+    "Yo, thank you, boss!"
+   ],
+   [
+    "a",
+    "Much love, much love."
+   ],
+   [
+    "b",
+    "Appreciate you!"
+   ]
+  ],
+  "ty": [
+   [
+    "b",
+    "Thank you!"
+   ],
+   [
+    "a",
+    "Appreciate that."
+   ]
+  ],
+  "broke": [
+   [
+    "b",
+    "It's all good. Thanks for watching."
+   ]
+  ],
+  "pardon": [
+   [
+    "a",
+    "Excuse us, excuse us."
+   ]
+  ],
+  "hurt": [
+   [
+    "a",
+    "Yo! We're dancing! What is your problem?"
+   ],
+   [
+    "b",
+    "Hey! Don't touch us!"
+   ]
+  ]
+ },
+ "riders": {
+  "no": [
+   "No, thank you.",
+   "I'm good, thanks."
+  ],
+  "buy": [
+   "Can I get one?",
+   "I'll take a chocolate."
+  ],
+  "give": [
+   "Here you go. Take care.",
+   "Here. Good luck."
+  ],
+  "clap": [
+   "Okay, that was good.",
+   "Nice!"
+  ],
+  "she": [
+   "What is wrong with you?",
+   "She's just trying to make a living!",
+   "Leave her alone!",
+   "She didn't do anything to you!"
+  ],
+  "he": [
+   "What is wrong with you?",
+   "He's just trying to get by!",
+   "Leave him alone!",
+   "He didn't do anything to you!"
+  ],
+  "they": [
+   "What is wrong with you?",
+   "Yo, get off this train!",
+   "Shame on you.",
+   "Everybody saw that."
+  ]
+ }
+}

@@ -232,6 +232,7 @@ export function outfitted(p, crowd) {
     p.solo = p.carry = null;
     return;
   }
+  if (p.party && p.solo === undefined) p.solo = null; // busy talking: see parties.js
   if (p.solo === undefined) {
     const s = assignSolo(p, p.wasTexting ? pick(['scroll', 'text', 'video']) : undefined);
     if (p.wasTexting) {
@@ -443,7 +444,8 @@ export function soloPose(p, dt, h) {
 function act(p, s, dt, h, calm, B) {
   const K = KINDS[s.kind],
     walking = p.path.length > 0,
-    want = calm && !p.fallTo && K.shape && (!!K.stay || (walking || p.slide || p.leaving || p.exit !== undefined ? s.walker : true)) ? 2 : 0;
+    wanted = p.asked || p.dir?.visitors?.eyes.get(p)?.at, // giving directions, or paying somebody
+    want = calm && !wanted && !p.fallTo && K.shape && (!!K.stay || (walking || p.slide || p.leaving || p.exit !== undefined ? s.walker : true)) ? 2 : 0;
   // the hand that is free. If that changes, put the thing away first and take it out again with the other
   const side = h ? (h.s === 'L' ? 'R' : 'L') : s.now || s.s;
   if (s.now !== side && s.k <= 0.05) s.now = side;
