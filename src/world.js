@@ -2,93 +2,305 @@ import * as THREE from 'three';
 import { Kit } from './car.js';
 import { canvas, concrete, tiles, speckle, bullet, fit, rnd, ad, FONT } from './textures.js';
 
-const S = p => new THREE.MeshStandardMaterial(p), SEG = 12, NSEG = 26;
-const hash = s => [...s].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
+const S = (p) => new THREE.MeshStandardMaterial(p),
+  SEG = 12,
+  NSEG = 26;
+const hash = (s) => [...s].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
 export const PLAT = 150; // platform length in metres
 
 // Everything outside the car. The car stays put; the world slides past along -z.
 export class World {
   constructor(scene, H) {
-    this.scene = scene; this.H = H; this.root = new THREE.Group(); scene.add(this.root);
-    const wall = concrete('#3b3833', [1, 1]), M = this.M = {
-      wall: S({ map: wall, roughness: .95 }), beam: S({ color: '#3a3f45', roughness: .7, metalness: .4 }), pipe: S({ color: '#4d3c30', roughness: .7, metalness: .4 }),
-      bed: S({ map: concrete('#2a2723', [2, 4]), roughness: 1 }), rail: S({ color: '#8d8f94', metalness: 1, roughness: .3 }),
-      lamp: new THREE.MeshBasicMaterial({ color: new THREE.Color('#ffd9a0').multiplyScalar(3) }), blue: new THREE.MeshBasicMaterial({ color: new THREE.Color('#3c7dff').multiplyScalar(3) }),
-      wood: S({ color: '#4a3a2b', roughness: 1 }), green: S({ color: '#2f5b46', roughness: .6, metalness: .3 }),
-    };
-    const X = H + .75;
+    this.scene = scene;
+    this.H = H;
+    this.root = new THREE.Group();
+    scene.add(this.root);
+    const wall = concrete('#3b3833', [1, 1]),
+      M = (this.M = {
+        wall: S({ map: wall, roughness: 0.95 }),
+        beam: S({ color: '#3a3f45', roughness: 0.7, metalness: 0.4 }),
+        pipe: S({ color: '#4d3c30', roughness: 0.7, metalness: 0.4 }),
+        bed: S({ map: concrete('#2a2723', [2, 4]), roughness: 1 }),
+        rail: S({ color: '#8d8f94', metalness: 1, roughness: 0.3 }),
+        lamp: new THREE.MeshBasicMaterial({ color: new THREE.Color('#ffd9a0').multiplyScalar(3) }),
+        blue: new THREE.MeshBasicMaterial({ color: new THREE.Color('#3c7dff').multiplyScalar(3) }),
+        wood: S({ color: '#4a3a2b', roughness: 1 }),
+        green: S({ color: '#2f5b46', roughness: 0.6, metalness: 0.3 }),
+      });
+    const X = H + 0.75;
     // tunnel piece: walls, steel columns between tracks, cables and work lights
-    const tun = new Kit(); tun.tbox(M.wall, -X - .2, 1.6, 0, .4, 7, SEG, 4); tun.tbox(M.wall, X + 4.2, 1.6, 0, .4, 7, SEG, 4); tun.tbox(M.wall, 1.7, 4.1, 0, 2 * X + 6, .4, SEG, 4);
-    for (let i = 0; i < 4; i++) { const z = -SEG / 2 + 1.5 + i * 3; tun.box(M.beam, X + .15, 1.4, z, .1, 5.4, .3); tun.box(M.beam, X + .06, 1.4, z, .03, 5.4, .34); tun.box(M.beam, X + .24, 1.4, z, .03, 5.4, .34); tun.box(M.beam, 1.6, 3.8, z, 2 * X + 6, .25, .28); }
-    for (let k = 0; k < 4; k++) tun.tube(M.pipe, [-X + .04, 2.1 + k * .13, -SEG / 2], [-X + .04, 2.1 + k * .13, SEG / 2], .035, 6);
-    tun.box(M.lamp, -X + .06, 2.75, 0, .1, .12, .5); tun.box(M.blue, X + 3.95, 1.7, 3, .08, .14, .14); tun.box(M.wall, -X + .15, -.3, 0, .5, .5, SEG);
-    const bed = new Kit(); bed.tbox(M.bed, 1.7, -1.35, 0, 2 * X + 6, .3, SEG, 3);
-    for (const x of [-.72, .72, 3.4, 4.8]) bed.box(M.rail, x, -1.1, 0, .07, .14, SEG); for (let i = 0; i < 16; i++) { bed.box(M.wood, 0, -1.2, -SEG / 2 + i * .75, 2.5, .12, .24); bed.box(M.wood, 4.1, -1.2, -SEG / 2 + i * .75, 2.5, .12, .24); }
+    const tun = new Kit();
+    tun.tbox(M.wall, -X - 0.2, 1.6, 0, 0.4, 7, SEG, 4);
+    tun.tbox(M.wall, X + 4.2, 1.6, 0, 0.4, 7, SEG, 4);
+    tun.tbox(M.wall, 1.7, 4.1, 0, 2 * X + 6, 0.4, SEG, 4);
+    for (let i = 0; i < 4; i++) {
+      const z = -SEG / 2 + 1.5 + i * 3;
+      tun.box(M.beam, X + 0.15, 1.4, z, 0.1, 5.4, 0.3);
+      tun.box(M.beam, X + 0.06, 1.4, z, 0.03, 5.4, 0.34);
+      tun.box(M.beam, X + 0.24, 1.4, z, 0.03, 5.4, 0.34);
+      tun.box(M.beam, 1.6, 3.8, z, 2 * X + 6, 0.25, 0.28);
+    }
+    for (let k = 0; k < 4; k++)
+      tun.tube(M.pipe, [-X + 0.04, 2.1 + k * 0.13, -SEG / 2], [-X + 0.04, 2.1 + k * 0.13, SEG / 2], 0.035, 6);
+    tun.box(M.lamp, -X + 0.06, 2.75, 0, 0.1, 0.12, 0.5);
+    tun.box(M.blue, X + 3.95, 1.7, 3, 0.08, 0.14, 0.14);
+    tun.box(M.wall, -X + 0.15, -0.3, 0, 0.5, 0.5, SEG);
+    const bed = new Kit();
+    bed.tbox(M.bed, 1.7, -1.35, 0, 2 * X + 6, 0.3, SEG, 3);
+    for (const x of [-0.72, 0.72, 3.4, 4.8]) bed.box(M.rail, x, -1.1, 0, 0.07, 0.14, SEG);
+    for (let i = 0; i < 16; i++) {
+      bed.box(M.wood, 0, -1.2, -SEG / 2 + i * 0.75, 2.5, 0.12, 0.24);
+      bed.box(M.wood, 4.1, -1.2, -SEG / 2 + i * 0.75, 2.5, 0.12, 0.24);
+    }
     // elevated piece: open deck, girders and railing
-    const el = new Kit(); for (const x of [-X - .9, X + 4.2]) { el.box(M.green, x, -.9, 0, .9, .1, SEG); el.box(M.green, x + Math.sign(x) * .45, -1.3, 0, .06, 1.3, SEG); el.box(M.green, x + Math.sign(x) * .45, .15, 0, .05, .05, SEG); el.box(M.green, x + Math.sign(x) * .45, -.25, 0, .04, .04, SEG); for (let i = 0; i < 5; i++) el.box(M.green, x + Math.sign(x) * .45, -.3, -SEG / 2 + i * 2.4, .05, 1, .05); }
+    const el = new Kit();
+    for (const x of [-X - 0.9, X + 4.2]) {
+      el.box(M.green, x, -0.9, 0, 0.9, 0.1, SEG);
+      el.box(M.green, x + Math.sign(x) * 0.45, -1.3, 0, 0.06, 1.3, SEG);
+      el.box(M.green, x + Math.sign(x) * 0.45, 0.15, 0, 0.05, 0.05, SEG);
+      el.box(M.green, x + Math.sign(x) * 0.45, -0.25, 0, 0.04, 0.04, SEG);
+      for (let i = 0; i < 5; i++) el.box(M.green, x + Math.sign(x) * 0.45, -0.3, -SEG / 2 + i * 2.4, 0.05, 1, 0.05);
+    }
     // buildings along the street
-    const facade = (b, lit) => canvas(256, 512, (g, w, h) => { g.fillStyle = b; g.fillRect(0, 0, w, h); for (let y = 0; y < h; y += 7) { g.fillStyle = 'rgba(0,0,0,.09)'; g.fillRect(0, y, w, 1.5); } for (let r = 0; r < 8; r++) for (let c = 0; c < 4; c++) { g.fillStyle = '#cfc4ad'; g.fillRect(14 + c * 62, 12 + r * 63, 40, 4); g.fillStyle = Math.random() < lit ? '#ffe2a8' : '#27323b'; g.fillRect(16 + c * 62, 16 + r * 63, 36, 40); g.fillStyle = 'rgba(255,255,255,.22)'; g.fillRect(16 + c * 62, 35 + r * 63, 36, 2); } }, { repeat: [1, 1] });
-    this.fac = ['#8b4b38', '#a4715a', '#7c6a5c', '#b9a58a', '#6a3b32'].map(c => S({ map: facade(c, .12), roughness: .9 }));
+    const facade = (b, lit) =>
+      canvas(
+        256,
+        512,
+        (g, w, h) => {
+          g.fillStyle = b;
+          g.fillRect(0, 0, w, h);
+          for (let y = 0; y < h; y += 7) {
+            g.fillStyle = 'rgba(0,0,0,.09)';
+            g.fillRect(0, y, w, 1.5);
+          }
+          for (let r = 0; r < 8; r++)
+            for (let c = 0; c < 4; c++) {
+              g.fillStyle = '#cfc4ad';
+              g.fillRect(14 + c * 62, 12 + r * 63, 40, 4);
+              g.fillStyle = Math.random() < lit ? '#ffe2a8' : '#27323b';
+              g.fillRect(16 + c * 62, 16 + r * 63, 36, 40);
+              g.fillStyle = 'rgba(255,255,255,.22)';
+              g.fillRect(16 + c * 62, 35 + r * 63, 36, 2);
+            }
+        },
+        { repeat: [1, 1] },
+      );
+    this.fac = ['#8b4b38', '#a4715a', '#7c6a5c', '#b9a58a', '#6a3b32'].map((c) => S({ map: facade(c, 0.12), roughness: 0.9 }));
     const roof = S({ color: '#4a4642', roughness: 1 });
     this.segs = Array.from({ length: NSEG }, (_, i) => {
-      const g = new THREE.Group(), t = tun.build(false), b = bed.build(false), e = el.build(false), city = new THREE.Group(); g.add(t, b, e, city); this.root.add(g);
-      for (const s of [-1, 1]) { const h = rnd(13, 5), d = rnd(9, 7), m = new THREE.Mesh(new THREE.BoxGeometry(d, h + 9, SEG - rnd(1.4, .1)), [this.fac[i % 5], this.fac[i % 5], roof, roof, this.fac[(i + 2) % 5], this.fac[(i + 2) % 5]]); m.position.set(s * (X + rnd(9, 6) + d / 2 + (s > 0 ? 4 : 0)), h / 2 - 9, 0); city.add(m); }
+      const g = new THREE.Group(),
+        t = tun.build(false),
+        b = bed.build(false),
+        e = el.build(false),
+        city = new THREE.Group();
+      g.add(t, b, e, city);
+      this.root.add(g);
+      for (const s of [-1, 1]) {
+        const h = rnd(13, 5),
+          d = rnd(9, 7),
+          m = new THREE.Mesh(new THREE.BoxGeometry(d, h + 9, SEG - rnd(1.4, 0.1)), [
+            this.fac[i % 5],
+            this.fac[i % 5],
+            roof,
+            roof,
+            this.fac[(i + 2) % 5],
+            this.fac[(i + 2) % 5],
+          ]);
+        m.position.set(s * (X + rnd(9, 6) + d / 2 + (s > 0 ? 4 : 0)), h / 2 - 9, 0);
+        city.add(m);
+      }
       return { g, t, e, city, k: null };
     });
     // far skyline and river for the bridges
-    this.sky = new THREE.Mesh(new THREE.SphereGeometry(600, 24, 16), new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, uniforms: { d: { value: 1 } }, vertexShader: 'varying vec3 p;void main(){p=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}', fragmentShader: 'varying vec3 p;uniform float d;void main(){float h=normalize(p).y;vec3 c=mix(vec3(.78,.84,.88),vec3(.27,.47,.72),smoothstep(0.,.5,h));gl_FragColor=vec4(c*1.15*d,1.);\n#include <tonemapping_fragment>\n#include <colorspace_fragment>\n}' })); this.sky.visible = false; this.root.add(this.sky);
-    this.far = new THREE.Group(); const fk = new Kit(), fm = S({ color: '#8ea0b0', roughness: 1 }); for (let i = 0; i < 90; i++) { const s = i % 2 ? 1 : -1, z = rnd(400, -400), h = Math.pow(Math.random(), 3) * 110 + 18; fk.box(fm, s * rnd(330, 230), h / 2 - 26, z, rnd(26, 12), h, rnd(26, 12)); } this.far.add(fk.build(false)); const water = new THREE.Mesh(new THREE.PlaneGeometry(1200, 1200).rotateX(-Math.PI / 2), S({ color: '#40606b', roughness: .22, metalness: .3 })); water.position.y = -26; this.far.add(water); this.root.add(this.far); this.far.visible = false;
-    this.X = X; this.type = () => 'tunnel'; this.station = null;
+    this.sky = new THREE.Mesh(
+      new THREE.SphereGeometry(600, 24, 16),
+      new THREE.ShaderMaterial({
+        side: THREE.BackSide,
+        depthWrite: false,
+        uniforms: { d: { value: 1 } },
+        vertexShader: 'varying vec3 p;void main(){p=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+        fragmentShader:
+          'varying vec3 p;uniform float d;void main(){float h=normalize(p).y;vec3 c=mix(vec3(.78,.84,.88),vec3(.27,.47,.72),smoothstep(0.,.5,h));gl_FragColor=vec4(c*1.15*d,1.);\n#include <tonemapping_fragment>\n#include <colorspace_fragment>\n}',
+      }),
+    );
+    this.sky.visible = false;
+    this.root.add(this.sky);
+    this.far = new THREE.Group();
+    const fk = new Kit(),
+      fm = S({ color: '#8ea0b0', roughness: 1 });
+    for (let i = 0; i < 90; i++) {
+      const s = i % 2 ? 1 : -1,
+        z = rnd(400, -400),
+        h = Math.pow(Math.random(), 3) * 110 + 18;
+      fk.box(fm, s * rnd(330, 230), h / 2 - 26, z, rnd(26, 12), h, rnd(26, 12));
+    }
+    this.far.add(fk.build(false));
+    const water = new THREE.Mesh(
+      new THREE.PlaneGeometry(1200, 1200).rotateX(-Math.PI / 2),
+      S({ color: '#40606b', roughness: 0.22, metalness: 0.3 }),
+    );
+    water.position.y = -26;
+    this.far.add(water);
+    this.root.add(this.far);
+    this.far.visible = false;
+    this.X = X;
+    this.type = () => 'tunnel';
+    this.station = null;
   }
   // type(s): what surrounds the track at distance s
-  setTrack(type) { this.type = type; for (const s of this.segs) s.k = null; }
-  setStation(info) { if (this.station) { this.root.remove(this.station.g); this.station.g.traverse(o => { if (o.geometry) o.geometry.dispose(); }); } this.station = info ? { ...info, g: this.buildStation(info) } : null; if (info) this.root.add(this.station.g); }
+  setTrack(type) {
+    this.type = type;
+    for (const s of this.segs) s.k = null;
+  }
+  setStation(info) {
+    if (this.station) {
+      this.root.remove(this.station.g);
+      this.station.g.traverse((o) => {
+        if (o.geometry) o.geometry.dispose();
+      });
+    }
+    this.station = info ? { ...info, g: this.buildStation(info) } : null;
+    if (info) this.root.add(this.station.g);
+  }
 
   update(s) {
-    const k0 = Math.round(s / SEG) - (NSEG >> 1); let out = 0;
+    const k0 = Math.round(s / SEG) - (NSEG >> 1);
+    let out = 0;
     for (let i = 0; i < NSEG; i++) {
-      const k = k0 + i, seg = this.segs[((k % NSEG) + NSEG) % NSEG], c = k * SEG; seg.g.position.z = c - s;
-      if (seg.k !== k) { seg.k = k; const t = this.type(c); seg.out = t; seg.t.visible = t === 'tunnel'; seg.e.visible = t !== 'tunnel'; seg.city.visible = t === 'open'; }
-      const st = this.station; const near = st && Math.abs(c - st.pos) < PLAT / 2 + 1; seg.t.visible = seg.out === 'tunnel' && !near; if (near && seg.out !== 'tunnel') seg.e.visible = false;
+      const k = k0 + i,
+        seg = this.segs[((k % NSEG) + NSEG) % NSEG],
+        c = k * SEG;
+      seg.g.position.z = c - s;
+      if (seg.k !== k) {
+        seg.k = k;
+        const t = this.type(c);
+        seg.out = t;
+        seg.t.visible = t === 'tunnel';
+        seg.e.visible = t !== 'tunnel';
+        seg.city.visible = t === 'open';
+      }
+      const st = this.station;
+      const near = st && Math.abs(c - st.pos) < PLAT / 2 + 1;
+      seg.t.visible = seg.out === 'tunnel' && !near;
+      if (near && seg.out !== 'tunnel') seg.e.visible = false;
       if (Math.abs(c - s) < 40 && seg.out !== 'tunnel') out++;
     }
-    const near = this.type(s); this.out = out / 7; this.sky.visible = out > 0; this.far.visible = near === 'bridge' || (near !== 'tunnel' && this.far.visible && out > 5);
+    const near = this.type(s);
+    this.out = out / 7;
+    this.sky.visible = out > 0;
+    this.far.visible = near === 'bridge' || (near !== 'tunnel' && this.far.visible && out > 5);
     if (this.station) this.station.g.position.z = this.station.pos - s;
   }
 
   buildStation({ id, name, routes, side, open, era }) {
-    const g = new THREE.Group(), k = new Kit(), H = this.H, h = hash(id + name), pw = open ? 4.2 : 5.6, e = H + .14, s = side;
+    const g = new THREE.Group(),
+      k = new Kit(),
+      H = this.H,
+      h = hash(id + name),
+      pw = open ? 4.2 : 5.6,
+      e = H + 0.14,
+      s = side;
     const tint = open ? null : ['#1f5d86', '#8b2f2a', '#2f6b4a', '#a06a1e', '#5a3a74', '#24505a'][h % 6];
     const M = {
-      plat: S({ map: speckle(open ? '#8d8a83' : '#6d6a66', ['#3d3a37', '#a7a39b', '#514d49'], 7000), roughness: .8 }), edge: S({ color: '#efc21b', roughness: .75 }),
-      tile: S({ map: tiles([1, 1]), roughness: .22 }), band: S({ color: tint || '#444', roughness: .3 }), col: S({ color: open ? '#2f5b46' : ['#3a5f7d', '#5d6b57', '#7a2f2b', '#d8d4c6'][h % 4], roughness: .45, metalness: .2 }),
-      ceil: S({ map: concrete('#8f8a80'), roughness: .9 }), lamp: new THREE.MeshBasicMaterial({ color: new THREE.Color(1, 1, .95).multiplyScalar(open ? 1 : 2.4) }), wood: S({ color: '#8a6238', roughness: .6 }), dark: S({ color: '#191b1e', roughness: .5 }), can: S({ color: '#5b6167', metalness: .6, roughness: .45 }),
+      plat: S({ map: speckle(open ? '#8d8a83' : '#6d6a66', ['#3d3a37', '#a7a39b', '#514d49'], 7000), roughness: 0.8 }),
+      edge: S({ color: '#efc21b', roughness: 0.75 }),
+      tile: S({ map: tiles([1, 1]), roughness: 0.22 }),
+      band: S({ color: tint || '#444', roughness: 0.3 }),
+      col: S({ color: open ? '#2f5b46' : ['#3a5f7d', '#5d6b57', '#7a2f2b', '#d8d4c6'][h % 4], roughness: 0.45, metalness: 0.2 }),
+      ceil: S({ map: concrete('#8f8a80'), roughness: 0.9 }),
+      lamp: new THREE.MeshBasicMaterial({ color: new THREE.Color(1, 1, 0.95).multiplyScalar(open ? 1 : 2.4) }),
+      wood: S({ color: '#8a6238', roughness: 0.6 }),
+      dark: S({ color: '#191b1e', roughness: 0.5 }),
+      can: S({ color: '#5b6167', metalness: 0.6, roughness: 0.45 }),
     };
-    k.tbox(M.plat, s * (e + pw / 2), -.14, 0, pw, .2, PLAT, 2); k.box(M.dark, s * (e + .12), -.75, 0, .2, 1.05, PLAT); k.box(M.edge, s * (e + .31), -.034, 0, .6, .014, PLAT);
+    k.tbox(M.plat, s * (e + pw / 2), -0.14, 0, pw, 0.2, PLAT, 2);
+    k.box(M.dark, s * (e + 0.12), -0.75, 0, 0.2, 1.05, PLAT);
+    k.box(M.edge, s * (e + 0.31), -0.034, 0, 0.6, 0.014, PLAT);
     const wx = s * (e + pw);
-    if (open) { // canopy on posts, windscreen panels behind
-      k.tbox(M.ceil, s * (e + pw / 2 + .1), 3.15, 0, pw + .4, .1, PLAT * .62, 3);
-      for (let z = -PLAT / 2 + 1; z < PLAT / 2; z += 2.5) { k.box(M.col, wx, .75, z, .08, 1.7, 2.44); k.box(M.dark, wx, 2.0, z, .03, .06, 2.5); k.box(M.col, wx, 1.6, z + 1.25, .1, 3.2, .1); }
+    if (open) {
+      // canopy on posts, windscreen panels behind
+      k.tbox(M.ceil, s * (e + pw / 2 + 0.1), 3.15, 0, pw + 0.4, 0.1, PLAT * 0.62, 3);
+      for (let z = -PLAT / 2 + 1; z < PLAT / 2; z += 2.5) {
+        k.box(M.col, wx, 0.75, z, 0.08, 1.7, 2.44);
+        k.box(M.dark, wx, 2.0, z, 0.03, 0.06, 2.5);
+        k.box(M.col, wx, 1.6, z + 1.25, 0.1, 3.2, 0.1);
+      }
     } else {
-      k.tbox(M.tile, wx, 1.5, 0, .2, 3.5, PLAT, 1.2); k.box(M.band, wx - s * .11, 2.33, 0, .03, .34, PLAT); k.box(M.band, wx - s * .11, .0, 0, .03, .16, PLAT);
-      k.tbox(M.ceil, s * (e + pw / 2 - 1.2), 3.3, 0, pw + 5, .15, PLAT, 3); // over the platform and the track
-      k.tbox(this.M.wall, -s * (this.X + .2), 1.6, 0, .4, 7, PLAT, 4);
+      k.tbox(M.tile, wx, 1.5, 0, 0.2, 3.5, PLAT, 1.2);
+      k.box(M.band, wx - s * 0.11, 2.33, 0, 0.03, 0.34, PLAT);
+      k.box(M.band, wx - s * 0.11, 0.0, 0, 0.03, 0.16, PLAT);
+      k.tbox(M.ceil, s * (e + pw / 2 - 1.2), 3.3, 0, pw + 5, 0.15, PLAT, 3); // over the platform and the track
+      k.tbox(this.M.wall, -s * (this.X + 0.2), 1.6, 0, 0.4, 7, PLAT, 4);
     }
     // the far side of the track gets a plain wall or rail
-    if (open) { k.box(M.col, -s * (this.X + .7), -.3, 0, .06, 1.2, PLAT); }
-    for (let z = -PLAT / 2 + 3; z < PLAT / 2; z += 4.6) { if (open && Math.abs(z) > PLAT * .31) continue; k.box(M.col, s * (e + 1.75), 1.55, z, .24, 3.3, .1); for (const t of [-1, 1]) k.box(M.col, s * (e + 1.75) + t * .11, 1.55, z, .035, 3.3, .26); }
-    for (let z = -PLAT / 2 + 2; z < PLAT / 2; z += 3.4) if (!open || Math.abs(z) < PLAT * .3) k.box(M.lamp, s * (e + .95), open ? 3.07 : 3.19, z, .16, .05, 2.3);
-    for (let z = -PLAT / 2 + 8; z < PLAT / 2; z += 19) { const bx = wx - s * .55; k.box(M.wood, bx, .42, z, .5, .06, 2.2); k.box(M.wood, bx + s * .23, .72, z, .05, .3, 2.2); for (const t of [-1, 0, 1]) k.box(M.wood, bx, .17, z + t, .46, .46, .06); k.add(new THREE.CylinderGeometry(.27, .24, .85, 14), M.can, [bx, .39, z + 2.4]); }
-    // name signs: black enamel with a white rule, plus the mosaic name tablet underground
-    const sign = S({ map: canvas(1024, 256, (c, w, hh) => { c.fillStyle = '#0c0c0d'; c.fillRect(0, 0, w, hh); c.fillStyle = '#f2f2f2'; c.fillRect(0, 26, w, 7); const n = Math.min(routes.length, 9); routes.slice(0, n).forEach((r, i) => bullet(c, 62 + i * 84, 206, 35, r)); c.fillStyle = '#fff'; fit(c, name, w - 60, 92); c.fillText(name, 30, 136); }), roughness: .35 });
-    sign.emissive.set('#fff'); sign.emissiveMap = sign.map; sign.emissiveIntensity = .22;
-    const tab = open ? null : S({ map: canvas(1024, 256, (c, w, hh) => { c.fillStyle = tint; c.fillRect(0, 0, w, hh); c.strokeStyle = '#d9c58c'; c.lineWidth = 16; c.strokeRect(20, 20, w - 40, hh - 40); c.fillStyle = '#f3efe2'; c.textAlign = 'center'; const t = name.split('-')[0].toUpperCase(); fit(c, t, w - 130, 118, 800); c.fillText(t, w / 2, 166); c.globalAlpha = .3; c.fillStyle = '#000'; for (let x = 0; x < w; x += 11) c.fillRect(x, 0, 1.4, hh); for (let y = 0; y < hh; y += 11) c.fillRect(0, y, w, 1.4); }), roughness: .3 });
-    const ry = -s * Math.PI / 2;
-    for (let z = -PLAT / 2 + 5; z < PLAT / 2; z += 9.2) {
-      if (!open || Math.abs(z) < PLAT * .31) { k.add(new THREE.PlaneGeometry(1.7, .425), sign, [s * (e + 1.6), 2.42, z], [0, ry, 0]); k.box(M.dark, s * (e + 1.64), 2.42, z, .05, .45, 1.74); }
-      if (tab) k.add(new THREE.PlaneGeometry(2.3, .575), tab, [wx - s * .135, 1.72, z + 4], [0, ry, 0]); else k.add(new THREE.PlaneGeometry(1.7, .425), sign, [wx - s * .06, 1.5, z + 4], [0, ry, 0]);
-      const m = this.ads || (this.ads = [0, 1, 2, 3, 4, 5, 6, 7].map(i => S({ map: ad(i), roughness: .3 }))); if (!open) k.add(new THREE.PlaneGeometry(1.9, .95), m[(h + (z | 0) + 99) % 8], [wx - s * .13, 1.35, z + .4], [0, ry, 0]);
+    if (open) {
+      k.box(M.col, -s * (this.X + 0.7), -0.3, 0, 0.06, 1.2, PLAT);
     }
-    g.add(k.build(false)); return g;
+    for (let z = -PLAT / 2 + 3; z < PLAT / 2; z += 4.6) {
+      if (open && Math.abs(z) > PLAT * 0.31) continue;
+      k.box(M.col, s * (e + 1.75), 1.55, z, 0.24, 3.3, 0.1);
+      for (const t of [-1, 1]) k.box(M.col, s * (e + 1.75) + t * 0.11, 1.55, z, 0.035, 3.3, 0.26);
+    }
+    for (let z = -PLAT / 2 + 2; z < PLAT / 2; z += 3.4)
+      if (!open || Math.abs(z) < PLAT * 0.3) k.box(M.lamp, s * (e + 0.95), open ? 3.07 : 3.19, z, 0.16, 0.05, 2.3);
+    for (let z = -PLAT / 2 + 8; z < PLAT / 2; z += 19) {
+      const bx = wx - s * 0.55;
+      k.box(M.wood, bx, 0.42, z, 0.5, 0.06, 2.2);
+      k.box(M.wood, bx + s * 0.23, 0.72, z, 0.05, 0.3, 2.2);
+      for (const t of [-1, 0, 1]) k.box(M.wood, bx, 0.17, z + t, 0.46, 0.46, 0.06);
+      k.add(new THREE.CylinderGeometry(0.27, 0.24, 0.85, 14), M.can, [bx, 0.39, z + 2.4]);
+    }
+    // name signs: black enamel with a white rule, plus the mosaic name tablet underground
+    const sign = S({
+      map: canvas(1024, 256, (c, w, hh) => {
+        c.fillStyle = '#0c0c0d';
+        c.fillRect(0, 0, w, hh);
+        c.fillStyle = '#f2f2f2';
+        c.fillRect(0, 26, w, 7);
+        const n = Math.min(routes.length, 9);
+        routes.slice(0, n).forEach((r, i) => bullet(c, 62 + i * 84, 206, 35, r));
+        c.fillStyle = '#fff';
+        fit(c, name, w - 60, 92);
+        c.fillText(name, 30, 136);
+      }),
+      roughness: 0.35,
+    });
+    sign.emissive.set('#fff');
+    sign.emissiveMap = sign.map;
+    sign.emissiveIntensity = 0.22;
+    const tab = open
+      ? null
+      : S({
+          map: canvas(1024, 256, (c, w, hh) => {
+            c.fillStyle = tint;
+            c.fillRect(0, 0, w, hh);
+            c.strokeStyle = '#d9c58c';
+            c.lineWidth = 16;
+            c.strokeRect(20, 20, w - 40, hh - 40);
+            c.fillStyle = '#f3efe2';
+            c.textAlign = 'center';
+            const t = name.split('-')[0].toUpperCase();
+            fit(c, t, w - 130, 118, 800);
+            c.fillText(t, w / 2, 166);
+            c.globalAlpha = 0.3;
+            c.fillStyle = '#000';
+            for (let x = 0; x < w; x += 11) c.fillRect(x, 0, 1.4, hh);
+            for (let y = 0; y < hh; y += 11) c.fillRect(0, y, w, 1.4);
+          }),
+          roughness: 0.3,
+        });
+    const ry = (-s * Math.PI) / 2;
+    for (let z = -PLAT / 2 + 5; z < PLAT / 2; z += 9.2) {
+      if (!open || Math.abs(z) < PLAT * 0.31) {
+        k.add(new THREE.PlaneGeometry(1.7, 0.425), sign, [s * (e + 1.6), 2.42, z], [0, ry, 0]);
+        k.box(M.dark, s * (e + 1.64), 2.42, z, 0.05, 0.45, 1.74);
+      }
+      if (tab) k.add(new THREE.PlaneGeometry(2.3, 0.575), tab, [wx - s * 0.135, 1.72, z + 4], [0, ry, 0]);
+      else k.add(new THREE.PlaneGeometry(1.7, 0.425), sign, [wx - s * 0.06, 1.5, z + 4], [0, ry, 0]);
+      const m = this.ads || (this.ads = [0, 1, 2, 3, 4, 5, 6, 7].map((i) => S({ map: ad(i), roughness: 0.3 })));
+      if (!open) k.add(new THREE.PlaneGeometry(1.9, 0.95), m[(h + (z | 0) + 99) % 8], [wx - s * 0.13, 1.35, z + 0.4], [0, ry, 0]);
+    }
+    g.add(k.build(false));
+    return g;
   }
 }
